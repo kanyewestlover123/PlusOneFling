@@ -9,3 +9,4 @@ design/refs/*
 !design/refs/NOTES.md
 # scratch upload probe
 assets/upload/_probe.png
+*.rbxl.lock
