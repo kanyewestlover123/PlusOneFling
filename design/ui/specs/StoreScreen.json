@@ -1,0 +1,537 @@
+{
+ "name": "StoreScreen",
+ "theme": "../theme_fling.json",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "kind": "page",
+ "ignoreGuiInset": true,
+ "children": [
+  {
+   "type": "panel",
+   "name": "Window",
+   "colour": "panel",
+   "size": [
+    0,
+    1440,
+    0,
+    940
+   ],
+   "children": [
+    {
+     "type": "panel",
+     "name": "Header",
+     "colour": "gold",
+     "size": [
+      1,
+      -28,
+      0,
+      104
+     ],
+     "children": [
+      {
+       "type": "label",
+       "text": "STORE",
+       "size": [
+        1,
+        0,
+        1,
+        0
+       ],
+       "textColour": "onDark",
+       "align": "center",
+       "textScale": 0.62,
+       "textStroke": 6,
+       "name": "Title"
+      }
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      14
+     ],
+     "anchor": [
+      0.5,
+      0
+     ]
+    },
+    {
+     "type": "label",
+     "text": "GAME PASSES",
+     "size": [
+      0,
+      600,
+      0,
+      48
+     ],
+     "textColour": "ink",
+     "align": "left",
+     "textScale": 0.85,
+     "pos": [
+      0,
+      48,
+      0,
+      134
+     ],
+     "textStroke": 0,
+     "name": "PassCaption"
+    },
+    {
+     "type": "frame",
+     "name": "PassList",
+     "size": [
+      0,
+      1344,
+      0,
+      488
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      190
+     ],
+     "anchor": [
+      0.5,
+      0
+     ],
+     "layout": {
+      "type": "grid",
+      "cell": [
+       664,
+       152
+      ],
+      "gap": 16,
+      "cols": 2
+     },
+     "children": [
+      {
+       "type": "panel",
+       "name": "PassTemplate",
+       "colour": "panelAlt",
+       "size": [
+        0,
+        664,
+        0,
+        152
+       ],
+       "children": [
+        {
+         "type": "icon",
+         "icon": "icon_Pass_Power2x",
+         "size": [
+          0,
+          110,
+          0,
+          110
+         ],
+         "name": "Icon",
+         "pos": [
+          0,
+          18,
+          0.5,
+          0
+         ],
+         "anchor": [
+          0,
+          0.5
+         ],
+         "_bind": "IconName = 'icon_Pass_<key>' / 'icon_Product_<key>'"
+        },
+        {
+         "type": "label",
+         "text": "<unbound>",
+         "size": [
+          0,
+          270,
+          0,
+          112
+         ],
+         "textColour": "ink",
+         "align": "left",
+         "textScale": 0.4,
+         "pos": [
+          0,
+          142,
+          0.5,
+          0
+         ],
+         "anchor": [
+          0,
+          0.5
+         ],
+         "wrap": true,
+         "textStroke": 0,
+         "name": "NameLabel",
+         "samples": [
+          "Power Boost (3x, 15 min)",
+          "Rainbow Rope",
+          "Auto-Swing"
+         ],
+         "_bind": "pass.name / product.name"
+        },
+        {
+         "type": "panel",
+         "name": "OwnedTag",
+         "colour": "grey",
+         "size": [
+          0,
+          216,
+          0,
+          124
+         ],
+         "children": [
+          {
+           "type": "label",
+           "text": "OWNED",
+           "size": [
+            1,
+            -16,
+            1,
+            0
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.5,
+           "pos": [
+            0.5,
+            0,
+            0.5,
+            0
+           ],
+           "anchor": [
+            0.5,
+            0.5
+           ],
+           "textStroke": 5,
+           "name": "Label"
+          }
+         ],
+         "pos": [
+          1,
+          -16,
+          0.5,
+          0
+         ],
+         "anchor": [
+          1,
+          0.5
+         ],
+         "overhang": true,
+         "visible": false,
+         "_bind": "Shown instead of BuyButton when the Pass<key> attribute is true"
+        },
+        {
+         "type": "button",
+         "name": "BuyButton",
+         "colour": "green",
+         "size": [
+          0,
+          216,
+          0,
+          132
+         ],
+         "children": [
+          {
+           "type": "icon",
+           "icon": "icon_Robux",
+           "size": [
+            0,
+            72,
+            0,
+            72
+           ],
+           "name": "Currency"
+          },
+          {
+           "type": "label",
+           "text": "<unbound>",
+           "size": [
+            0,
+            116,
+            0,
+            72
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.85,
+           "textStroke": 5,
+           "name": "PriceLabel",
+           "samples": [
+            "199",
+            "1.2K"
+           ],
+           "_bind": "Robux price: tostring(pass.robux / product.robux)"
+          }
+         ],
+         "pos": [
+          1,
+          -16,
+          0.5,
+          0
+         ],
+         "anchor": [
+          1,
+          0.5
+         ],
+         "padding": 10,
+         "layout": {
+          "type": "list",
+          "dir": "x",
+          "gap": 8,
+          "align": "center"
+         },
+         "_bind": "Fire BuyPass(key) / BuyProduct(key) (prompts the Robux purchase)"
+        }
+       ],
+       "aspect": 4.3684,
+       "_bind": "Template, Visible=false. Clone per GameConfig.Passes into PassList, set LayoutOrder and Visible=true",
+       "visible": false
+      }
+     ],
+     "_bind": "Container (UIGridLayout, 2 columns, 3 rows for 6 passes)",
+     "transparent": true
+    },
+    {
+     "type": "label",
+     "text": "BOOSTS",
+     "size": [
+      0,
+      600,
+      0,
+      48
+     ],
+     "textColour": "ink",
+     "align": "left",
+     "textScale": 0.85,
+     "pos": [
+      0,
+      48,
+      0,
+      696
+     ],
+     "textStroke": 0,
+     "name": "ProductCaption"
+    },
+    {
+     "type": "frame",
+     "name": "ProductList",
+     "size": [
+      0,
+      1344,
+      0,
+      152
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      752
+     ],
+     "anchor": [
+      0.5,
+      0
+     ],
+     "layout": {
+      "type": "grid",
+      "cell": [
+       664,
+       152
+      ],
+      "gap": 16,
+      "cols": 2
+     },
+     "children": [
+      {
+       "type": "panel",
+       "name": "ProductTemplate",
+       "colour": "panelAlt",
+       "size": [
+        0,
+        664,
+        0,
+        152
+       ],
+       "children": [
+        {
+         "type": "icon",
+         "icon": "icon_Product_PowerBoost",
+         "size": [
+          0,
+          110,
+          0,
+          110
+         ],
+         "name": "Icon",
+         "pos": [
+          0,
+          18,
+          0.5,
+          0
+         ],
+         "anchor": [
+          0,
+          0.5
+         ],
+         "_bind": "IconName = 'icon_Pass_<key>' / 'icon_Product_<key>'"
+        },
+        {
+         "type": "label",
+         "text": "<unbound>",
+         "size": [
+          0,
+          270,
+          0,
+          112
+         ],
+         "textColour": "ink",
+         "align": "left",
+         "textScale": 0.4,
+         "pos": [
+          0,
+          142,
+          0.5,
+          0
+         ],
+         "anchor": [
+          0,
+          0.5
+         ],
+         "wrap": true,
+         "textStroke": 0,
+         "name": "NameLabel",
+         "samples": [
+          "Power Boost (3x, 15 min)",
+          "Rainbow Rope",
+          "Auto-Swing"
+         ],
+         "_bind": "pass.name / product.name"
+        },
+        {
+         "type": "button",
+         "name": "BuyButton",
+         "colour": "green",
+         "size": [
+          0,
+          216,
+          0,
+          132
+         ],
+         "children": [
+          {
+           "type": "icon",
+           "icon": "icon_Robux",
+           "size": [
+            0,
+            72,
+            0,
+            72
+           ],
+           "name": "Currency"
+          },
+          {
+           "type": "label",
+           "text": "<unbound>",
+           "size": [
+            0,
+            116,
+            0,
+            72
+           ],
+           "textColour": "onDark",
+           "align": "center",
+           "textScale": 0.85,
+           "textStroke": 5,
+           "name": "PriceLabel",
+           "samples": [
+            "199",
+            "1.2K"
+           ],
+           "_bind": "Robux price: tostring(pass.robux / product.robux)"
+          }
+         ],
+         "pos": [
+          1,
+          -16,
+          0.5,
+          0
+         ],
+         "anchor": [
+          1,
+          0.5
+         ],
+         "padding": 10,
+         "layout": {
+          "type": "list",
+          "dir": "x",
+          "gap": 8,
+          "align": "center"
+         },
+         "_bind": "Fire BuyPass(key) / BuyProduct(key) (prompts the Robux purchase)"
+        }
+       ],
+       "aspect": 4.3684,
+       "_bind": "Template, Visible=false. Clone per GameConfig.Products into ProductList, set LayoutOrder and Visible=true",
+       "visible": false
+      }
+     ],
+     "_bind": "Container (UIGridLayout, 2 columns, 1 row for 2 products)",
+     "transparent": true
+    },
+    {
+     "type": "button",
+     "name": "CloseButton",
+     "colour": "red",
+     "size": [
+      0,
+      132,
+      0,
+      132
+     ],
+     "children": [
+      {
+       "type": "icon",
+       "icon": "icon_Close",
+       "size": [
+        1,
+        0,
+        1,
+        0
+       ],
+       "name": "Icon"
+      }
+     ],
+     "pos": [
+      1,
+      30,
+      0,
+      -30
+     ],
+     "anchor": [
+      1,
+      0
+     ],
+     "padding": 22,
+     "z": 3,
+     "overhang": true,
+     "closes": true,
+     "_bind": "Closes this screen (ClosesPage=true): set the ScreenGui's Enabled=false."
+    }
+   ],
+   "pos": [
+    0.5,
+    0,
+    0.5,
+    0
+   ],
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "corner": 0.06,
+   "modal": true
+  }
+ ]
+}

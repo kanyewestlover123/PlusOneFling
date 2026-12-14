@@ -1,0 +1,3278 @@
+{
+  "className": "ScreenGui",
+  "properties": {
+    "DisplayOrder": 10,
+    "ResetOnSpawn": false,
+    "ZIndexBehavior": "Sibling",
+    "IgnoreGuiInset": true,
+    "Enabled": false
+  },
+  "attributes": {
+    "UIKind": "page",
+    "OpenStyle": "pop",
+    "OpenFrom": 0.85,
+    "OpenTime": 0.16
+  },
+  "children": [
+    {
+      "className": "Frame",
+      "name": "CanvasFrame",
+      "properties": {
+        "Size": {
+          "UDim2": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "Position": {
+          "UDim2": [
+            [
+              0.5,
+              0
+            ],
+            [
+              0.5,
+              0
+            ]
+          ]
+        },
+        "AnchorPoint": {
+          "Vector2": [
+            0.5,
+            0.5
+          ]
+        },
+        "BackgroundTransparency": 1
+      },
+      "attributes": {
+        "RefWidth": 1920,
+        "RefHeight": 1080
+      },
+      "children": [
+        {
+          "className": "UIScale",
+          "name": "Scale",
+          "properties": {
+            "Scale": 1
+          }
+        },
+        {
+          "className": "Frame",
+          "name": "Window",
+          "properties": {
+            "Size": {
+              "UDim2": [
+                [
+                  0,
+                  1440
+                ],
+                [
+                  0,
+                  800
+                ]
+              ]
+            },
+            "Position": {
+              "UDim2": [
+                [
+                  0.5,
+                  0
+                ],
+                [
+                  0.5,
+                  0
+                ]
+              ]
+            },
+            "AnchorPoint": {
+              "Vector2": [
+                0.5,
+                0.5
+              ]
+            },
+            "ZIndex": 0,
+            "BackgroundTransparency": 1
+          },
+          "children": [
+            {
+              "className": "Frame",
+              "name": "Shadow",
+              "properties": {
+                "Size": {
+                  "UDim2": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ]
+                },
+                "Position": {
+                  "UDim2": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      9
+                    ]
+                  ]
+                },
+                "ZIndex": 0,
+                "BackgroundColor3": {
+                  "Color3": [
+                    0.6588,
+                    0.6314,
+                    0.6196
+                  ]
+                }
+              },
+              "children": [
+                {
+                  "className": "UICorner",
+                  "name": "Corner",
+                  "properties": {
+                    "CornerRadius": {
+                      "UDim": [
+                        0.06,
+                        0
+                      ]
+                    }
+                  }
+                },
+                {
+                  "className": "UIStroke",
+                  "name": "Stroke",
+                  "properties": {
+                    "Thickness": 6,
+                    "ApplyStrokeMode": "Border",
+                    "Color": {
+                      "Color3": [
+                        0.0784,
+                        0.1294,
+                        0.2392
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "className": "Frame",
+              "name": "Face",
+              "properties": {
+                "Size": {
+                  "UDim2": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ]
+                  ]
+                },
+                "Position": {
+                  "UDim2": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ]
+                },
+                "ZIndex": 1,
+                "BackgroundColor3": {
+                  "Color3": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "children": [
+                {
+                  "className": "UICorner",
+                  "name": "Corner",
+                  "properties": {
+                    "CornerRadius": {
+                      "UDim": [
+                        0.06,
+                        0
+                      ]
+                    }
+                  }
+                },
+                {
+                  "className": "UIGradient",
+                  "name": "Gradient",
+                  "properties": {
+                    "Rotation": -90,
+                    "Color": {
+                      "ColorSequence": {
+                        "keypoints": [
+                          {
+                            "time": 0,
+                            "color": [
+                              1.0,
+                              1.0,
+                              1.0
+                            ]
+                          },
+                          {
+                            "time": 1,
+                            "color": [
+                              1.0,
+                              1.0,
+                              1.0
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                {
+                  "className": "UIStroke",
+                  "name": "Stroke",
+                  "properties": {
+                    "Thickness": 6,
+                    "ApplyStrokeMode": "Border",
+                    "Color": {
+                      "Color3": [
+                        0.0784,
+                        0.1294,
+                        0.2392
+                      ]
+                    }
+                  }
+                },
+                {
+                  "className": "Frame",
+                  "name": "Header",
+                  "properties": {
+                    "Size": {
+                      "UDim2": [
+                        [
+                          1,
+                          -28
+                        ],
+                        [
+                          0,
+                          104
+                        ]
+                      ]
+                    },
+                    "Position": {
+                      "UDim2": [
+                        [
+                          0.5,
+                          0
+                        ],
+                        [
+                          0,
+                          14
+                        ]
+                      ]
+                    },
+                    "AnchorPoint": {
+                      "Vector2": [
+                        0.5,
+                        0
+                      ]
+                    },
+                    "ZIndex": 0,
+                    "BackgroundTransparency": 1
+                  },
+                  "children": [
+                    {
+                      "className": "Frame",
+                      "name": "Shadow",
+                      "properties": {
+                        "Size": {
+                          "UDim2": [
+                            [
+                              1,
+                              0
+                            ],
+                            [
+                              1,
+                              0
+                            ]
+                          ]
+                        },
+                        "Position": {
+                          "UDim2": [
+                            [
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              9
+                            ]
+                          ]
+                        },
+                        "ZIndex": 0,
+                        "BackgroundColor3": {
+                          "Color3": [
+                            0.1255,
+                            0.2706,
+                            0.6353
+                          ]
+                        }
+                      },
+                      "children": [
+                        {
+                          "className": "UICorner",
+                          "name": "Corner",
+                          "properties": {
+                            "CornerRadius": {
+                              "UDim": [
+                                0.2,
+                                0
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "className": "UIStroke",
+                          "name": "Stroke",
+                          "properties": {
+                            "Thickness": 6,
+                            "ApplyStrokeMode": "Border",
+                            "Color": {
+                              "Color3": [
+                                0.0784,
+                                0.1294,
+                                0.2392
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "className": "Frame",
+                      "name": "Face",
+                      "properties": {
+                        "Size": {
+                          "UDim2": [
+                            [
+                              1,
+                              0
+                            ],
+                            [
+                              1,
+                              0
+                            ]
+                          ]
+                        },
+                        "Position": {
+                          "UDim2": [
+                            [
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              0
+                            ]
+                          ]
+                        },
+                        "ZIndex": 1,
+                        "BackgroundColor3": {
+                          "Color3": [
+                            1.0,
+                            1.0,
+                            1.0
+                          ]
+                        }
+                      },
+                      "children": [
+                        {
+                          "className": "UICorner",
+                          "name": "Corner",
+                          "properties": {
+                            "CornerRadius": {
+                              "UDim": [
+                                0.2,
+                                0
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "className": "UIGradient",
+                          "name": "Gradient",
+                          "properties": {
+                            "Rotation": -90,
+                            "Color": {
+                              "ColorSequence": {
+                                "keypoints": [
+                                  {
+                                    "time": 0,
+                                    "color": [
+                                      0.2471,
+                                      0.6627,
+                                      0.9608
+                                    ]
+                                  },
+                                  {
+                                    "time": 1,
+                                    "color": [
+                                      0.3569,
+                                      0.7333,
+                                      1.0
+                                    ]
+                                  }
+                                ]
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "className": "UIStroke",
+                          "name": "Stroke",
+                          "properties": {
+                            "Thickness": 6,
+                            "ApplyStrokeMode": "Border",
+                            "Color": {
+                              "Color3": [
+                                0.0784,
+                                0.1294,
+                                0.2392
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "className": "TextLabel",
+                          "name": "Title",
+                          "properties": {
+                            "Size": {
+                              "UDim2": [
+                                [
+                                  1,
+                                  0
+                                ],
+                                [
+                                  1,
+                                  0
+                                ]
+                              ]
+                            },
+                            "Position": {
+                              "UDim2": [
+                                [
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  0
+                                ]
+                              ]
+                            },
+                            "AnchorPoint": {
+                              "Vector2": [
+                                0,
+                                0
+                              ]
+                            },
+                            "ZIndex": 0,
+                            "BackgroundTransparency": 1,
+                            "Text": "SHOP",
+                            "TextScaled": true,
+                            "FontFace": {
+                              "Font": {
+                                "family": "rbxasset://fonts/families/FredokaOne.json",
+                                "weight": "Regular",
+                                "style": "Normal"
+                              }
+                            },
+                            "TextColor3": {
+                              "Color3": [
+                                1.0,
+                                1.0,
+                                1.0
+                              ]
+                            },
+                            "TextXAlignment": "Center"
+                          },
+                          "children": [
+                            {
+                              "className": "UIStroke",
+                              "name": "Stroke",
+                              "properties": {
+                                "Thickness": 6,
+                                "ApplyStrokeMode": "Border",
+                                "Color": {
+                                  "Color3": [
+                                    0.0784,
+                                    0.1294,
+                                    0.2392
+                                  ]
+                                },
+                                "LineJoinMode": "Bevel"
+                              }
+                            },
+                            {
+                              "className": "UITextSizeConstraint",
+                              "name": "SizeCap",
+                              "properties": {
+                                "MaxTextSize": 64
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "className": "Frame",
+                  "name": "Tabs",
+                  "properties": {
+                    "Size": {
+                      "UDim2": [
+                        [
+                          0,
+                          640
+                        ],
+                        [
+                          0,
+                          132
+                        ]
+                      ]
+                    },
+                    "Position": {
+                      "UDim2": [
+                        [
+                          0,
+                          40
+                        ],
+                        [
+                          0,
+                          138
+                        ]
+                      ]
+                    },
+                    "AnchorPoint": {
+                      "Vector2": [
+                        0,
+                        0
+                      ]
+                    },
+                    "ZIndex": 0,
+                    "BackgroundTransparency": 1
+                  },
+                  "children": [
+                    {
+                      "className": "UIListLayout",
+                      "name": "Layout",
+                      "properties": {
+                        "FillDirection": "Horizontal",
+                        "Padding": {
+                          "UDim": [
+                            0,
+                            16
+                          ]
+                        },
+                        "SortOrder": "LayoutOrder",
+                        "HorizontalAlignment": "Left",
+                        "VerticalAlignment": "Center"
+                      }
+                    },
+                    {
+                      "className": "Frame",
+                      "name": "TabRopesCell",
+                      "properties": {
+                        "Size": {
+                          "UDim2": [
+                            [
+                              0,
+                              300
+                            ],
+                            [
+                              0,
+                              132
+                            ]
+                          ]
+                        },
+                        "Position": {
+                          "UDim2": [
+                            [
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              0
+                            ]
+                          ]
+                        },
+                        "AnchorPoint": {
+                          "Vector2": [
+                            0,
+                            0
+                          ]
+                        },
+                        "ZIndex": 0,
+                        "BackgroundTransparency": 1,
+                        "LayoutOrder": 0
+                      },
+                      "children": [
+                        {
+                          "className": "Frame",
+                          "name": "Shadow",
+                          "properties": {
+                            "Size": {
+                              "UDim2": [
+                                [
+                                  1,
+                                  0
+                                ],
+                                [
+                                  1,
+                                  0
+                                ]
+                              ]
+                            },
+                            "Position": {
+                              "UDim2": [
+                                [
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  9
+                                ]
+                              ]
+                            },
+                            "ZIndex": 0,
+                            "BackgroundColor3": {
+                              "Color3": [
+                                0.6157,
+                                0.6588,
+                                0.1137
+                              ]
+                            }
+                          },
+                          "children": [
+                            {
+                              "className": "UICorner",
+                              "name": "Corner",
+                              "properties": {
+                                "CornerRadius": {
+                                  "UDim": [
+                                    0.2,
+                                    0
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "className": "UIStroke",
+                              "name": "Stroke",
+                              "properties": {
+                                "Thickness": 6,
+                                "ApplyStrokeMode": "Border",
+                                "Color": {
+                                  "Color3": [
+                                    0.0784,
+                                    0.1294,
+                                    0.2392
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "className": "TextButton",
+                          "name": "TabRopes",
+                          "properties": {
+                            "Size": {
+                              "UDim2": [
+                                [
+                                  1,
+                                  0
+                                ],
+                                [
+                                  1,
+                                  0
+                                ]
+                              ]
+                            },
+                            "Position": {
+                              "UDim2": [
+                                [
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  0
+                                ]
+                              ]
+                            },
+                            "ZIndex": 1,
+                            "BackgroundColor3": {
+                              "Color3": [
+                                1.0,
+                                0.8314,
+                                0.2314
+                              ]
+                            },
+                            "Text": "",
+                            "AutoButtonColor": false
+                          },
+                          "attributes": {
+                            "HoverScale": 1.08,
+                            "HoverRotate": 3.0,
+                            "HoverTime": 0.12,
+                            "HoverStyle": "Back",
+                            "PressScale": 0.92,
+                            "PressTime": 0.06
+                          },
+                          "children": [
+                            {
+                              "className": "UICorner",
+                              "name": "Corner",
+                              "properties": {
+                                "CornerRadius": {
+                                  "UDim": [
+                                    0.2,
+                                    0
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "className": "UIGradient",
+                              "name": "Gradient",
+                              "properties": {
+                                "Rotation": -90,
+                                "Color": {
+                                  "ColorSequence": {
+                                    "keypoints": [
+                                      {
+                                        "time": 0,
+                                        "color": [
+                                          0.8588,
+                                          0.8588,
+                                          0.8588
+                                        ]
+                                      },
+                                      {
+                                        "time": 1,
+                                        "color": [
+                                          1.0,
+                                          1.0,
+                                          1.0
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "className": "UIStroke",
+                              "name": "Stroke",
+                              "properties": {
+                                "Thickness": 6,
+                                "ApplyStrokeMode": "Border",
+                                "Color": {
+                                  "Color3": [
+                                    0.0784,
+                                    0.1294,
+                                    0.2392
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "className": "TextLabel",
+                              "name": "Label",
+                              "properties": {
+                                "Size": {
+                                  "UDim2": [
+                                    [
+                                      1,
+                                      0
+                                    ],
+                                    [
+                                      1,
+                                      0
+                                    ]
+                                  ]
+                                },
+                                "Position": {
+                                  "UDim2": [
+                                    [
+                                      0,
+                                      0
+                                    ],
+                                    [
+                                      0,
+                                      0
+                                    ]
+                                  ]
+                                },
+                                "ZIndex": 2,
+                                "BackgroundTransparency": 1,
+                                "Text": "ROPES",
+                                "TextScaled": true,
+                                "FontFace": {
+                                  "Font": {
+                                    "family": "rbxasset://fonts/families/FredokaOne.json",
+                                    "weight": "Regular",
+                                    "style": "Normal"
+                                  }
+                                },
+                                "TextColor3": {
+                                  "Color3": [
+                                    1.0,
+                                    1.0,
+                                    1.0
+                                  ]
+                                },
+                                "TextXAlignment": "Center"
+                              },
+                              "children": [
+                                {
+                                  "className": "UIStroke",
+                                  "name": "Stroke",
+                                  "properties": {
+                                    "Thickness": 5,
+                                    "ApplyStrokeMode": "Border",
+                                    "Color": {
+                                      "Color3": [
+                                        0.0784,
+                                        0.1294,
+                                        0.2392
+                                      ]
+                                    },
+                                    "LineJoinMode": "Bevel"
+                                  }
+                                },
+                                {
+                                  "className": "UITextSizeConstraint",
+                                  "name": "SizeCap",
+                                  "properties": {
+                                    "MaxTextSize": 59
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "className": "Frame",
+                      "name": "TabTrailsCell",
+                      "properties": {
+                        "Size": {
+                          "UDim2": [
+                            [
+                              0,
+                              300
+                            ],
+                            [
+                              0,
+                              132
+                            ]
+                          ]
+                        },
+                        "Position": {
+                          "UDim2": [
+                            [
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              0
+                            ]
+                          ]
+                        },
+                        "AnchorPoint": {
+                          "Vector2": [
+                            0,
+                            0
+                          ]
+                        },
+                        "ZIndex": 0,
+                        "BackgroundTransparency": 1,
+                        "LayoutOrder": 1
+                      },
+                      "children": [
+                        {
+                          "className": "Frame",
+                          "name": "Shadow",
+                          "properties": {
+                            "Size": {
+                              "UDim2": [
+                                [
+                                  1,
+                                  0
+                                ],
+                                [
+                                  1,
+                                  0
+                                ]
+                              ]
+                            },
+                            "Position": {
+                              "UDim2": [
+                                [
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  9
+                                ]
+                              ]
+                            },
+                            "ZIndex": 0,
+                            "BackgroundColor3": {
+                              "Color3": [
+                                0.5647,
+                                0.5922,
+                                0.6588
+                              ]
+                            }
+                          },
+                          "children": [
+                            {
+                              "className": "UICorner",
+                              "name": "Corner",
+                              "properties": {
+                                "CornerRadius": {
+                                  "UDim": [
+                                    0.2,
+                                    0
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "className": "UIStroke",
+                              "name": "Stroke",
+                              "properties": {
+                                "Thickness": 6,
+                                "ApplyStrokeMode": "Border",
+                                "Color": {
+                                  "Color3": [
+                                    0.0784,
+                                    0.1294,
+                                    0.2392
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "className": "TextButton",
+                          "name": "TabTrails",
+                          "properties": {
+                            "Size": {
+                              "UDim2": [
+                                [
+                                  1,
+                                  0
+                                ],
+                                [
+                                  1,
+                                  0
+                                ]
+                              ]
+                            },
+                            "Position": {
+                              "UDim2": [
+                                [
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  0
+                                ]
+                              ]
+                            },
+                            "ZIndex": 1,
+                            "BackgroundColor3": {
+                              "Color3": [
+                                0.9176,
+                                0.9647,
+                                1.0
+                              ]
+                            },
+                            "Text": "",
+                            "AutoButtonColor": false
+                          },
+                          "attributes": {
+                            "HoverScale": 1.08,
+                            "HoverRotate": 3.0,
+                            "HoverTime": 0.12,
+                            "HoverStyle": "Back",
+                            "PressScale": 0.92,
+                            "PressTime": 0.06
+                          },
+                          "children": [
+                            {
+                              "className": "UICorner",
+                              "name": "Corner",
+                              "properties": {
+                                "CornerRadius": {
+                                  "UDim": [
+                                    0.2,
+                                    0
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "className": "UIGradient",
+                              "name": "Gradient",
+                              "properties": {
+                                "Rotation": -90,
+                                "Color": {
+                                  "ColorSequence": {
+                                    "keypoints": [
+                                      {
+                                        "time": 0,
+                                        "color": [
+                                          0.8588,
+                                          0.8588,
+                                          0.8588
+                                        ]
+                                      },
+                                      {
+                                        "time": 1,
+                                        "color": [
+                                          1.0,
+                                          1.0,
+                                          1.0
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "className": "UIStroke",
+                              "name": "Stroke",
+                              "properties": {
+                                "Thickness": 6,
+                                "ApplyStrokeMode": "Border",
+                                "Color": {
+                                  "Color3": [
+                                    0.0784,
+                                    0.1294,
+                                    0.2392
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "className": "TextLabel",
+                              "name": "Label",
+                              "properties": {
+                                "Size": {
+                                  "UDim2": [
+                                    [
+                                      1,
+                                      0
+                                    ],
+                                    [
+                                      1,
+                                      0
+                                    ]
+                                  ]
+                                },
+                                "Position": {
+                                  "UDim2": [
+                                    [
+                                      0,
+                                      0
+                                    ],
+                                    [
+                                      0,
+                                      0
+                                    ]
+                                  ]
+                                },
+                                "ZIndex": 2,
+                                "BackgroundTransparency": 1,
+                                "Text": "TRAILS",
+                                "TextScaled": true,
+                                "FontFace": {
+                                  "Font": {
+                                    "family": "rbxasset://fonts/families/FredokaOne.json",
+                                    "weight": "Regular",
+                                    "style": "Normal"
+                                  }
+                                },
+                                "TextColor3": {
+                                  "Color3": [
+                                    1.0,
+                                    1.0,
+                                    1.0
+                                  ]
+                                },
+                                "TextXAlignment": "Center"
+                              },
+                              "children": [
+                                {
+                                  "className": "UIStroke",
+                                  "name": "Stroke",
+                                  "properties": {
+                                    "Thickness": 5,
+                                    "ApplyStrokeMode": "Border",
+                                    "Color": {
+                                      "Color3": [
+                                        0.0784,
+                                        0.1294,
+                                        0.2392
+                                      ]
+                                    },
+                                    "LineJoinMode": "Bevel"
+                                  }
+                                },
+                                {
+                                  "className": "UITextSizeConstraint",
+                                  "name": "SizeCap",
+                                  "properties": {
+                                    "MaxTextSize": 59
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "className": "Frame",
+                  "name": "Balance",
+                  "properties": {
+                    "Size": {
+                      "UDim2": [
+                        [
+                          0,
+                          360
+                        ],
+                        [
+                          0,
+                          104
+                        ]
+                      ]
+                    },
+                    "Position": {
+                      "UDim2": [
+                        [
+                          1,
+                          -40
+                        ],
+                        [
+                          0,
+                          152
+                        ]
+                      ]
+                    },
+                    "AnchorPoint": {
+                      "Vector2": [
+                        1,
+                        0
+                      ]
+                    },
+                    "ZIndex": 0,
+                    "BackgroundTransparency": 1
+                  },
+                  "children": [
+                    {
+                      "className": "Frame",
+                      "name": "Shadow",
+                      "properties": {
+                        "Size": {
+                          "UDim2": [
+                            [
+                              1,
+                              0
+                            ],
+                            [
+                              1,
+                              0
+                            ]
+                          ]
+                        },
+                        "Position": {
+                          "UDim2": [
+                            [
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              9
+                            ]
+                          ]
+                        },
+                        "ZIndex": 0,
+                        "BackgroundColor3": {
+                          "Color3": [
+                            0.4902,
+                            0.5373,
+                            0.651
+                          ]
+                        }
+                      },
+                      "children": [
+                        {
+                          "className": "UICorner",
+                          "name": "Corner",
+                          "properties": {
+                            "CornerRadius": {
+                              "UDim": [
+                                0.2,
+                                0
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "className": "UIStroke",
+                          "name": "Stroke",
+                          "properties": {
+                            "Thickness": 6,
+                            "ApplyStrokeMode": "Border",
+                            "Color": {
+                              "Color3": [
+                                0.0784,
+                                0.1294,
+                                0.2392
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "className": "Frame",
+                      "name": "Face",
+                      "properties": {
+                        "Size": {
+                          "UDim2": [
+                            [
+                              1,
+                              0
+                            ],
+                            [
+                              1,
+                              0
+                            ]
+                          ]
+                        },
+                        "Position": {
+                          "UDim2": [
+                            [
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              0
+                            ]
+                          ]
+                        },
+                        "ZIndex": 1,
+                        "BackgroundColor3": {
+                          "Color3": [
+                            1.0,
+                            1.0,
+                            1.0
+                          ]
+                        }
+                      },
+                      "children": [
+                        {
+                          "className": "UICorner",
+                          "name": "Corner",
+                          "properties": {
+                            "CornerRadius": {
+                              "UDim": [
+                                0.2,
+                                0
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "className": "UIGradient",
+                          "name": "Gradient",
+                          "properties": {
+                            "Rotation": -90,
+                            "Color": {
+                              "ColorSequence": {
+                                "keypoints": [
+                                  {
+                                    "time": 0,
+                                    "color": [
+                                      0.8039,
+                                      0.9098,
+                                      0.9882
+                                    ]
+                                  },
+                                  {
+                                    "time": 1,
+                                    "color": [
+                                      0.9137,
+                                      0.9647,
+                                      1.0
+                                    ]
+                                  }
+                                ]
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "className": "UIStroke",
+                          "name": "Stroke",
+                          "properties": {
+                            "Thickness": 6,
+                            "ApplyStrokeMode": "Border",
+                            "Color": {
+                              "Color3": [
+                                0.0784,
+                                0.1294,
+                                0.2392
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "className": "ImageLabel",
+                          "name": "WinsIcon",
+                          "properties": {
+                            "Size": {
+                              "UDim2": [
+                                [
+                                  0,
+                                  76
+                                ],
+                                [
+                                  0,
+                                  76
+                                ]
+                              ]
+                            },
+                            "Position": {
+                              "UDim2": [
+                                [
+                                  0,
+                                  14
+                                ],
+                                [
+                                  0.5,
+                                  0
+                                ]
+                              ]
+                            },
+                            "AnchorPoint": {
+                              "Vector2": [
+                                0,
+                                0.5
+                              ]
+                            },
+                            "ZIndex": 0,
+                            "BackgroundTransparency": 1,
+                            "ScaleType": "Fit"
+                          },
+                          "attributes": {
+                            "PendingIcon": "icon_WinsIcon",
+                            "IconName": "icon_WinsIcon"
+                          }
+                        },
+                        {
+                          "className": "TextLabel",
+                          "name": "BalanceLabel",
+                          "properties": {
+                            "Size": {
+                              "UDim2": [
+                                [
+                                  0,
+                                  240
+                                ],
+                                [
+                                  0,
+                                  64
+                                ]
+                              ]
+                            },
+                            "Position": {
+                              "UDim2": [
+                                [
+                                  0,
+                                  104
+                                ],
+                                [
+                                  0.5,
+                                  0
+                                ]
+                              ]
+                            },
+                            "AnchorPoint": {
+                              "Vector2": [
+                                0,
+                                0.5
+                              ]
+                            },
+                            "ZIndex": 0,
+                            "BackgroundTransparency": 1,
+                            "Text": "<unbound>",
+                            "TextScaled": true,
+                            "FontFace": {
+                              "Font": {
+                                "family": "rbxasset://fonts/families/FredokaOne.json",
+                                "weight": "Regular",
+                                "style": "Normal"
+                              }
+                            },
+                            "TextColor3": {
+                              "Color3": [
+                                1.0,
+                                0.7608,
+                                0.102
+                              ]
+                            },
+                            "TextXAlignment": "Left"
+                          },
+                          "children": [
+                            {
+                              "className": "UIStroke",
+                              "name": "Stroke",
+                              "properties": {
+                                "Thickness": 5,
+                                "ApplyStrokeMode": "Border",
+                                "Color": {
+                                  "Color3": [
+                                    0.0784,
+                                    0.1294,
+                                    0.2392
+                                  ]
+                                },
+                                "LineJoinMode": "Bevel"
+                              }
+                            },
+                            {
+                              "className": "UITextSizeConstraint",
+                              "name": "SizeCap",
+                              "properties": {
+                                "MaxTextSize": 57
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "className": "Frame",
+                  "name": "ItemGrid",
+                  "properties": {
+                    "Size": {
+                      "UDim2": [
+                        [
+                          0,
+                          1352
+                        ],
+                        [
+                          0,
+                          470
+                        ]
+                      ]
+                    },
+                    "Position": {
+                      "UDim2": [
+                        [
+                          0.5,
+                          0
+                        ],
+                        [
+                          0,
+                          300
+                        ]
+                      ]
+                    },
+                    "AnchorPoint": {
+                      "Vector2": [
+                        0.5,
+                        0
+                      ]
+                    },
+                    "ZIndex": 0,
+                    "BackgroundTransparency": 1
+                  },
+                  "children": [
+                    {
+                      "className": "UIGridLayout",
+                      "name": "Layout",
+                      "properties": {
+                        "CellSize": {
+                          "UDim2": [
+                            [
+                              0,
+                              320
+                            ],
+                            [
+                              0,
+                              460
+                            ]
+                          ]
+                        },
+                        "CellPadding": {
+                          "UDim2": [
+                            [
+                              0,
+                              24
+                            ],
+                            [
+                              0,
+                              24
+                            ]
+                          ]
+                        },
+                        "SortOrder": "LayoutOrder"
+                      }
+                    },
+                    {
+                      "className": "Frame",
+                      "name": "ItemTemplate",
+                      "properties": {
+                        "Size": {
+                          "UDim2": [
+                            [
+                              0,
+                              320
+                            ],
+                            [
+                              0,
+                              460
+                            ]
+                          ]
+                        },
+                        "Position": {
+                          "UDim2": [
+                            [
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              0
+                            ]
+                          ]
+                        },
+                        "AnchorPoint": {
+                          "Vector2": [
+                            0,
+                            0
+                          ]
+                        },
+                        "ZIndex": 0,
+                        "Visible": false,
+                        "BackgroundTransparency": 1,
+                        "LayoutOrder": 0
+                      },
+                      "children": [
+                        {
+                          "className": "UIAspectRatioConstraint",
+                          "name": "Aspect",
+                          "properties": {
+                            "AspectRatio": 0.6957,
+                            "DominantAxis": "Height"
+                          }
+                        },
+                        {
+                          "className": "Frame",
+                          "name": "Shadow",
+                          "properties": {
+                            "Size": {
+                              "UDim2": [
+                                [
+                                  1,
+                                  0
+                                ],
+                                [
+                                  1,
+                                  0
+                                ]
+                              ]
+                            },
+                            "Position": {
+                              "UDim2": [
+                                [
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  9
+                                ]
+                              ]
+                            },
+                            "ZIndex": 0,
+                            "BackgroundColor3": {
+                              "Color3": [
+                                0.5647,
+                                0.5922,
+                                0.6588
+                              ]
+                            }
+                          },
+                          "children": [
+                            {
+                              "className": "UICorner",
+                              "name": "Corner",
+                              "properties": {
+                                "CornerRadius": {
+                                  "UDim": [
+                                    0.2,
+                                    0
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "className": "UIStroke",
+                              "name": "Stroke",
+                              "properties": {
+                                "Thickness": 6,
+                                "ApplyStrokeMode": "Border",
+                                "Color": {
+                                  "Color3": [
+                                    0.0784,
+                                    0.1294,
+                                    0.2392
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "className": "Frame",
+                          "name": "Face",
+                          "properties": {
+                            "Size": {
+                              "UDim2": [
+                                [
+                                  1,
+                                  0
+                                ],
+                                [
+                                  1,
+                                  0
+                                ]
+                              ]
+                            },
+                            "Position": {
+                              "UDim2": [
+                                [
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  0
+                                ]
+                              ]
+                            },
+                            "ZIndex": 1,
+                            "BackgroundColor3": {
+                              "Color3": [
+                                1.0,
+                                1.0,
+                                1.0
+                              ]
+                            }
+                          },
+                          "children": [
+                            {
+                              "className": "UICorner",
+                              "name": "Corner",
+                              "properties": {
+                                "CornerRadius": {
+                                  "UDim": [
+                                    0.2,
+                                    0
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "className": "UIGradient",
+                              "name": "Gradient",
+                              "properties": {
+                                "Rotation": -90,
+                                "Color": {
+                                  "ColorSequence": {
+                                    "keypoints": [
+                                      {
+                                        "time": 0,
+                                        "color": [
+                                          0.9176,
+                                          0.9647,
+                                          1.0
+                                        ]
+                                      },
+                                      {
+                                        "time": 1,
+                                        "color": [
+                                          1.0,
+                                          1.0,
+                                          1.0
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "className": "UIStroke",
+                              "name": "Stroke",
+                              "properties": {
+                                "Thickness": 6,
+                                "ApplyStrokeMode": "Border",
+                                "Color": {
+                                  "Color3": [
+                                    0.0784,
+                                    0.1294,
+                                    0.2392
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "className": "UIPadding",
+                              "name": "Padding",
+                              "properties": {
+                                "PaddingTop": {
+                                  "UDim": [
+                                    0,
+                                    14
+                                  ]
+                                },
+                                "PaddingBottom": {
+                                  "UDim": [
+                                    0,
+                                    14
+                                  ]
+                                },
+                                "PaddingLeft": {
+                                  "UDim": [
+                                    0,
+                                    14
+                                  ]
+                                },
+                                "PaddingRight": {
+                                  "UDim": [
+                                    0,
+                                    14
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "className": "Frame",
+                              "name": "Well",
+                              "properties": {
+                                "Size": {
+                                  "UDim2": [
+                                    [
+                                      1,
+                                      0
+                                    ],
+                                    [
+                                      0,
+                                      210
+                                    ]
+                                  ]
+                                },
+                                "Position": {
+                                  "UDim2": [
+                                    [
+                                      0,
+                                      0
+                                    ],
+                                    [
+                                      0,
+                                      0
+                                    ]
+                                  ]
+                                },
+                                "AnchorPoint": {
+                                  "Vector2": [
+                                    0,
+                                    0
+                                  ]
+                                },
+                                "ZIndex": 0,
+                                "BackgroundColor3": {
+                                  "Color3": [
+                                    1.0,
+                                    1.0,
+                                    1.0
+                                  ]
+                                }
+                              },
+                              "children": [
+                                {
+                                  "className": "UICorner",
+                                  "name": "Corner",
+                                  "properties": {
+                                    "CornerRadius": {
+                                      "UDim": [
+                                        0.15,
+                                        0
+                                      ]
+                                    }
+                                  }
+                                },
+                                {
+                                  "className": "UIGradient",
+                                  "name": "Gradient",
+                                  "properties": {
+                                    "Rotation": -90,
+                                    "Color": {
+                                      "ColorSequence": {
+                                        "keypoints": [
+                                          {
+                                            "time": 0,
+                                            "color": [
+                                              0.8039,
+                                              0.9098,
+                                              0.9882
+                                            ]
+                                          },
+                                          {
+                                            "time": 1,
+                                            "color": [
+                                              0.9137,
+                                              0.9647,
+                                              1.0
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                },
+                                {
+                                  "className": "UIStroke",
+                                  "name": "Stroke",
+                                  "properties": {
+                                    "Thickness": 6,
+                                    "ApplyStrokeMode": "Border",
+                                    "Color": {
+                                      "Color3": [
+                                        0.0784,
+                                        0.1294,
+                                        0.2392
+                                      ]
+                                    }
+                                  }
+                                },
+                                {
+                                  "className": "ImageLabel",
+                                  "name": "Icon",
+                                  "properties": {
+                                    "Size": {
+                                      "UDim2": [
+                                        [
+                                          1,
+                                          -24
+                                        ],
+                                        [
+                                          1,
+                                          -24
+                                        ]
+                                      ]
+                                    },
+                                    "Position": {
+                                      "UDim2": [
+                                        [
+                                          0.5,
+                                          0
+                                        ],
+                                        [
+                                          0.5,
+                                          0
+                                        ]
+                                      ]
+                                    },
+                                    "AnchorPoint": {
+                                      "Vector2": [
+                                        0.5,
+                                        0.5
+                                      ]
+                                    },
+                                    "ZIndex": 0,
+                                    "BackgroundTransparency": 1,
+                                    "ScaleType": "Fit"
+                                  },
+                                  "attributes": {
+                                    "PendingIcon": "icon_RopeIcon_basic",
+                                    "IconName": "icon_RopeIcon_basic"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "className": "TextLabel",
+                              "name": "NameLabel",
+                              "properties": {
+                                "Size": {
+                                  "UDim2": [
+                                    [
+                                      1,
+                                      0
+                                    ],
+                                    [
+                                      0,
+                                      52
+                                    ]
+                                  ]
+                                },
+                                "Position": {
+                                  "UDim2": [
+                                    [
+                                      0,
+                                      0
+                                    ],
+                                    [
+                                      0,
+                                      222
+                                    ]
+                                  ]
+                                },
+                                "AnchorPoint": {
+                                  "Vector2": [
+                                    0,
+                                    0
+                                  ]
+                                },
+                                "ZIndex": 0,
+                                "BackgroundTransparency": 1,
+                                "Text": "<unbound>",
+                                "TextScaled": true,
+                                "FontFace": {
+                                  "Font": {
+                                    "family": "rbxasset://fonts/families/FredokaOne.json",
+                                    "weight": "Regular",
+                                    "style": "Normal"
+                                  }
+                                },
+                                "TextColor3": {
+                                  "Color3": [
+                                    0.0784,
+                                    0.1294,
+                                    0.2392
+                                  ]
+                                },
+                                "TextXAlignment": "Center"
+                              },
+                              "children": [
+                                {
+                                  "className": "UITextSizeConstraint",
+                                  "name": "SizeCap",
+                                  "properties": {
+                                    "MaxTextSize": 41
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "className": "TextButton",
+                              "name": "EquipButton",
+                              "properties": {
+                                "Size": {
+                                  "UDim2": [
+                                    [
+                                      1,
+                                      0
+                                    ],
+                                    [
+                                      0,
+                                      132
+                                    ]
+                                  ]
+                                },
+                                "Position": {
+                                  "UDim2": [
+                                    [
+                                      0,
+                                      0
+                                    ],
+                                    [
+                                      1,
+                                      0
+                                    ]
+                                  ]
+                                },
+                                "AnchorPoint": {
+                                  "Vector2": [
+                                    0,
+                                    1
+                                  ]
+                                },
+                                "ZIndex": 0,
+                                "Visible": false,
+                                "BackgroundTransparency": 1,
+                                "Text": "",
+                                "AutoButtonColor": false
+                              },
+                              "attributes": {
+                                "HoverScale": 1.08,
+                                "HoverRotate": 3.0,
+                                "HoverTime": 0.12,
+                                "HoverStyle": "Back",
+                                "PressScale": 0.92,
+                                "PressTime": 0.06
+                              },
+                              "children": [
+                                {
+                                  "className": "Frame",
+                                  "name": "Shadow",
+                                  "properties": {
+                                    "Size": {
+                                      "UDim2": [
+                                        [
+                                          1,
+                                          0
+                                        ],
+                                        [
+                                          1,
+                                          0
+                                        ]
+                                      ]
+                                    },
+                                    "Position": {
+                                      "UDim2": [
+                                        [
+                                          0,
+                                          0
+                                        ],
+                                        [
+                                          0,
+                                          9
+                                        ]
+                                      ]
+                                    },
+                                    "ZIndex": 0,
+                                    "BackgroundColor3": {
+                                      "Color3": [
+                                        0.1255,
+                                        0.2706,
+                                        0.6353
+                                      ]
+                                    }
+                                  },
+                                  "children": [
+                                    {
+                                      "className": "UICorner",
+                                      "name": "Corner",
+                                      "properties": {
+                                        "CornerRadius": {
+                                          "UDim": [
+                                            0.2,
+                                            0
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "className": "UIStroke",
+                                      "name": "Stroke",
+                                      "properties": {
+                                        "Thickness": 6,
+                                        "ApplyStrokeMode": "Border",
+                                        "Color": {
+                                          "Color3": [
+                                            0.0784,
+                                            0.1294,
+                                            0.2392
+                                          ]
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "className": "Frame",
+                                  "name": "Face",
+                                  "properties": {
+                                    "Size": {
+                                      "UDim2": [
+                                        [
+                                          1,
+                                          0
+                                        ],
+                                        [
+                                          1,
+                                          0
+                                        ]
+                                      ]
+                                    },
+                                    "Position": {
+                                      "UDim2": [
+                                        [
+                                          0,
+                                          0
+                                        ],
+                                        [
+                                          0,
+                                          0
+                                        ]
+                                      ]
+                                    },
+                                    "ZIndex": 1,
+                                    "BackgroundColor3": {
+                                      "Color3": [
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                      ]
+                                    }
+                                  },
+                                  "children": [
+                                    {
+                                      "className": "UICorner",
+                                      "name": "Corner",
+                                      "properties": {
+                                        "CornerRadius": {
+                                          "UDim": [
+                                            0.2,
+                                            0
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "className": "UIGradient",
+                                      "name": "Gradient",
+                                      "properties": {
+                                        "Rotation": -90,
+                                        "Color": {
+                                          "ColorSequence": {
+                                            "keypoints": [
+                                              {
+                                                "time": 0,
+                                                "color": [
+                                                  0.2471,
+                                                  0.6627,
+                                                  0.9608
+                                                ]
+                                              },
+                                              {
+                                                "time": 1,
+                                                "color": [
+                                                  0.3569,
+                                                  0.7333,
+                                                  1.0
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "className": "UIStroke",
+                                      "name": "Stroke",
+                                      "properties": {
+                                        "Thickness": 6,
+                                        "ApplyStrokeMode": "Border",
+                                        "Color": {
+                                          "Color3": [
+                                            0.0784,
+                                            0.1294,
+                                            0.2392
+                                          ]
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "className": "TextLabel",
+                                  "name": "Label",
+                                  "properties": {
+                                    "Size": {
+                                      "UDim2": [
+                                        [
+                                          1,
+                                          0
+                                        ],
+                                        [
+                                          1,
+                                          0
+                                        ]
+                                      ]
+                                    },
+                                    "Position": {
+                                      "UDim2": [
+                                        [
+                                          0,
+                                          0
+                                        ],
+                                        [
+                                          0,
+                                          0
+                                        ]
+                                      ]
+                                    },
+                                    "ZIndex": 2,
+                                    "BackgroundTransparency": 1,
+                                    "Text": "EQUIP",
+                                    "TextScaled": true,
+                                    "FontFace": {
+                                      "Font": {
+                                        "family": "rbxasset://fonts/families/FredokaOne.json",
+                                        "weight": "Regular",
+                                        "style": "Normal"
+                                      }
+                                    },
+                                    "TextColor3": {
+                                      "Color3": [
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                      ]
+                                    },
+                                    "TextXAlignment": "Center"
+                                  },
+                                  "children": [
+                                    {
+                                      "className": "UIStroke",
+                                      "name": "Stroke",
+                                      "properties": {
+                                        "Thickness": 5,
+                                        "ApplyStrokeMode": "Border",
+                                        "Color": {
+                                          "Color3": [
+                                            0.0784,
+                                            0.1294,
+                                            0.2392
+                                          ]
+                                        },
+                                        "LineJoinMode": "Bevel"
+                                      }
+                                    },
+                                    {
+                                      "className": "UITextSizeConstraint",
+                                      "name": "SizeCap",
+                                      "properties": {
+                                        "MaxTextSize": 59
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "className": "Frame",
+                              "name": "EquippedTag",
+                              "properties": {
+                                "Size": {
+                                  "UDim2": [
+                                    [
+                                      1,
+                                      0
+                                    ],
+                                    [
+                                      0,
+                                      132
+                                    ]
+                                  ]
+                                },
+                                "Position": {
+                                  "UDim2": [
+                                    [
+                                      0,
+                                      0
+                                    ],
+                                    [
+                                      1,
+                                      0
+                                    ]
+                                  ]
+                                },
+                                "AnchorPoint": {
+                                  "Vector2": [
+                                    0,
+                                    1
+                                  ]
+                                },
+                                "ZIndex": 0,
+                                "Visible": false,
+                                "BackgroundTransparency": 1
+                              },
+                              "children": [
+                                {
+                                  "className": "Frame",
+                                  "name": "Shadow",
+                                  "properties": {
+                                    "Size": {
+                                      "UDim2": [
+                                        [
+                                          1,
+                                          0
+                                        ],
+                                        [
+                                          1,
+                                          0
+                                        ]
+                                      ]
+                                    },
+                                    "Position": {
+                                      "UDim2": [
+                                        [
+                                          0,
+                                          0
+                                        ],
+                                        [
+                                          0,
+                                          9
+                                        ]
+                                      ]
+                                    },
+                                    "ZIndex": 0,
+                                    "BackgroundColor3": {
+                                      "Color3": [
+                                        0.4431,
+                                        0.4588,
+                                        0.5373
+                                      ]
+                                    }
+                                  },
+                                  "children": [
+                                    {
+                                      "className": "UICorner",
+                                      "name": "Corner",
+                                      "properties": {
+                                        "CornerRadius": {
+                                          "UDim": [
+                                            0.2,
+                                            0
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "className": "UIStroke",
+                                      "name": "Stroke",
+                                      "properties": {
+                                        "Thickness": 6,
+                                        "ApplyStrokeMode": "Border",
+                                        "Color": {
+                                          "Color3": [
+                                            0.0784,
+                                            0.1294,
+                                            0.2392
+                                          ]
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "className": "Frame",
+                                  "name": "Face",
+                                  "properties": {
+                                    "Size": {
+                                      "UDim2": [
+                                        [
+                                          1,
+                                          0
+                                        ],
+                                        [
+                                          1,
+                                          0
+                                        ]
+                                      ]
+                                    },
+                                    "Position": {
+                                      "UDim2": [
+                                        [
+                                          0,
+                                          0
+                                        ],
+                                        [
+                                          0,
+                                          0
+                                        ]
+                                      ]
+                                    },
+                                    "ZIndex": 1,
+                                    "BackgroundColor3": {
+                                      "Color3": [
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                      ]
+                                    }
+                                  },
+                                  "children": [
+                                    {
+                                      "className": "UICorner",
+                                      "name": "Corner",
+                                      "properties": {
+                                        "CornerRadius": {
+                                          "UDim": [
+                                            0.2,
+                                            0
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "className": "UIGradient",
+                                      "name": "Gradient",
+                                      "properties": {
+                                        "Rotation": -90,
+                                        "Color": {
+                                          "ColorSequence": {
+                                            "keypoints": [
+                                              {
+                                                "time": 0,
+                                                "color": [
+                                                  0.7176,
+                                                  0.7647,
+                                                  0.8157
+                                                ]
+                                              },
+                                              {
+                                                "time": 1,
+                                                "color": [
+                                                  0.9373,
+                                                  0.9451,
+                                                  0.9569
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "className": "UIStroke",
+                                      "name": "Stroke",
+                                      "properties": {
+                                        "Thickness": 6,
+                                        "ApplyStrokeMode": "Border",
+                                        "Color": {
+                                          "Color3": [
+                                            0.0784,
+                                            0.1294,
+                                            0.2392
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "className": "TextLabel",
+                                      "name": "Label",
+                                      "properties": {
+                                        "Size": {
+                                          "UDim2": [
+                                            [
+                                              1,
+                                              -16
+                                            ],
+                                            [
+                                              1,
+                                              0
+                                            ]
+                                          ]
+                                        },
+                                        "Position": {
+                                          "UDim2": [
+                                            [
+                                              0.5,
+                                              0
+                                            ],
+                                            [
+                                              0.5,
+                                              0
+                                            ]
+                                          ]
+                                        },
+                                        "AnchorPoint": {
+                                          "Vector2": [
+                                            0.5,
+                                            0.5
+                                          ]
+                                        },
+                                        "ZIndex": 0,
+                                        "BackgroundTransparency": 1,
+                                        "Text": "EQUIPPED",
+                                        "TextScaled": true,
+                                        "FontFace": {
+                                          "Font": {
+                                            "family": "rbxasset://fonts/families/FredokaOne.json",
+                                            "weight": "Regular",
+                                            "style": "Normal"
+                                          }
+                                        },
+                                        "TextColor3": {
+                                          "Color3": [
+                                            1.0,
+                                            1.0,
+                                            1.0
+                                          ]
+                                        },
+                                        "TextXAlignment": "Center"
+                                      },
+                                      "children": [
+                                        {
+                                          "className": "UIStroke",
+                                          "name": "Stroke",
+                                          "properties": {
+                                            "Thickness": 5,
+                                            "ApplyStrokeMode": "Border",
+                                            "Color": {
+                                              "Color3": [
+                                                0.0784,
+                                                0.1294,
+                                                0.2392
+                                              ]
+                                            },
+                                            "LineJoinMode": "Bevel"
+                                          }
+                                        },
+                                        {
+                                          "className": "UITextSizeConstraint",
+                                          "name": "SizeCap",
+                                          "properties": {
+                                            "MaxTextSize": 59
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "className": "TextButton",
+                              "name": "BuyButton",
+                              "properties": {
+                                "Size": {
+                                  "UDim2": [
+                                    [
+                                      1,
+                                      0
+                                    ],
+                                    [
+                                      0,
+                                      132
+                                    ]
+                                  ]
+                                },
+                                "Position": {
+                                  "UDim2": [
+                                    [
+                                      0,
+                                      0
+                                    ],
+                                    [
+                                      1,
+                                      0
+                                    ]
+                                  ]
+                                },
+                                "AnchorPoint": {
+                                  "Vector2": [
+                                    0,
+                                    1
+                                  ]
+                                },
+                                "ZIndex": 0,
+                                "BackgroundTransparency": 1,
+                                "Text": "",
+                                "AutoButtonColor": false
+                              },
+                              "attributes": {
+                                "HoverScale": 1.08,
+                                "HoverRotate": 3.0,
+                                "HoverTime": 0.12,
+                                "HoverStyle": "Back",
+                                "PressScale": 0.92,
+                                "PressTime": 0.06
+                              },
+                              "children": [
+                                {
+                                  "className": "Frame",
+                                  "name": "Shadow",
+                                  "properties": {
+                                    "Size": {
+                                      "UDim2": [
+                                        [
+                                          1,
+                                          0
+                                        ],
+                                        [
+                                          1,
+                                          0
+                                        ]
+                                      ]
+                                    },
+                                    "Position": {
+                                      "UDim2": [
+                                        [
+                                          0,
+                                          0
+                                        ],
+                                        [
+                                          0,
+                                          9
+                                        ]
+                                      ]
+                                    },
+                                    "ZIndex": 0,
+                                    "BackgroundColor3": {
+                                      "Color3": [
+                                        0.1098,
+                                        0.5412,
+                                        0.1804
+                                      ]
+                                    }
+                                  },
+                                  "children": [
+                                    {
+                                      "className": "UICorner",
+                                      "name": "Corner",
+                                      "properties": {
+                                        "CornerRadius": {
+                                          "UDim": [
+                                            0.2,
+                                            0
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "className": "UIStroke",
+                                      "name": "Stroke",
+                                      "properties": {
+                                        "Thickness": 6,
+                                        "ApplyStrokeMode": "Border",
+                                        "Color": {
+                                          "Color3": [
+                                            0.0784,
+                                            0.1294,
+                                            0.2392
+                                          ]
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "className": "Frame",
+                                  "name": "Face",
+                                  "properties": {
+                                    "Size": {
+                                      "UDim2": [
+                                        [
+                                          1,
+                                          0
+                                        ],
+                                        [
+                                          1,
+                                          0
+                                        ]
+                                      ]
+                                    },
+                                    "Position": {
+                                      "UDim2": [
+                                        [
+                                          0,
+                                          0
+                                        ],
+                                        [
+                                          0,
+                                          0
+                                        ]
+                                      ]
+                                    },
+                                    "ZIndex": 1,
+                                    "BackgroundColor3": {
+                                      "Color3": [
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                      ]
+                                    }
+                                  },
+                                  "children": [
+                                    {
+                                      "className": "UICorner",
+                                      "name": "Corner",
+                                      "properties": {
+                                        "CornerRadius": {
+                                          "UDim": [
+                                            0.2,
+                                            0
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "className": "UIGradient",
+                                      "name": "Gradient",
+                                      "properties": {
+                                        "Rotation": -90,
+                                        "Color": {
+                                          "ColorSequence": {
+                                            "keypoints": [
+                                              {
+                                                "time": 0,
+                                                "color": [
+                                                  0.298,
+                                                  0.8196,
+                                                  0.2157
+                                                ]
+                                              },
+                                              {
+                                                "time": 1,
+                                                "color": [
+                                                  0.4314,
+                                                  0.9608,
+                                                  0.349
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "className": "UIStroke",
+                                      "name": "Stroke",
+                                      "properties": {
+                                        "Thickness": 6,
+                                        "ApplyStrokeMode": "Border",
+                                        "Color": {
+                                          "Color3": [
+                                            0.0784,
+                                            0.1294,
+                                            0.2392
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "className": "UIPadding",
+                                      "name": "Padding",
+                                      "properties": {
+                                        "PaddingTop": {
+                                          "UDim": [
+                                            0,
+                                            10
+                                          ]
+                                        },
+                                        "PaddingBottom": {
+                                          "UDim": [
+                                            0,
+                                            10
+                                          ]
+                                        },
+                                        "PaddingLeft": {
+                                          "UDim": [
+                                            0,
+                                            10
+                                          ]
+                                        },
+                                        "PaddingRight": {
+                                          "UDim": [
+                                            0,
+                                            10
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "className": "UIListLayout",
+                                      "name": "Layout",
+                                      "properties": {
+                                        "FillDirection": "Horizontal",
+                                        "Padding": {
+                                          "UDim": [
+                                            0,
+                                            10
+                                          ]
+                                        },
+                                        "SortOrder": "LayoutOrder",
+                                        "HorizontalAlignment": "Center",
+                                        "VerticalAlignment": "Center"
+                                      }
+                                    },
+                                    {
+                                      "className": "ImageLabel",
+                                      "name": "Currency",
+                                      "properties": {
+                                        "Size": {
+                                          "UDim2": [
+                                            [
+                                              0,
+                                              80
+                                            ],
+                                            [
+                                              0,
+                                              80
+                                            ]
+                                          ]
+                                        },
+                                        "Position": {
+                                          "UDim2": [
+                                            [
+                                              0,
+                                              0
+                                            ],
+                                            [
+                                              0,
+                                              0
+                                            ]
+                                          ]
+                                        },
+                                        "AnchorPoint": {
+                                          "Vector2": [
+                                            0,
+                                            0
+                                          ]
+                                        },
+                                        "ZIndex": 0,
+                                        "BackgroundTransparency": 1,
+                                        "ScaleType": "Fit",
+                                        "LayoutOrder": 0
+                                      },
+                                      "attributes": {
+                                        "PendingIcon": "icon_WinsIcon",
+                                        "IconName": "icon_WinsIcon"
+                                      }
+                                    },
+                                    {
+                                      "className": "TextLabel",
+                                      "name": "PriceLabel",
+                                      "properties": {
+                                        "Size": {
+                                          "UDim2": [
+                                            [
+                                              0,
+                                              150
+                                            ],
+                                            [
+                                              0,
+                                              80
+                                            ]
+                                          ]
+                                        },
+                                        "Position": {
+                                          "UDim2": [
+                                            [
+                                              0,
+                                              0
+                                            ],
+                                            [
+                                              0,
+                                              0
+                                            ]
+                                          ]
+                                        },
+                                        "AnchorPoint": {
+                                          "Vector2": [
+                                            0,
+                                            0
+                                          ]
+                                        },
+                                        "ZIndex": 0,
+                                        "BackgroundTransparency": 1,
+                                        "Text": "<unbound>",
+                                        "TextScaled": true,
+                                        "FontFace": {
+                                          "Font": {
+                                            "family": "rbxasset://fonts/families/FredokaOne.json",
+                                            "weight": "Regular",
+                                            "style": "Normal"
+                                          }
+                                        },
+                                        "TextColor3": {
+                                          "Color3": [
+                                            1.0,
+                                            1.0,
+                                            1.0
+                                          ]
+                                        },
+                                        "TextXAlignment": "Center",
+                                        "LayoutOrder": 1
+                                      },
+                                      "children": [
+                                        {
+                                          "className": "UIStroke",
+                                          "name": "Stroke",
+                                          "properties": {
+                                            "Thickness": 5,
+                                            "ApplyStrokeMode": "Border",
+                                            "Color": {
+                                              "Color3": [
+                                                0.0784,
+                                                0.1294,
+                                                0.2392
+                                              ]
+                                            },
+                                            "LineJoinMode": "Bevel"
+                                          }
+                                        },
+                                        {
+                                          "className": "UITextSizeConstraint",
+                                          "name": "SizeCap",
+                                          "properties": {
+                                            "MaxTextSize": 68
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "className": "TextButton",
+                  "name": "CloseButton",
+                  "properties": {
+                    "Size": {
+                      "UDim2": [
+                        [
+                          0,
+                          132
+                        ],
+                        [
+                          0,
+                          132
+                        ]
+                      ]
+                    },
+                    "Position": {
+                      "UDim2": [
+                        [
+                          1,
+                          30
+                        ],
+                        [
+                          0,
+                          -30
+                        ]
+                      ]
+                    },
+                    "AnchorPoint": {
+                      "Vector2": [
+                        1,
+                        0
+                      ]
+                    },
+                    "ZIndex": 3,
+                    "BackgroundTransparency": 1,
+                    "Text": "",
+                    "AutoButtonColor": false
+                  },
+                  "attributes": {
+                    "HoverScale": 1.08,
+                    "HoverRotate": 3.0,
+                    "HoverTime": 0.12,
+                    "HoverStyle": "Back",
+                    "PressScale": 0.92,
+                    "PressTime": 0.06,
+                    "ClosesPage": true
+                  },
+                  "children": [
+                    {
+                      "className": "Frame",
+                      "name": "Shadow",
+                      "properties": {
+                        "Size": {
+                          "UDim2": [
+                            [
+                              1,
+                              0
+                            ],
+                            [
+                              1,
+                              0
+                            ]
+                          ]
+                        },
+                        "Position": {
+                          "UDim2": [
+                            [
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              9
+                            ]
+                          ]
+                        },
+                        "ZIndex": 3,
+                        "BackgroundColor3": {
+                          "Color3": [
+                            0.6588,
+                            0.3451,
+                            0.1608
+                          ]
+                        }
+                      },
+                      "children": [
+                        {
+                          "className": "UICorner",
+                          "name": "Corner",
+                          "properties": {
+                            "CornerRadius": {
+                              "UDim": [
+                                0.2,
+                                0
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "className": "UIStroke",
+                          "name": "Stroke",
+                          "properties": {
+                            "Thickness": 6,
+                            "ApplyStrokeMode": "Border",
+                            "Color": {
+                              "Color3": [
+                                0.0784,
+                                0.1294,
+                                0.2392
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "className": "Frame",
+                      "name": "Face",
+                      "properties": {
+                        "Size": {
+                          "UDim2": [
+                            [
+                              1,
+                              0
+                            ],
+                            [
+                              1,
+                              0
+                            ]
+                          ]
+                        },
+                        "Position": {
+                          "UDim2": [
+                            [
+                              0,
+                              0
+                            ],
+                            [
+                              0,
+                              0
+                            ]
+                          ]
+                        },
+                        "ZIndex": 4,
+                        "BackgroundColor3": {
+                          "Color3": [
+                            1.0,
+                            1.0,
+                            1.0
+                          ]
+                        }
+                      },
+                      "children": [
+                        {
+                          "className": "UICorner",
+                          "name": "Corner",
+                          "properties": {
+                            "CornerRadius": {
+                              "UDim": [
+                                0.2,
+                                0
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "className": "UIGradient",
+                          "name": "Gradient",
+                          "properties": {
+                            "Rotation": -90,
+                            "Color": {
+                              "ColorSequence": {
+                                "keypoints": [
+                                  {
+                                    "time": 0,
+                                    "color": [
+                                      1.0,
+                                      0.3529,
+                                      0.3059
+                                    ]
+                                  },
+                                  {
+                                    "time": 1,
+                                    "color": [
+                                      1.0,
+                                      0.4471,
+                                      0.4078
+                                    ]
+                                  }
+                                ]
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "className": "UIStroke",
+                          "name": "Stroke",
+                          "properties": {
+                            "Thickness": 6,
+                            "ApplyStrokeMode": "Border",
+                            "Color": {
+                              "Color3": [
+                                0.0784,
+                                0.1294,
+                                0.2392
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "className": "UIPadding",
+                          "name": "Padding",
+                          "properties": {
+                            "PaddingTop": {
+                              "UDim": [
+                                0,
+                                22
+                              ]
+                            },
+                            "PaddingBottom": {
+                              "UDim": [
+                                0,
+                                22
+                              ]
+                            },
+                            "PaddingLeft": {
+                              "UDim": [
+                                0,
+                                22
+                              ]
+                            },
+                            "PaddingRight": {
+                              "UDim": [
+                                0,
+                                22
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "className": "ImageLabel",
+                          "name": "Icon",
+                          "properties": {
+                            "Size": {
+                              "UDim2": [
+                                [
+                                  1,
+                                  0
+                                ],
+                                [
+                                  1,
+                                  0
+                                ]
+                              ]
+                            },
+                            "Position": {
+                              "UDim2": [
+                                [
+                                  0,
+                                  0
+                                ],
+                                [
+                                  0,
+                                  0
+                                ]
+                              ]
+                            },
+                            "AnchorPoint": {
+                              "Vector2": [
+                                0,
+                                0
+                              ]
+                            },
+                            "ZIndex": 0,
+                            "BackgroundTransparency": 1,
+                            "ScaleType": "Fit"
+                          },
+                          "attributes": {
+                            "PendingIcon": "icon_Close",
+                            "IconName": "icon_Close"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

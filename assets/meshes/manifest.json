@@ -31,18 +31,18 @@
    "glow": [
     {
      "pos": [
-      0.0,
       -0.0,
+      0.0,
       0.0
      ],
      "pos_gltf": [
-      -0.0,
-      -0.0,
+      0.0,
+      0.0,
       -0.0
      ],
      "color": "#FFD970",
      "swatch": "amber_core",
-     "area": 6.02
+     "area": 8.13
     }
    ],
    "colours_requested": [
@@ -56,27 +56,27 @@
     {
      "name": "steel",
      "hex": "#969BA0",
-     "area_pct": 46.4
+     "area_pct": 48.1
     },
     {
      "name": "steel_dark",
      "hex": "#5A5F66",
-     "area_pct": 38.6
-    },
-    {
-     "name": "steel_light",
-     "hex": "#C8CCD2",
-     "area_pct": 7.5
+     "area_pct": 33.5
     },
     {
      "name": "amber_core",
      "hex": "#FFD970",
-     "area_pct": 5.8
+     "area_pct": 8.2
+    },
+    {
+     "name": "steel_light",
+     "hex": "#C8CCD2",
+     "area_pct": 7.7
     },
     {
      "name": "amber_glow",
      "hex": "#FFC23A",
-     "area_pct": 1.8
+     "area_pct": 2.4
     }
    ],
    "colours_missing": [],
@@ -182,19 +182,19 @@
      29.8,
      -0.0
     ],
-    "normal": [
-     -0.0,
-     -0.0,
-     -1.0
+    "front_normal": [
+     0.0,
+     0.0,
+     1.0
     ],
     "radius": 3.9,
     "half_thickness": 0.5,
-    "face_centre_plus_z": [
-     -0.0,
+    "front_face_centre": [
+     0.0,
      29.8,
      0.5
     ],
-    "note": "plate is blank on BOTH faces (double-sided solid disc), so it reads from +Z whichever way the importer yaws"
+    "note": "solid disc, blank on BOTH faces, so it reads from +Z whichever way the importer yaws. Put the SurfaceGui part's face just proud of front_face_centre (e.g. +0.05 along front_normal)"
    }
   },
   {
@@ -303,7 +303,7 @@
    "tri_target": null,
    "bounds_studs": [
     7.945,
-    10.15,
+    11.15,
     7.945
    ],
    "target_studs": [
@@ -319,48 +319,48 @@
    "glow": [
     {
      "pos": [
-      -0.087,
-      6.423,
-      0.021
+      -0.045,
+      6.458,
+      -0.0
      ],
      "pos_gltf": [
-      0.087,
-      6.423,
-      -0.021
+      0.045,
+      6.458,
+      0.0
      ],
      "color": "#D0A8FF",
      "swatch": "purple_light",
-     "area": 11.09
+     "area": 11.55
     },
     {
      "pos": [
-      1.934,
-      6.044,
-      -0.351
-     ],
-     "pos_gltf": [
-      -1.934,
-      6.044,
-      0.351
-     ],
-     "color": "#D0A8FF",
-     "swatch": "purple_light",
-     "area": 1.45
-    },
-    {
-     "pos": [
-      -1.997,
-      5.998,
-      0.3
-     ],
-     "pos_gltf": [
-      1.997,
-      5.998,
+      1.796,
+      5.441,
       -0.3
      ],
+     "pos_gltf": [
+      -1.796,
+      5.441,
+      0.3
+     ],
      "color": "#D0A8FF",
      "swatch": "purple_light",
-     "area": 0.92
+     "area": 2.35
+    },
+    {
+     "pos": [
+      -1.809,
+      5.409,
+      0.347
+     ],
+     "pos_gltf": [
+      1.809,
+      5.409,
+      -0.347
+     ],
+     "color": "#D0A8FF",
+     "swatch": "purple_light",
+     "area": 2.05
     }
    ],
    "colours_requested": [
@@ -376,17 +376,17 @@
     {
      "name": "marble",
      "hex": "#FAF7F0",
-     "area_pct": 43.6
+     "area_pct": 43.4
     },
     {
      "name": "gold",
      "hex": "#E8B83A",
-     "area_pct": 17.4
+     "area_pct": 17.3
     },
     {
      "name": "marble_shade",
      "hex": "#DDD8CC",
-     "area_pct": 15.7
+     "area_pct": 13.2
     },
     {
      "name": "purple",
@@ -396,17 +396,17 @@
     {
      "name": "purple_light",
      "hex": "#D0A8FF",
-     "area_pct": 5.7
+     "area_pct": 6.7
     },
     {
      "name": "pink",
      "hex": "#FF7EB8",
-     "area_pct": 2.7
+     "area_pct": 3.8
     },
     {
      "name": "yellow",
      "hex": "#FFD23A",
-     "area_pct": 1.8
+     "area_pct": 2.5
     }
    ],
    "colours_missing": [],
@@ -500,12 +500,12 @@
    "name": "MeadowTree",
    "file": "assets/upload/MeadowTree.glb",
    "kind": "tree",
-   "tris": 536,
+   "tris": 1976,
    "tri_cap": 4000,
    "tri_target": 2500,
    "bounds_studs": [
-    10.983,
-    13.917,
+    11.202,
+    13.959,
     10.651
    ],
    "target_studs": [
@@ -530,27 +530,27 @@
     {
      "name": "leaf_mid",
      "hex": "#5DB33A",
-     "area_pct": 42.3
+     "area_pct": 37.4
     },
     {
      "name": "leaf_dark",
      "hex": "#3E8A2A",
-     "area_pct": 27.9
+     "area_pct": 30.2
     },
     {
      "name": "leaf_light",
      "hex": "#8EDB52",
-     "area_pct": 23.7
+     "area_pct": 26.7
     },
     {
      "name": "wood_mid",
      "hex": "#A06A3A",
-     "area_pct": 3.5
+     "area_pct": 3.3
     },
     {
      "name": "wood_dark",
      "hex": "#6E4424",
-     "area_pct": 2.6
+     "area_pct": 2.5
     }
    ],
    "colours_missing": [],
@@ -567,9 +567,9 @@
    "tri_cap": 5000,
    "tri_target": "3000-8000",
    "bounds_studs": [
-    29.518,
-    19.823,
-    9.669
+    30.506,
+    21.605,
+    9.857
    ],
    "target_studs": [
     30,
@@ -593,27 +593,27 @@
     {
      "name": "sandstone",
      "hex": "#D67A45",
-     "area_pct": 41.6
+     "area_pct": 39.7
     },
     {
      "name": "sandstone_dark",
      "hex": "#B85C33",
-     "area_pct": 27.4
+     "area_pct": 28.8
     },
     {
      "name": "sandstone_light",
      "hex": "#E39A62",
-     "area_pct": 14.4
+     "area_pct": 15.9
     },
     {
      "name": "canyon_tan",
      "hex": "#EBC08A",
-     "area_pct": 11.9
+     "area_pct": 12.2
     },
     {
      "name": "sandstone_deep",
      "hex": "#8E4026",
-     "area_pct": 4.8
+     "area_pct": 3.4
     }
    ],
    "colours_missing": [],
@@ -700,13 +700,13 @@
    "name": "VolcanoBoulder",
    "file": "assets/upload/VolcanoBoulder.glb",
    "kind": "rock",
-   "tris": 140,
+   "tris": 410,
    "tri_cap": 4000,
    "tri_target": 600,
    "bounds_studs": [
-    9.498,
-    7.943,
-    8.726
+    10.0,
+    8.22,
+    9.279
    ],
    "target_studs": [
     9,
@@ -721,91 +721,96 @@
    "glow": [
     {
      "pos": [
-      -3.061,
-      3.248,
-      2.614
+      1.044,
+      4.805,
+      1.798
      ],
      "pos_gltf": [
-      3.061,
-      3.248,
-      -2.614
+      -1.044,
+      4.805,
+      -1.798
      ],
      "color": "#FF9A1F",
      "swatch": "lava_orange",
-     "area": 2.11
+     "area": 129.94
     },
     {
      "pos": [
-      0.739,
-      6.677,
-      -1.94
+      -0.818,
+      1.553,
+      -0.332
      ],
      "pos_gltf": [
-      -0.739,
-      6.677,
-      1.94
+      0.818,
+      1.553,
+      0.332
      ],
      "color": "#FF9A1F",
      "swatch": "lava_orange",
-     "area": 1.27
+     "area": 123.29
     },
     {
      "pos": [
-      3.601,
-      4.168,
-      2.475
+      0.385,
+      4.461,
+      -1.999
      ],
      "pos_gltf": [
-      -3.601,
-      4.168,
-      -2.475
+      -0.385,
+      4.461,
+      1.999
      ],
      "color": "#FF9A1F",
      "swatch": "lava_orange",
-     "area": 1.13
+     "area": 95.14
     },
     {
      "pos": [
-      -0.072,
-      2.014,
-      -3.411
+      -2.664,
+      4.658,
+      0.266
      ],
      "pos_gltf": [
-      0.072,
-      2.014,
-      3.411
+      2.664,
+      4.658,
+      -0.266
      ],
      "color": "#FF9A1F",
      "swatch": "lava_orange",
-     "area": 1.08
+     "area": 86.43
     }
    ],
    "colours_requested": [
     "basalt",
     "basalt_dark",
     "basalt_light",
-    "lava_orange"
+    "lava_yellow"
    ],
    "colours_present": [
     {
+     "name": "lava_orange",
+     "hex": "#FF9A1F",
+     "area_pct": 47.0
+    },
+    {
+     "name": "lava_yellow",
+     "hex": "#FFE45C",
+     "area_pct": 20.0
+    },
+    {
      "name": "basalt",
      "hex": "#3A3438",
-     "area_pct": 43.7
+     "area_pct": 15.0
     },
     {
      "name": "basalt_dark",
      "hex": "#252126",
-     "area_pct": 28.9
+     "area_pct": 9.6
     },
     {
      "name": "basalt_light",
      "hex": "#57505A",
-     "area_pct": 24.3
-    },
-    {
-     "name": "lava_orange",
-     "hex": "#FF9A1F",
-     "area_pct": 3.1
+     "area_pct": 8.4
     }
    ],
    "colours_missing": [],
@@ -933,11 +938,11 @@
    "name": "FloatingIsland_Meadow",
    "file": "assets/upload/FloatingIsland_Meadow.glb",
    "kind": "cliff",
-   "tris": 432,
+   "tris": 576,
    "tri_cap": 1500,
    "tri_target": 1500,
    "bounds_studs": [
-    30.017,
+    30.0,
     18.0,
     40.0
    ],
@@ -963,27 +968,27 @@
     {
      "name": "grass",
      "hex": "#6CCB3C",
-     "area_pct": 42.0
+     "area_pct": 43.2
     },
     {
      "name": "earth_dark",
      "hex": "#4E331F",
-     "area_pct": 27.3
+     "area_pct": 22.9
     },
     {
      "name": "earth",
      "hex": "#7A5232",
-     "area_pct": 20.3
-    },
-    {
-     "name": "steel_dark",
-     "hex": "#5A5F66",
-     "area_pct": 5.5
+     "area_pct": 20.0
     },
     {
      "name": "grass_dark",
      "hex": "#357A22",
-     "area_pct": 4.9
+     "area_pct": 8.0
+    },
+    {
+     "name": "steel_dark",
+     "hex": "#5A5F66",
+     "area_pct": 5.9
     }
    ],
    "colours_missing": [],
@@ -996,11 +1001,11 @@
    "name": "FloatingIsland_Canyon",
    "file": "assets/upload/FloatingIsland_Canyon.glb",
    "kind": "cliff",
-   "tris": 432,
+   "tris": 576,
    "tri_cap": 1500,
    "tri_target": 1500,
    "bounds_studs": [
-    30.095,
+    30.0,
     18.0,
     40.0
    ],
@@ -1026,27 +1031,27 @@
     {
      "name": "canyon_tan",
      "hex": "#EBC08A",
-     "area_pct": 42.0
+     "area_pct": 43.2
     },
     {
      "name": "sandstone",
      "hex": "#D67A45",
-     "area_pct": 25.2
+     "area_pct": 24.2
     },
     {
      "name": "sandstone_dark",
      "hex": "#B85C33",
-     "area_pct": 16.1
+     "area_pct": 16.6
     },
     {
      "name": "sandstone_light",
      "hex": "#E39A62",
-     "area_pct": 11.2
+     "area_pct": 13.4
     },
     {
      "name": "sandstone_deep",
      "hex": "#8E4026",
-     "area_pct": 5.6
+     "area_pct": 2.5
     }
    ],
    "colours_missing": [],
@@ -1059,13 +1064,13 @@
    "name": "FloatingIsland_Glacier",
    "file": "assets/upload/FloatingIsland_Glacier.glb",
    "kind": "cliff",
-   "tris": 432,
+   "tris": 576,
    "tri_cap": 1500,
    "tri_target": 1500,
    "bounds_studs": [
     30.0,
     18.0,
-    40.077
+    40.0
    ],
    "target_studs": [
     30,
@@ -1089,27 +1094,27 @@
     {
      "name": "snow",
      "hex": "#FFFFFF",
-     "area_pct": 46.9
+     "area_pct": 51.1
     },
     {
      "name": "ice_mid",
      "hex": "#7FCDF0",
-     "area_pct": 20.6
+     "area_pct": 18.4
     },
     {
      "name": "ice_light",
      "hex": "#B4E6FA",
-     "area_pct": 20.1
+     "area_pct": 14.6
     },
     {
      "name": "ice_deep",
      "hex": "#4AA6DC",
-     "area_pct": 6.9
+     "area_pct": 10.1
     },
     {
      "name": "ice_dark",
      "hex": "#2C76B8",
-     "area_pct": 5.5
+     "area_pct": 5.8
     }
    ],
    "colours_missing": [],
@@ -1122,11 +1127,11 @@
    "name": "FloatingIsland_Volcano",
    "file": "assets/upload/FloatingIsland_Volcano.glb",
    "kind": "cliff",
-   "tris": 696,
+   "tris": 864,
    "tri_cap": 1500,
    "tri_target": 1500,
    "bounds_studs": [
-    30.07,
+    30.0,
     18.0,
     40.0
    ],
@@ -1143,63 +1148,63 @@
    "glow": [
     {
      "pos": [
-      -8.201,
-      -7.452,
-      10.387
+      -10.656,
+      -4.972,
+      11.92
      ],
      "pos_gltf": [
-      8.201,
-      -7.452,
-      -10.387
+      10.656,
+      -4.972,
+      -11.92
      ],
      "color": "#FF9A1F",
      "swatch": "lava_orange",
-     "area": 33.32
+     "area": 79.15
     },
     {
      "pos": [
-      5.886,
-      -4.543,
-      -16.434
+      11.273,
+      -4.064,
+      -12.352
      ],
      "pos_gltf": [
-      -5.886,
-      -4.543,
-      16.434
+      -11.273,
+      -4.064,
+      12.352
      ],
      "color": "#FF9A1F",
      "swatch": "lava_orange",
-     "area": 18.01
+     "area": 64.29
     },
     {
      "pos": [
-      -7.27,
-      -5.558,
-      -14.172
+      7.864,
+      -5.105,
+      14.841
      ],
      "pos_gltf": [
-      7.27,
-      -5.558,
-      14.172
+      -7.864,
+      -5.105,
+      -14.841
      ],
      "color": "#FF9A1F",
      "swatch": "lava_orange",
-     "area": 17.09
+     "area": 36.6
     },
     {
      "pos": [
-      9.948,
-      -7.553,
-      5.543
+      -5.41,
+      -5.142,
+      -15.293
      ],
      "pos_gltf": [
-      -9.948,
-      -7.553,
-      -5.543
+      5.41,
+      -5.142,
+      15.293
      ],
      "color": "#FF9A1F",
      "swatch": "lava_orange",
-     "area": 12.82
+     "area": 33.44
     }
    ],
    "colours_requested": [
@@ -1207,33 +1212,45 @@
     "basalt",
     "basalt_dark",
     "basalt_light",
-    "lava_orange"
+    "lava_orange",
+    "lava_red",
+    "lava_yellow"
    ],
    "colours_present": [
     {
      "name": "basalt_light",
      "hex": "#57505A",
-     "area_pct": 38.0
-    },
-    {
-     "name": "basalt",
-     "hex": "#3A3438",
-     "area_pct": 31.0
+     "area_pct": 39.3
     },
     {
      "name": "basalt_dark",
      "hex": "#252126",
-     "area_pct": 22.9
+     "area_pct": 33.6
+    },
+    {
+     "name": "basalt",
+     "hex": "#3A3438",
+     "area_pct": 14.6
     },
     {
      "name": "lava_orange",
      "hex": "#FF9A1F",
-     "area_pct": 4.3
+     "area_pct": 6.3
     },
     {
      "name": "ash",
      "hex": "#7A7278",
-     "area_pct": 3.8
+     "area_pct": 3.9
+    },
+    {
+     "name": "lava_red",
+     "hex": "#F2541B",
+     "area_pct": 1.3
+    },
+    {
+     "name": "lava_yellow",
+     "hex": "#FFE45C",
+     "area_pct": 0.9
     }
    ],
    "colours_missing": [],
@@ -1246,7 +1263,7 @@
    "name": "FloatingIsland_Sky",
    "file": "assets/upload/FloatingIsland_Sky.glb",
    "kind": "cliff",
-   "tris": 512,
+   "tris": 1056,
    "tri_cap": 1500,
    "tri_target": 1500,
    "bounds_studs": [
@@ -1277,32 +1294,32 @@
     {
      "name": "marble",
      "hex": "#FAF7F0",
-     "area_pct": 49.8
+     "area_pct": 42.7
     },
     {
      "name": "marble_shade",
      "hex": "#DDD8CC",
-     "area_pct": 30.8
+     "area_pct": 24.1
+    },
+    {
+     "name": "sky_blue",
+     "hex": "#7EC8F5",
+     "area_pct": 11.0
+    },
+    {
+     "name": "white",
+     "hex": "#F4F4F0",
+     "area_pct": 9.4
     },
     {
      "name": "cloud",
      "hex": "#EAF2FA",
-     "area_pct": 6.2
+     "area_pct": 8.1
     },
     {
      "name": "gold",
      "hex": "#E8B83A",
      "area_pct": 4.7
-    },
-    {
-     "name": "sky_blue",
-     "hex": "#7EC8F5",
-     "area_pct": 4.3
-    },
-    {
-     "name": "white",
-     "hex": "#F4F4F0",
-     "area_pct": 4.2
     }
    ],
    "colours_missing": [],

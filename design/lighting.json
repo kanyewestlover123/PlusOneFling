@@ -1,0 +1,412 @@
+{
+ "_note": "PROPOSAL ONLY, not applied anywhere. Each biome = a roblox-map lighting.py preset plus at most two overrides. A side-view course has one Lighting service, so switching per biome needs a runtime blend by player X (zone boundaries from design/layout.json); that is game code, not the map stage. Generate the Luau for one with: python ~/.claude/skills/roblox-map/scripts/lighting.py <preset> -o lighting.lua. Clouds (Terrain.Clouds) under the islands are recommended for every biome: Cover 0.62, Density 0.55 (emit.py lighting_lua).",
+ "biomes": {
+  "Meadow": {
+   "preset": "stylised_day",
+   "overrides": {},
+   "why": "bright cartoon outdoors; the lobby and first four zones are the thumbnail-free default",
+   "resolved": {
+    "note": "warm mid-morning, soft shadows, gentle haze",
+    "Technology": "Future",
+    "ClockTime": 9.6,
+    "GeographicLatitude": 18,
+    "Brightness": 2.4,
+    "ExposureCompensation": 0.05,
+    "Ambient": [
+     58,
+     54,
+     48
+    ],
+    "OutdoorAmbient": [
+     124,
+     122,
+     108
+    ],
+    "ColorShift_Top": [
+     12,
+     10,
+     6
+    ],
+    "ColorShift_Bottom": [
+     0,
+     0,
+     0
+    ],
+    "EnvironmentDiffuseScale": 0.6,
+    "EnvironmentSpecularScale": 0.35,
+    "ShadowSoftness": 0.42,
+    "GlobalShadows": true,
+    "Sky": {
+     "SunAngularSize": 13,
+     "MoonAngularSize": 11,
+     "StarCount": 0,
+     "CelestialBodiesShown": true
+    },
+    "Atmosphere": {
+     "Density": 0.1,
+     "Offset": 0.0,
+     "Color": [
+      232,
+      226,
+      210
+     ],
+     "Decay": [
+      160,
+      168,
+      172
+     ],
+     "Glare": 0.12,
+     "Haze": 0.22
+    },
+    "Bloom": {
+     "Intensity": 0.42,
+     "Size": 20,
+     "Threshold": 0.95
+    },
+    "ColorCorrection": {
+     "Brightness": 0.015,
+     "Contrast": 0.1,
+     "Saturation": 0.14,
+     "TintColor": [
+      255,
+      252,
+      244
+     ]
+    },
+    "SunRays": {
+     "Intensity": 0.05,
+     "Spread": 0.9
+    }
+   }
+  },
+  "Canyon": {
+   "preset": "stylised_day",
+   "overrides": {
+    "ClockTime": 15.5,
+    "Atmosphere.Color": [
+     236,
+     214,
+     186
+    ]
+   },
+   "why": "afternoon sun from the side rakes the arch and the sandstone; warmer haze (one changed value each, from the preset)",
+   "resolved": {
+    "note": "warm mid-morning, soft shadows, gentle haze",
+    "Technology": "Future",
+    "ClockTime": 15.5,
+    "GeographicLatitude": 18,
+    "Brightness": 2.4,
+    "ExposureCompensation": 0.05,
+    "Ambient": [
+     58,
+     54,
+     48
+    ],
+    "OutdoorAmbient": [
+     124,
+     122,
+     108
+    ],
+    "ColorShift_Top": [
+     12,
+     10,
+     6
+    ],
+    "ColorShift_Bottom": [
+     0,
+     0,
+     0
+    ],
+    "EnvironmentDiffuseScale": 0.6,
+    "EnvironmentSpecularScale": 0.35,
+    "ShadowSoftness": 0.42,
+    "GlobalShadows": true,
+    "Sky": {
+     "SunAngularSize": 13,
+     "MoonAngularSize": 11,
+     "StarCount": 0,
+     "CelestialBodiesShown": true
+    },
+    "Atmosphere": {
+     "Density": 0.1,
+     "Offset": 0.0,
+     "Color": [
+      236,
+      214,
+      186
+     ],
+     "Decay": [
+      160,
+      168,
+      172
+     ],
+     "Glare": 0.12,
+     "Haze": 0.22
+    },
+    "Bloom": {
+     "Intensity": 0.42,
+     "Size": 20,
+     "Threshold": 0.95
+    },
+    "ColorCorrection": {
+     "Brightness": 0.015,
+     "Contrast": 0.1,
+     "Saturation": 0.14,
+     "TintColor": [
+      255,
+      252,
+      244
+     ]
+    },
+    "SunRays": {
+     "Intensity": 0.05,
+     "Spread": 0.9
+    }
+   }
+  },
+  "Glacier": {
+   "preset": "overcast",
+   "overrides": {
+    "Atmosphere.Color": [
+     214,
+     226,
+     236
+    ]
+   },
+   "why": "the reference is a flat grey-white sky over blue ice; overcast keeps the ice from blowing out. Ambient stays neutral (lighting.py fact 6: blue ambient x blue albedo turns navy)",
+   "resolved": {
+    "note": "neutral, unflattering, for judging form rather than mood",
+    "Technology": "Future",
+    "ClockTime": 12.0,
+    "GeographicLatitude": 0,
+    "Brightness": 1.6,
+    "ExposureCompensation": 0.0,
+    "Ambient": [
+     92,
+     94,
+     98
+    ],
+    "OutdoorAmbient": [
+     148,
+     152,
+     158
+    ],
+    "ColorShift_Top": [
+     0,
+     0,
+     0
+    ],
+    "ColorShift_Bottom": [
+     0,
+     0,
+     0
+    ],
+    "EnvironmentDiffuseScale": 0.85,
+    "EnvironmentSpecularScale": 0.2,
+    "ShadowSoftness": 1.0,
+    "GlobalShadows": true,
+    "Sky": {
+     "SunAngularSize": 8,
+     "StarCount": 0,
+     "CelestialBodiesShown": false
+    },
+    "Atmosphere": {
+     "Density": 0.2,
+     "Offset": 0.0,
+     "Color": [
+      214,
+      226,
+      236
+     ],
+     "Decay": [
+      182,
+      188,
+      196
+     ],
+     "Glare": 0.0,
+     "Haze": 0.7
+    },
+    "Bloom": {
+     "Intensity": 0.1,
+     "Size": 18,
+     "Threshold": 1.1
+    },
+    "ColorCorrection": {
+     "Brightness": 0.0,
+     "Contrast": 0.0,
+     "Saturation": -0.05,
+     "TintColor": [
+      255,
+      255,
+      255
+     ]
+    },
+    "SunRays": {
+     "Intensity": 0.0,
+     "Spread": 1.0
+    }
+   }
+  },
+  "Volcano": {
+   "preset": "golden_hour",
+   "overrides": {
+    "Atmosphere.Color": [
+     190,
+     150,
+     120
+    ],
+    "Atmosphere.Density": 0.14
+   },
+   "why": "low warm sun makes the lava_orange accents read against near-black basalt; density stays inside the 0.08-0.15 outdoor band (fact 3)",
+   "resolved": {
+    "note": "low warm sun, long shadows, strong rim - best for thumbnails",
+    "Technology": "Future",
+    "ClockTime": 17.1,
+    "GeographicLatitude": 41,
+    "Brightness": 2.1,
+    "ExposureCompensation": 0.22,
+    "Ambient": [
+     46,
+     40,
+     44
+    ],
+    "OutdoorAmbient": [
+     116,
+     100,
+     96
+    ],
+    "ColorShift_Top": [
+     38,
+     22,
+     6
+    ],
+    "ColorShift_Bottom": [
+     8,
+     6,
+     14
+    ],
+    "EnvironmentDiffuseScale": 0.5,
+    "EnvironmentSpecularScale": 0.45,
+    "ShadowSoftness": 0.5,
+    "GlobalShadows": true,
+    "Sky": {
+     "SunAngularSize": 21,
+     "StarCount": 0,
+     "CelestialBodiesShown": true
+    },
+    "Atmosphere": {
+     "Density": 0.14,
+     "Offset": 0.15,
+     "Color": [
+      190,
+      150,
+      120
+     ],
+     "Decay": [
+      150,
+      122,
+      128
+     ],
+     "Glare": 0.45,
+     "Haze": 0.9
+    },
+    "Bloom": {
+     "Intensity": 0.75,
+     "Size": 26,
+     "Threshold": 0.86
+    },
+    "ColorCorrection": {
+     "Brightness": 0.0,
+     "Contrast": 0.14,
+     "Saturation": 0.2,
+     "TintColor": [
+      255,
+      246,
+      232
+     ]
+    },
+    "SunRays": {
+     "Intensity": 0.14,
+     "Spread": 0.86
+    }
+   }
+  },
+  "Stratosphere": {
+   "preset": "golden_hour",
+   "overrides": {},
+   "why": "reference: sunset backlight over a cloud sea - silhouettes, not detail",
+   "resolved": {
+    "note": "low warm sun, long shadows, strong rim - best for thumbnails",
+    "Technology": "Future",
+    "ClockTime": 17.1,
+    "GeographicLatitude": 41,
+    "Brightness": 2.1,
+    "ExposureCompensation": 0.22,
+    "Ambient": [
+     46,
+     40,
+     44
+    ],
+    "OutdoorAmbient": [
+     116,
+     100,
+     96
+    ],
+    "ColorShift_Top": [
+     38,
+     22,
+     6
+    ],
+    "ColorShift_Bottom": [
+     8,
+     6,
+     14
+    ],
+    "EnvironmentDiffuseScale": 0.5,
+    "EnvironmentSpecularScale": 0.45,
+    "ShadowSoftness": 0.5,
+    "GlobalShadows": true,
+    "Sky": {
+     "SunAngularSize": 21,
+     "StarCount": 0,
+     "CelestialBodiesShown": true
+    },
+    "Atmosphere": {
+     "Density": 0.15,
+     "Offset": 0.15,
+     "Color": [
+      255,
+      226,
+      190
+     ],
+     "Decay": [
+      150,
+      122,
+      128
+     ],
+     "Glare": 0.45,
+     "Haze": 0.9
+    },
+    "Bloom": {
+     "Intensity": 0.75,
+     "Size": 26,
+     "Threshold": 0.86
+    },
+    "ColorCorrection": {
+     "Brightness": 0.0,
+     "Contrast": 0.14,
+     "Saturation": 0.2,
+     "TintColor": [
+      255,
+      246,
+      232
+     ]
+    },
+    "SunRays": {
+     "Intensity": 0.14,
+     "Spread": 0.86
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "name": "ZoneToast",
+ "theme": "../theme_fling.json",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "kind": "overlay",
+ "ignoreGuiInset": true,
+ "children": [
+  {
+   "type": "panel",
+   "name": "Toast",
+   "colour": "yellow",
+   "size": [
+    0,
+    800,
+    0,
+    190
+   ],
+   "children": [
+    {
+     "type": "icon",
+     "icon": "icon_WinsIcon",
+     "size": [
+      0,
+      150,
+      0,
+      150
+     ],
+     "name": "ToastIcon",
+     "pos": [
+      0,
+      -50,
+      0.5,
+      0
+     ],
+     "anchor": [
+      0,
+      0.5
+     ],
+     "overhang": true
+    },
+    {
+     "type": "label",
+     "text": "<unbound>",
+     "size": [
+      0,
+      620,
+      0,
+      90
+     ],
+     "textColour": "onDark",
+     "align": "center",
+     "textScale": 0.8,
+     "pos": [
+      0,
+      130,
+      0,
+      14
+     ],
+     "textStroke": 6,
+     "name": "ZoneTitle",
+     "samples": [
+      "ZONE 20 REACHED!",
+      "THE FAR SIDE!",
+      "Bought Flame Streak!"
+     ],
+     "_bind": "Headline: 'ZONE N REACHED!' / 'THE FAR SIDE!' (also carries Toast remote text)"
+    },
+    {
+     "type": "label",
+     "text": "<unbound>",
+     "size": [
+      0,
+      620,
+      0,
+      64
+     ],
+     "textColour": "ink",
+     "align": "center",
+     "textScale": 0.85,
+     "pos": [
+      0,
+      130,
+      0,
+      112
+     ],
+     "textStroke": 0,
+     "name": "WinsGained",
+     "samples": [
+      "+12.3Qa Wins",
+      "+120 Wins"
+     ],
+     "_bind": "'+{short(winsForGate)} Wins'; Visible=false for a plain message toast"
+    }
+   ],
+   "pos": [
+    0.5,
+    0,
+    0,
+    220
+   ],
+   "anchor": [
+    0.5,
+    0
+   ]
+  }
+ ],
+ "displayOrder": 6
+}

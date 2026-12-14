@@ -1,0 +1,127 @@
+{
+ "name": "HoldHint",
+ "theme": "../theme_fling.json",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "kind": "overlay",
+ "ignoreGuiInset": true,
+ "children": [
+  {
+   "type": "frame",
+   "name": "Hint",
+   "size": [
+    0,
+    1000,
+    0,
+    250
+   ],
+   "pos": [
+    0.5,
+    0,
+    0,
+    250
+   ],
+   "anchor": [
+    0.5,
+    0
+   ],
+   "children": [
+    {
+     "type": "frame",
+     "name": "Prompts",
+     "size": [
+      1,
+      0,
+      0,
+      120
+     ],
+     "layout": {
+      "type": "list",
+      "dir": "x",
+      "gap": 24,
+      "align": "center"
+     },
+     "children": [
+      {
+       "type": "label",
+       "text": "HOLD",
+       "size": [
+        0,
+        300,
+        0,
+        120
+       ],
+       "textColour": "yellow",
+       "align": "center",
+       "textScale": 0.85,
+       "textStroke": 6,
+       "name": "HoldPrompt",
+       "_bind": "Shown while the player should hold; the controller pulses it (UIScale)"
+      },
+      {
+       "type": "icon",
+       "icon": "icon_ArrowRight",
+       "size": [
+        0,
+        110,
+        0,
+        110
+       ],
+       "name": "Arrow",
+       "_bind": "Points from HOLD to RELEASE; may be rotated toward the next ring"
+      },
+      {
+       "type": "label",
+       "text": "RELEASE",
+       "size": [
+        0,
+        470,
+        0,
+        120
+       ],
+       "textColour": "onDark",
+       "align": "center",
+       "textScale": 0.85,
+       "textStroke": 6,
+       "name": "ReleasePrompt",
+       "_bind": "Highlighted when the swing angle is past the release point"
+      }
+     ],
+     "transparent": true
+    },
+    {
+     "type": "label",
+     "text": "<unbound>",
+     "size": [
+      1,
+      0,
+      0,
+      104
+     ],
+     "textColour": "onDark",
+     "align": "center",
+     "textScale": 0.42,
+     "pos": [
+      0,
+      0,
+      0,
+      140
+     ],
+     "textStroke": 5,
+     "wrap": true,
+     "name": "HintLabel",
+     "samples": [
+      "Your power grows every second - stand on a training pad!",
+      "HOLD click or Space to grab the ring",
+      "Walk to the edge ->"
+     ],
+     "_bind": "Tutorial / input hint text (device-specific wording, e.g. 'HOLD the screen'); Visible=false when empty"
+    }
+   ],
+   "transparent": true
+  }
+ ],
+ "displayOrder": 5
+}

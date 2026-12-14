@@ -1,0 +1,184 @@
+{
+  "map": "World",
+  "result": "PASS",
+  "checks": [
+    {
+      "id": "P1",
+      "title": "Grounding",
+      "status": "PASS",
+      "detail": "every part with a declared grounding sits as declared",
+      "rows": []
+    },
+    {
+      "id": "P2",
+      "title": "Standable surface",
+      "status": "PASS",
+      "detail": "2284 nodes across 21 walk-connected components",
+      "rows": [
+        "note: 11 component(s) made only of decoration were not analysed: decoration is never a declared destination"
+      ]
+    },
+    {
+      "id": "P3",
+      "title": "Intent match",
+      "status": "PASS",
+      "detail": "every surface is reachable exactly as declared",
+      "rows": []
+    },
+    {
+      "id": "P2b",
+      "title": "Recovery margin",
+      "status": "PASS",
+      "detail": "no return route runs the climb budget to zero",
+      "rows": []
+    },
+    {
+      "id": "P4",
+      "title": "Anchor legitimacy",
+      "status": "PASS",
+      "detail": "every declared anchor is solid, visible and in range",
+      "rows": []
+    },
+    {
+      "id": "P5",
+      "title": "Sightlines",
+      "status": "INFO",
+      "detail": "no sightline band declared",
+      "rows": []
+    },
+    {
+      "id": "P6",
+      "title": "Overlap",
+      "status": "PASS",
+      "detail": "no structural parts interpenetrate (22 structural, 480 decorative skipped)",
+      "rows": []
+    },
+    {
+      "id": "P7",
+      "title": "Role coverage",
+      "status": "PASS",
+      "detail": "every shipped movement tech has somewhere to live",
+      "rows": [
+        "roles: arena_floorx22, hubx1, main_routex22"
+      ]
+    },
+    {
+      "id": "P8",
+      "title": "Symmetry",
+      "status": "INFO",
+      "detail": "no congruent ring of 3 or more parts to check",
+      "rows": []
+    },
+    {
+      "id": "P9",
+      "title": "Ring-out counterplay",
+      "status": "PASS",
+      "detail": "ring-out declares no counterplay; the fall is clear to the kill plane and fatal by design",
+      "rows": [
+        "FarSide: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "LobbyIsland: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform1: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform10: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform11: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform12: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform13: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform14: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform15: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform16: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform17: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform18: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform19: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform2: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform20: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform3: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform4: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform5: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform6: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform7: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform8: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')",
+        "Platform9: falls 120 studs to the ring-out at y=-120 in 1.31s, unrecoverable by declaration (counterplay 'none')"
+      ]
+    },
+    {
+      "id": "P10",
+      "title": "Coplanar surfaces",
+      "status": "PASS",
+      "detail": "no coplanar overlapping faces",
+      "rows": []
+    },
+    {
+      "id": "P11",
+      "title": "Empty space",
+      "status": "PASS",
+      "detail": "0% of 80 sampled cells have nothing within 26 studs (budget 22%)",
+      "rows": []
+    },
+    {
+      "id": "P12",
+      "title": "Entrances",
+      "status": "INFO",
+      "detail": "no part declares a facing",
+      "rows": []
+    },
+    {
+      "id": "P13",
+      "title": "Feature dressing",
+      "status": "INFO",
+      "detail": "no water or landmark declared",
+      "rows": []
+    },
+    {
+      "id": "P14",
+      "title": "Props in water",
+      "status": "INFO",
+      "detail": "no water declared",
+      "rows": []
+    },
+    {
+      "id": "P15",
+      "title": "Clear routes",
+      "status": "PASS",
+      "detail": "22 route surface(s) are walkable end to end",
+      "rows": []
+    },
+    {
+      "id": "P16",
+      "title": "Enclosure",
+      "status": "INFO",
+      "detail": "open edges by declaration: The void IS the boundary: a missed fling or a walk off the lobby falls to KillPlaneY -120 and respawns (RespawnSeconds 1). The course is held to Z=0 by the runtime side plane (GameConfig.SidePlaneZ), not by walls, and the +X launch edge must stay open.",
+      "rows": []
+    },
+    {
+      "id": "P21",
+      "title": "Performance budget",
+      "status": "PASS",
+      "detail": "10 unique meshes, 480 placements, ~346,816 triangles, 502 instances, 502 shadow casters",
+      "rows": []
+    },
+    {
+      "id": "P17",
+      "title": "Keep-out volumes",
+      "status": "PASS",
+      "detail": "71 keep-out volume(s) hold nothing but what they allow (502 boxes tested)",
+      "rows": []
+    },
+    {
+      "id": "P18",
+      "title": "Connected points",
+      "status": "PASS",
+      "detail": "all 10 points share walk component 0",
+      "rows": [
+        "(-40, 0, 0) -> node on LobbyIsland (2.0 studs away), walk component 0",
+        "(-20, 0, -18) -> node on LobbyIsland (2.8 studs away), walk component 0",
+        "(0, 0, -18) -> node on LobbyIsland (2.8 studs away), walk component 0",
+        "(20, 0, -18) -> node on LobbyIsland (2.8 studs away), walk component 0",
+        "(40, 0, -18) -> node on LobbyIsland (2.8 studs away), walk component 0",
+        "(40, 0, 18) -> node on LobbyIsland (2.8 studs away), walk component 0",
+        "(-20, 0, 18) -> node on LobbyIsland (2.8 studs away), walk component 0",
+        "(0, 0, 18) -> node on LobbyIsland (2.8 studs away), walk component 0",
+        "(58, 0, 0) -> node on LobbyIsland (0.0 studs away), walk component 0",
+        "(88, 0, 0) -> node on Platform1 (2.0 studs away), walk component 0"
+      ]
+    }
+  ]
+}

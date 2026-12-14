@@ -1,0 +1,88 @@
+{
+ "meshes": {
+  "MeadowTree": {
+   "tris": 1976,
+   "kind": "tree",
+   "textures": [
+    "FlingPalette"
+   ],
+   "src": "assets/meshes/manifest.json (measured)"
+  },
+  "CanyonRockArch": {
+   "tris": 622,
+   "kind": "arch",
+   "textures": [
+    "FlingPalette"
+   ],
+   "src": "assets/meshes/manifest.json (measured)"
+  },
+  "GlacierCrystal": {
+   "tris": 160,
+   "kind": "rock",
+   "textures": [
+    "FlingPalette"
+   ],
+   "src": "assets/meshes/manifest.json (measured)"
+  },
+  "VolcanoBoulder": {
+   "tris": 410,
+   "kind": "rock",
+   "textures": [
+    "FlingPalette"
+   ],
+   "src": "assets/meshes/manifest.json (measured)",
+   "trisBudget": 600,
+   "trisBudgetReason": "over the skill's rock class (300) but built to the mesh stage's own target 600 (manifest tri_target); background decor, never closer than 30 studs to the camera plane"
+  },
+  "SkyBalloon": {
+   "tris": 610,
+   "kind": "prop",
+   "textures": [
+    "FlingPalette"
+   ],
+   "src": "assets/meshes/manifest.json (measured)",
+   "trisBudget": 1200,
+   "trisBudgetReason": "sky decor seen at 60-250 studs, a 10x16 silhouette: the palm class (1200), not a 300-tri small prop"
+  },
+  "FloatingIsland_Meadow": {
+   "tris": 576,
+   "kind": "cliff",
+   "textures": [
+    "FlingPalette"
+   ],
+   "src": "assets/meshes/manifest.json (measured)"
+  },
+  "FloatingIsland_Canyon": {
+   "tris": 576,
+   "kind": "cliff",
+   "textures": [
+    "FlingPalette"
+   ],
+   "src": "assets/meshes/manifest.json (measured)"
+  },
+  "FloatingIsland_Glacier": {
+   "tris": 576,
+   "kind": "cliff",
+   "textures": [
+    "FlingPalette"
+   ],
+   "src": "assets/meshes/manifest.json (measured)"
+  },
+  "FloatingIsland_Volcano": {
+   "tris": 864,
+   "kind": "cliff",
+   "textures": [
+    "FlingPalette"
+   ],
+   "src": "assets/meshes/manifest.json (measured)"
+  },
+  "FloatingIsland_Sky": {
+   "tris": 1056,
+   "kind": "cliff",
+   "textures": [
+    "FlingPalette"
+   ],
+   "src": "assets/meshes/manifest.json (measured)"
+  }
+ }
+}

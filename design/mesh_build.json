@@ -322,11 +322,11 @@
     },
     {
      "prim": "ico",
-     "r": 0.85,
+     "r": 1.1,
      "subdiv": 1,
      "scale": [
       1,
-      0.8,
+      0.52,
       1
      ],
      "color": "amber_core",
@@ -343,19 +343,19 @@
      "profile": [
       [
        0,
-       -0.28
+       -0.2
       ],
       [
-       1.1,
-       -0.28
+       0.8,
+       -0.2
       ],
       [
-       1.1,
-       0.28
+       0.8,
+       0.2
       ],
       [
        0,
-       0.28
+       0.2
       ]
      ],
      "seg": 8,
@@ -365,8 +365,7 @@
       0,
       0
      ],
-     "color": "steel_dark",
-     "rules": []
+     "color": "steel_dark"
     },
     {
      "prim": "lathe",
@@ -395,7 +394,7 @@
       0
      ],
      "pos": [
-      0.95,
+      0.9,
       0,
       0
      ],
@@ -404,8 +403,7 @@
       "axis": "y",
       "offset": 45
      },
-     "color": "steel_dark",
-     "rules": []
+     "color": "steel_dark"
     }
    ]
   },
@@ -480,8 +478,7 @@
       0,
       4
      ],
-     "color": "steel_light",
-     "rules": []
+     "color": "steel_light"
     },
     {
      "prim": "box",
@@ -508,8 +505,7 @@
       0,
       -5
      ],
-     "color": "steel",
-     "rules": []
+     "color": "steel"
     },
     {
      "prim": "box",
@@ -536,8 +532,7 @@
       0,
       3
      ],
-     "color": "steel_light",
-     "rules": []
+     "color": "steel_light"
     },
     {
      "prim": "box",
@@ -559,8 +554,7 @@
        20.8
       ]
      ],
-     "color": "steel_dark",
-     "rules": []
+     "color": "steel_dark"
     },
     {
      "prim": "box",
@@ -597,8 +591,7 @@
       0,
       19.0
      ],
-     "color": "wood_dark",
-     "rules": []
+     "color": "wood_dark"
     },
     {
      "prim": "box",
@@ -620,8 +613,7 @@
        23.0
       ]
      ],
-     "color": "steel_dark",
-     "rules": []
+     "color": "steel_dark"
     },
     {
      "prim": "box",
@@ -636,8 +628,7 @@
       0,
       25.0
      ],
-     "color": "wood_dark",
-     "rules": []
+     "color": "wood_dark"
     },
     {
      "prim": "lathe",
@@ -711,8 +702,7 @@
       29.8
      ],
      "color": "marble",
-     "tag": "sign",
-     "rules": []
+     "tag": "sign"
     }
    ]
   },
@@ -801,8 +791,7 @@
      ],
      "closed": true,
      "seg": 24,
-     "color": "glow_cyan",
-     "rules": []
+     "color": "glow_cyan"
     },
     {
      "prim": "lathe",
@@ -852,8 +841,7 @@
      ],
      "r": 0.24,
      "seg": 8,
-     "color": "steel_light",
-     "rules": []
+     "color": "steel_light"
     },
     {
      "prim": "lathe",
@@ -893,8 +881,7 @@
        1.35
       ]
      ],
-     "color": "charcoal",
-     "rules": []
+     "color": "charcoal"
     },
     {
      "prim": "lathe",
@@ -934,8 +921,7 @@
        1.35
       ]
      ],
-     "color": "steel_dark",
-     "rules": []
+     "color": "steel_dark"
     }
    ]
   },
@@ -990,19 +976,19 @@
       ],
       [
        1.5,
-       4.6
+       4.0
       ],
       [
        2.6,
-       5.3
+       4.7
       ],
       [
        2.8,
-       5.8
+       5.2
       ],
       [
        0,
-       5.8
+       5.2
       ]
      ],
      "seg": 8,
@@ -1018,7 +1004,7 @@
         ]
        ],
        "zmin": 2.3,
-       "zmax": 5.0
+       "zmax": 4.4
       },
       {
        "type": "normal",
@@ -1028,10 +1014,10 @@
       },
       {
        "type": "bands",
-       "zmin": 5.0,
+       "zmin": 4.4,
        "stops": [
         [
-         5.0,
+         4.4,
          "purple"
         ]
        ]
@@ -1043,19 +1029,19 @@
      "profile": [
       [
        0,
-       5.5
+       4.9
       ],
       [
-       1.05,
-       6.3
+       1.0,
+       5.8
       ],
       [
-       0.95,
-       7.3
+       0.9,
+       7.7
       ],
       [
        0,
-       7.95
+       8.6
       ]
      ],
      "seg": 6,
@@ -1095,15 +1081,14 @@
      "pos": [
       1.3,
       0.3,
-      5.3
+      4.8
      ],
      "rot": [
       0,
       28,
       0
      ],
-     "color": "purple_light",
-     "rules": []
+     "color": "purple_light"
     },
     {
      "prim": "lathe",
@@ -1129,22 +1114,21 @@
      "pos": [
       -1.3,
       -0.3,
-      5.3
+      4.8
      ],
      "rot": [
       0,
       -28,
       0
      ],
-     "color": "purple_light",
-     "rules": []
+     "color": "purple_light"
     },
     {
      "prim": "star",
      "points": 5,
-     "r_out": 1.15,
-     "r_in": 0.5,
-     "depth": 0.6,
+     "r_out": 1.4,
+     "r_in": 0.6,
+     "depth": 0.7,
      "rot": [
       90,
       0,
@@ -1153,7 +1137,7 @@
      "pos": [
       0,
       0,
-      9.0
+      9.75
      ],
      "color": "yellow",
      "rules": [
@@ -1196,8 +1180,7 @@
       -2.9,
       1.7
      ],
-     "color": "wood_mid",
-     "rules": []
+     "color": "wood_mid"
     },
     {
      "prim": "box",
@@ -1212,8 +1195,7 @@
       -2.9,
       3.55
      ],
-     "color": "wood_light",
-     "rules": []
+     "color": "wood_light"
     },
     {
      "prim": "box",
@@ -1228,8 +1210,7 @@
       3.4,
       3.8
      ],
-     "color": "wood_dark",
-     "rules": []
+     "color": "wood_dark"
     },
     {
      "prim": "box",
@@ -1251,8 +1232,7 @@
        1.7
       ]
      ],
-     "color": "wood_mid",
-     "rules": []
+     "color": "wood_mid"
     },
     {
      "prim": "lathe",
@@ -1287,8 +1267,7 @@
        0
       ]
      ],
-     "color": "wood_dark",
-     "rules": []
+     "color": "wood_dark"
     },
     {
      "prim": "lathe",
@@ -1323,8 +1302,7 @@
        0
       ]
      ],
-     "color": "wood_dark",
-     "rules": []
+     "color": "wood_dark"
     },
     {
      "prim": "box",
@@ -1360,8 +1338,7 @@
        8.6
       ]
      ],
-     "color": "red",
-     "rules": []
+     "color": "red"
     },
     {
      "prim": "box",
@@ -1397,8 +1374,7 @@
        8.6
       ]
      ],
-     "color": "white",
-     "rules": []
+     "color": "white"
     },
     {
      "prim": "box",
@@ -1412,8 +1388,7 @@
       -4.62,
       7.05
      ],
-     "color": "red_dark",
-     "rules": []
+     "color": "red_dark"
     },
     {
      "prim": "lathe",
@@ -1463,8 +1438,7 @@
        6.75
       ]
      ],
-     "color": "red",
-     "rules": []
+     "color": "red"
     },
     {
      "prim": "lathe",
@@ -1514,8 +1488,7 @@
        6.75
       ]
      ],
-     "color": "white",
-     "rules": []
+     "color": "white"
     },
     {
      "prim": "rod",
@@ -1531,8 +1504,7 @@
      ],
      "r": 0.12,
      "seg": 6,
-     "color": "wood_dark",
-     "rules": []
+     "color": "wood_dark"
     },
     {
      "prim": "rod",
@@ -1565,8 +1537,7 @@
        5.95
       ]
      ],
-     "color": "rope_dark",
-     "rules": []
+     "color": "rope_dark"
     },
     {
      "prim": "torus",
@@ -1736,7 +1707,7 @@
     {
      "prim": "ico",
      "r": 4.0,
-     "subdiv": 2,
+     "subdiv": 3,
      "pos": [
       0,
       0,
@@ -1764,7 +1735,7 @@
     {
      "prim": "ico",
      "r": 2.7,
-     "subdiv": 2,
+     "subdiv": 3,
      "pos": [
       2.9,
       0.5,
@@ -1792,7 +1763,7 @@
     {
      "prim": "ico",
      "r": 2.8,
-     "subdiv": 2,
+     "subdiv": 3,
      "pos": [
       -2.8,
       -0.4,
@@ -1820,7 +1791,7 @@
     {
      "prim": "ico",
      "r": 2.6,
-     "subdiv": 2,
+     "subdiv": 3,
      "pos": [
       0.4,
       -2.6,
@@ -1848,7 +1819,7 @@
     {
      "prim": "ico",
      "r": 2.7,
-     "subdiv": 2,
+     "subdiv": 3,
      "pos": [
       -0.3,
       2.7,
@@ -1876,7 +1847,7 @@
     {
      "prim": "ico",
      "r": 2.6,
-     "subdiv": 2,
+     "subdiv": 3,
      "pos": [
       0.2,
       0.3,
@@ -1925,133 +1896,133 @@
      "prim": "sweep",
      "path": [
       [
-       -10.6,
+       -10.4,
        -0.8
       ],
       [
-       -10.542,
-       1.37
+       -10.343,
+       1.563
       ],
       [
-       -10.368,
-       3.508
+       -10.173,
+       3.891
       ],
       [
-       -10.079,
-       5.583
+       -9.889,
+       6.15
       ],
       [
-       -9.676,
-       7.565
+       -9.493,
+       8.309
       ],
       [
-       -9.159,
-       9.425
+       -8.986,
+       10.334
       ],
       [
-       -8.53,
-       11.136
+       -8.369,
+       12.197
       ],
       [
-       -7.789,
-       12.673
+       -7.642,
+       13.871
       ],
       [
-       -6.936,
-       14.014
+       -6.805,
+       15.33
       ],
       [
-       -5.966,
-       15.138
+       -5.854,
+       16.555
       ],
       [
-       -4.871,
-       16.03
+       -4.779,
+       17.526
       ],
       [
-       -3.627,
-       16.677
+       -3.558,
+       18.23
       ],
       [
-       -2.168,
-       17.069
+       -2.128,
+       18.657
       ],
       [
        0.0,
-       17.2
+       18.8
       ],
       [
-       2.168,
-       17.069
+       2.128,
+       18.657
       ],
       [
-       3.627,
-       16.677
+       3.558,
+       18.23
       ],
       [
-       4.871,
-       16.03
+       4.779,
+       17.526
       ],
       [
-       5.966,
-       15.138
+       5.854,
+       16.555
       ],
       [
-       6.936,
-       14.014
+       6.805,
+       15.33
       ],
       [
-       7.789,
-       12.673
+       7.642,
+       13.871
       ],
       [
-       8.53,
-       11.136
+       8.369,
+       12.197
       ],
       [
-       9.159,
-       9.425
+       8.986,
+       10.334
       ],
       [
-       9.676,
-       7.565
+       9.493,
+       8.309
       ],
       [
-       10.079,
-       5.583
+       9.889,
+       6.15
       ],
       [
-       10.368,
-       3.508
+       10.173,
+       3.891
       ],
       [
-       10.542,
-       1.37
+       10.343,
+       1.563
       ],
       [
-       10.6,
+       10.4,
        -0.8
       ]
      ],
      "sides": 9,
      "rx": [
-      3.9,
-      3.0,
-      2.5,
-      3.0,
-      3.9
+      4.7,
+      3.5,
+      2.9,
+      3.5,
+      4.7
      ],
      "ry": [
-      4.7,
-      4.1,
-      3.6,
-      4.1,
-      4.7
+      4.9,
+      4.4,
+      3.9,
+      4.4,
+      4.9
      ],
      "color": "sandstone",
      "noise": {
-      "amp": 0.55,
-      "scale": 0.35,
+      "amp": 0.75,
+      "scale": 0.22,
       "seed": 7
      },
      "cap_color": "sandstone_dark",
@@ -2086,40 +2057,40 @@
        0
       ],
       [
-       4.3,
+       5.4,
        0
       ],
       [
+       5.2,
+       1.3
+      ],
+      [
        4.2,
-       1.6
+       2.6
       ],
       [
-       3.3,
-       3.5
-      ],
-      [
-       1.6,
-       4.6
+       2.0,
+       3.3
       ],
       [
        0,
-       4.9
+       3.4
       ]
      ],
      "seg": 9,
      "scale": [
       1,
-      1.15,
+      0.92,
       1
      ],
      "pos": [
-      -10.6,
+      -10.2,
       0,
-      -0.4
+      -0.3
      ],
      "noise": {
-      "amp": 0.12,
-      "scale": 0.5,
+      "amp": 0.16,
+      "scale": 0.45,
       "seed": 3,
       "mode": "radial"
      },
@@ -2156,36 +2127,36 @@
        0
       ],
       [
-       4.3,
+       5.4,
        0
       ],
       [
+       5.2,
+       1.3
+      ],
+      [
        4.2,
-       1.6
+       2.6
       ],
       [
-       3.3,
-       3.5
-      ],
-      [
-       1.6,
-       4.6
+       2.0,
+       3.3
       ],
       [
        0,
-       4.9
+       3.4
       ]
      ],
      "seg": 9,
      "scale": [
       1,
-      1.15,
+      0.92,
       1
      ],
      "pos": [
-      10.6,
+      10.2,
       0,
-      -0.4
+      -0.3
      ],
      "rot": [
       0,
@@ -2193,8 +2164,8 @@
       20
      ],
      "noise": {
-      "amp": 0.12,
-      "scale": 0.5,
+      "amp": 0.16,
+      "scale": 0.45,
       "seed": 5,
       "mode": "radial"
      },
@@ -2601,6 +2572,23 @@
    "parts": [
     {
      "prim": "ico",
+     "r": 0.86,
+     "subdiv": 1,
+     "scale": [
+      4.8,
+      4.2,
+      4.6
+     ],
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "color": "lava_yellow",
+     "cap_color": "lava_orange"
+    },
+    {
+     "prim": "ico",
      "r": 1.0,
      "subdiv": 2,
      "scale": [
@@ -2616,9 +2604,33 @@
      "color": "basalt",
      "cap_color": "basalt_dark",
      "noise": {
-      "amp": 0.17,
+      "amp": 0.14,
       "scale": 1.3,
       "seed": 11
+     },
+     "shatter": {
+      "planes": [
+       [
+        1,
+        0.25,
+        0.1,
+        0.12
+       ],
+       [
+        0.15,
+        1,
+        -0.35,
+        -0.08
+       ],
+       [
+        0.25,
+        -0.3,
+        1,
+        0.22
+       ]
+      ],
+      "gap": 0.1,
+      "cut_color": "lava_orange"
      },
      "rules": [
       {
@@ -2630,15 +2642,6 @@
        "type": "normal",
        "max_nz": -0.3,
        "color": "basalt_dark"
-      },
-      {
-       "type": "cracks",
-       "frac": 0.11,
-       "seed": 4,
-       "inset": 0.32,
-       "depth": -0.18,
-       "color": "lava_orange",
-       "zmin": 0.6
       }
      ]
     }
@@ -2747,8 +2750,7 @@
       0,
       6.6
      ],
-     "color": "wood_dark",
-     "rules": []
+     "color": "wood_dark"
     },
     {
      "prim": "lathe",
@@ -2776,8 +2778,7 @@
       0,
       4.4
      ],
-     "color": "steel_dark",
-     "rules": []
+     "color": "steel_dark"
     },
     {
      "prim": "lathe",
@@ -2845,8 +2846,7 @@
       0,
       2.05
      ],
-     "color": "wood_dark",
-     "rules": []
+     "color": "wood_dark"
     },
     {
      "prim": "rod",
@@ -2862,8 +2862,7 @@
      ],
      "r": 0.07,
      "seg": 4,
-     "color": "rope_dark",
-     "rules": []
+     "color": "rope_dark"
     },
     {
      "prim": "rod",
@@ -2879,8 +2878,7 @@
      ],
      "r": 0.07,
      "seg": 4,
-     "color": "rope_dark",
-     "rules": []
+     "color": "rope_dark"
     },
     {
      "prim": "rod",
@@ -2896,8 +2894,7 @@
      ],
      "r": 0.07,
      "seg": 4,
-     "color": "rope_dark",
-     "rules": []
+     "color": "rope_dark"
     },
     {
      "prim": "rod",
@@ -2913,8 +2910,7 @@
      ],
      "r": 0.07,
      "seg": 4,
-     "color": "rope_dark",
-     "rules": []
+     "color": "rope_dark"
     },
     {
      "prim": "rod",
@@ -2930,8 +2926,7 @@
      ],
      "r": 0.06,
      "seg": 4,
-     "color": "steel_dark",
-     "rules": []
+     "color": "steel_dark"
     },
     {
      "prim": "rod",
@@ -2947,8 +2942,7 @@
      ],
      "r": 0.06,
      "seg": 4,
-     "color": "steel_dark",
-     "rules": []
+     "color": "steel_dark"
     }
    ]
   },
@@ -2986,32 +2980,44 @@
        -0.9
       ],
       [
-       0.97,
+       0.98,
        -1.9
       ],
       [
-       0.9,
-       -3.8
+       0.93,
+       -2.9
       ],
       [
-       0.8,
+       0.86,
+       -4.4
+      ],
+      [
+       0.78,
        -6.1
       ],
       [
-       0.66,
-       -8.6
+       0.69,
+       -7.7
       ],
       [
-       0.5,
-       -11.2
+       0.58,
+       -9.6
       ],
       [
-       0.34,
-       -13.8
+       0.47,
+       -11.4
       ],
       [
-       0.19,
-       -16.0
+       0.36,
+       -13.2
+      ],
+      [
+       0.24,
+       -15.0
+      ],
+      [
+       0.12,
+       -16.7
       ],
       [
        0,
@@ -3027,12 +3033,13 @@
      ],
      "color": "earth",
      "noise": {
-      "amp": 0.07,
-      "scale": 2.2,
-      "scale_z": 0.3,
+      "amp": 0.13,
+      "scale": 3.1,
+      "scale_z": 0.45,
       "seed": 1,
       "mode": "radial",
-      "lock_above": -1.0
+      "lock_above": -1.0,
+      "one_sided": "in"
      },
      "rules": [
       {
@@ -3111,32 +3118,44 @@
        -0.9
       ],
       [
-       0.97,
+       0.98,
        -1.9
       ],
       [
-       0.9,
-       -3.8
+       0.93,
+       -2.9
       ],
       [
-       0.8,
+       0.86,
+       -4.4
+      ],
+      [
+       0.78,
        -6.1
       ],
       [
-       0.66,
-       -8.6
+       0.69,
+       -7.7
       ],
       [
-       0.5,
-       -11.2
+       0.58,
+       -9.6
       ],
       [
-       0.34,
-       -13.8
+       0.47,
+       -11.4
       ],
       [
-       0.19,
-       -16.0
+       0.36,
+       -13.2
+      ],
+      [
+       0.24,
+       -15.0
+      ],
+      [
+       0.12,
+       -16.7
       ],
       [
        0,
@@ -3152,12 +3171,13 @@
      ],
      "color": "sandstone",
      "noise": {
-      "amp": 0.07,
-      "scale": 2.2,
-      "scale_z": 0.3,
+      "amp": 0.13,
+      "scale": 3.1,
+      "scale_z": 0.45,
       "seed": 2,
       "mode": "radial",
-      "lock_above": -1.0
+      "lock_above": -1.0,
+      "one_sided": "in"
      },
      "rules": [
       {
@@ -3233,32 +3253,44 @@
        -0.9
       ],
       [
-       0.97,
+       0.98,
        -1.9
       ],
       [
-       0.9,
-       -3.8
+       0.93,
+       -2.9
       ],
       [
-       0.8,
+       0.86,
+       -4.4
+      ],
+      [
+       0.78,
        -6.1
       ],
       [
-       0.66,
-       -8.6
+       0.69,
+       -7.7
       ],
       [
-       0.5,
-       -11.2
+       0.58,
+       -9.6
       ],
       [
-       0.34,
-       -13.8
+       0.47,
+       -11.4
       ],
       [
-       0.19,
-       -16.0
+       0.36,
+       -13.2
+      ],
+      [
+       0.24,
+       -15.0
+      ],
+      [
+       0.12,
+       -16.7
       ],
       [
        0,
@@ -3274,12 +3306,13 @@
      ],
      "color": "ice_light",
      "noise": {
-      "amp": 0.07,
-      "scale": 2.2,
-      "scale_z": 0.3,
+      "amp": 0.13,
+      "scale": 3.1,
+      "scale_z": 0.45,
       "seed": 3,
       "mode": "radial",
-      "lock_above": -1.0
+      "lock_above": -1.0,
+      "one_sided": "in"
      },
      "rules": [
       {
@@ -3357,39 +3390,51 @@
        -0.9
       ],
       [
-       0.97,
+       0.98,
        -1.9
       ],
       [
-       0.9,
-       -3.8
+       0.93,
+       -2.9
       ],
       [
-       0.8,
+       0.86,
+       -4.4
+      ],
+      [
+       0.78,
        -6.1
       ],
       [
-       0.66,
-       -8.6
+       0.69,
+       -7.7
       ],
       [
-       0.5,
-       -11.2
+       0.58,
+       -9.6
       ],
       [
-       0.34,
-       -13.8
+       0.47,
+       -11.4
       ],
       [
-       0.19,
-       -16.0
+       0.36,
+       -13.2
+      ],
+      [
+       0.24,
+       -15.0
+      ],
+      [
+       0.12,
+       -16.7
       ],
       [
        0,
        -18.0
       ]
      ],
-     "seg": 24,
+     "seg": 36,
      "superellipse": 5,
      "scale": [
       15,
@@ -3398,12 +3443,13 @@
      ],
      "color": "basalt",
      "noise": {
-      "amp": 0.07,
-      "scale": 2.2,
-      "scale_z": 0.3,
+      "amp": 0.13,
+      "scale": 3.1,
+      "scale_z": 0.45,
       "seed": 4,
       "mode": "radial",
-      "lock_above": -1.0
+      "lock_above": -1.0,
+      "one_sided": "in"
      },
      "rules": [
       {
@@ -3430,14 +3476,268 @@
        "color": "basalt_light"
       },
       {
-       "type": "cracks",
-       "frac": 0.16,
-       "seed": 9,
-       "inset": 0.6,
-       "depth": -0.25,
-       "color": "lava_orange",
-       "zmax": -2.0,
-       "zmin": -15.0
+       "type": "stripes",
+       "count": 36,
+       "colors": [
+        null,
+        null,
+        null,
+        "lava_orange",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "zmax": -1.2,
+       "zmin": -15.5
+      },
+      {
+       "type": "stripes",
+       "count": 36,
+       "colors": [
+        null,
+        null,
+        null,
+        null,
+        "lava_red",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "zmax": -1.2,
+       "zmin": -9.0
+      },
+      {
+       "type": "stripes",
+       "count": 36,
+       "colors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "lava_orange",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "zmax": -1.2,
+       "zmin": -13.0
+      },
+      {
+       "type": "stripes",
+       "count": 36,
+       "colors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "lava_orange",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "zmax": -1.2,
+       "zmin": -16.5
+      },
+      {
+       "type": "stripes",
+       "count": 36,
+       "colors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "lava_yellow",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "zmax": -1.2,
+       "zmin": -6.0
+      },
+      {
+       "type": "stripes",
+       "count": 36,
+       "colors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "lava_orange",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+       ],
+       "zmax": -1.2,
+       "zmin": -11.0
       }
      ]
     }
@@ -3479,32 +3779,44 @@
        -0.9
       ],
       [
-       0.97,
+       0.98,
        -1.9
       ],
       [
-       0.9,
-       -3.8
+       0.93,
+       -2.9
       ],
       [
-       0.8,
+       0.86,
+       -4.4
+      ],
+      [
+       0.78,
        -6.1
       ],
       [
-       0.66,
-       -8.6
+       0.69,
+       -7.7
       ],
       [
-       0.5,
-       -11.2
+       0.58,
+       -9.6
       ],
       [
-       0.34,
-       -13.8
+       0.47,
+       -11.4
       ],
       [
-       0.19,
-       -16.0
+       0.36,
+       -13.2
+      ],
+      [
+       0.24,
+       -15.0
+      ],
+      [
+       0.12,
+       -16.7
       ],
       [
        0,
@@ -3520,12 +3832,13 @@
      ],
      "color": "marble",
      "noise": {
-      "amp": 0.04,
-      "scale": 2.2,
-      "scale_z": 0.3,
+      "amp": 0.08,
+      "scale": 3.1,
+      "scale_z": 0.45,
       "seed": 5,
       "mode": "radial",
-      "lock_above": -1.0
+      "lock_above": -1.0,
+      "one_sided": "in"
      },
      "rules": [
       {
@@ -3566,32 +3879,42 @@
     {
      "prim": "ico",
      "r": 1.0,
-     "subdiv": 1,
+     "subdiv": 2,
      "scale": [
-      4.2,
-      4.2,
-      2.6
+      4.6,
+      4.6,
+      3.0
      ],
      "at": [
       [
-       9.5,
+       10.0,
        0,
-       -6.0
+       -5.2
       ],
       [
-       -9.5,
+       -10.0,
        0,
-       -6.0
-      ],
-      [
-       0,
-       12.5,
-       -6.5
+       -5.2
       ],
       [
        0,
-       -12.5,
-       -6.5
+       14.4,
+       -5.6
+      ],
+      [
+       0,
+       -14.4,
+       -5.6
+      ],
+      [
+       7.4,
+       10.0,
+       -7.4
+      ],
+      [
+       -7.4,
+       -10.0,
+       -7.4
       ]
      ],
      "color": "cloud",

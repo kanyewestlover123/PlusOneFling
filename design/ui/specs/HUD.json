@@ -1,0 +1,630 @@
+{
+ "name": "HUD",
+ "theme": "../theme_fling.json",
+ "resolution": [
+  1920,
+  1080
+ ],
+ "kind": "hud",
+ "ignoreGuiInset": true,
+ "children": [
+  {
+   "type": "panel",
+   "name": "ZoneProgressBar",
+   "colour": "panel",
+   "size": [
+    0,
+    820,
+    0,
+    156
+   ],
+   "children": [
+    {
+     "type": "label",
+     "text": "<unbound>",
+     "size": [
+      0,
+      180,
+      0,
+      56
+     ],
+     "textColour": "ink",
+     "align": "left",
+     "textScale": 0.85,
+     "textStroke": 0,
+     "name": "FromLabel",
+     "samples": [
+      "Lobby",
+      "Zone 20"
+     ],
+     "_bind": "Zone the player is in: 'Lobby' when zone 0, else 'Zone N'",
+     "pos": [
+      0,
+      22,
+      0,
+      18
+     ]
+    },
+    {
+     "type": "frame",
+     "name": "Track",
+     "colour": "slot",
+     "corner": 0.5,
+     "size": [
+      0,
+      380,
+      0,
+      44
+     ],
+     "pos": [
+      0.5,
+      0,
+      0,
+      46
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "children": [
+      {
+       "type": "frame",
+       "name": "Fill",
+       "colour": "yellow",
+       "corner": 0.5,
+       "outline": false,
+       "size": [
+        0.35,
+        -16,
+        1,
+        -16
+       ],
+       "pos": [
+        0,
+        8,
+        0.5,
+        0
+       ],
+       "anchor": [
+        0,
+        0.5
+       ],
+       "_bind": "Progress to the next gate: Size = UDim2.new(frac, -16, 1, -16), frac 0..1 (design value 0.35)"
+      }
+     ]
+    },
+    {
+     "type": "label",
+     "text": "<unbound>",
+     "size": [
+      0,
+      180,
+      0,
+      56
+     ],
+     "textColour": "ink",
+     "align": "right",
+     "textScale": 0.62,
+     "pos": [
+      1,
+      -22,
+      0,
+      18
+     ],
+     "anchor": [
+      1,
+      0
+     ],
+     "textStroke": 0,
+     "name": "ToLabel",
+     "samples": [
+      "Far Side",
+      "Zone 20"
+     ],
+     "_bind": "Next zone: 'Zone N+1', or 'Far Side' past the last gate"
+    },
+    {
+     "type": "label",
+     "text": "<unbound>",
+     "size": [
+      0,
+      770,
+      0,
+      48
+     ],
+     "textColour": "inkSoft",
+     "align": "center",
+     "textScale": 0.82,
+     "pos": [
+      0.5,
+      0,
+      0,
+      88
+     ],
+     "anchor": [
+      0.5,
+      0
+     ],
+     "textStroke": 0,
+     "name": "DistanceLabel",
+     "samples": [
+      "12.3Qa studs   best 12.3Qa",
+      "1.23K studs   best 4.56K"
+     ],
+     "_bind": "'{short(x - LaunchEdgeX)} studs   best {short(BestDistance)}'"
+    }
+   ],
+   "pos": [
+    0.5,
+    0,
+    0,
+    24
+   ],
+   "anchor": [
+    0.5,
+    0
+   ]
+  },
+  {
+   "type": "panel",
+   "name": "PowerPanel",
+   "colour": "panel",
+   "size": [
+    0,
+    540,
+    0,
+    200
+   ],
+   "children": [
+    {
+     "type": "icon",
+     "icon": "icon_PowerIcon",
+     "size": [
+      0,
+      140,
+      0,
+      140
+     ],
+     "name": "PowerIcon",
+     "pos": [
+      0,
+      18,
+      0.5,
+      0
+     ],
+     "anchor": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "type": "label",
+     "text": "FLING POWER",
+     "size": [
+      0,
+      340,
+      0,
+      40
+     ],
+     "textColour": "inkSoft",
+     "align": "left",
+     "textScale": 0.85,
+     "pos": [
+      0,
+      176,
+      0,
+      12
+     ],
+     "textStroke": 0,
+     "name": "PowerCaption"
+    },
+    {
+     "type": "label",
+     "text": "<unbound>",
+     "size": [
+      0,
+      340,
+      0,
+      72
+     ],
+     "textColour": "yellow",
+     "align": "left",
+     "textScale": 0.95,
+     "pos": [
+      0,
+      176,
+      0,
+      60
+     ],
+     "textStroke": 5,
+     "name": "PowerLabel",
+     "samples": [
+      "12.3Qa",
+      "1.23Qi",
+      "999Qa"
+     ],
+     "_bind": "Fling Power: short(Power attribute)"
+    },
+    {
+     "type": "label",
+     "text": "<unbound>",
+     "size": [
+      0,
+      340,
+      0,
+      42
+     ],
+     "textColour": "inkGood",
+     "align": "left",
+     "textScale": 0.88,
+     "pos": [
+      0,
+      176,
+      0,
+      142
+     ],
+     "textStroke": 0,
+     "name": "RateLabel",
+     "samples": [
+      "+12.3Qa/s  x126.00",
+      "+7.5/s  x1.5"
+     ],
+     "_bind": "'+{short(PowerRate)}/s  x{multiplier}' - gain per second and the current multiplier"
+    }
+   ],
+   "pos": [
+    0,
+    40,
+    0,
+    168
+   ]
+  },
+  {
+   "type": "panel",
+   "name": "WinsPill",
+   "colour": "panel",
+   "size": [
+    0,
+    316,
+    0,
+    100
+   ],
+   "children": [
+    {
+     "type": "icon",
+     "icon": "icon_WinsIcon",
+     "size": [
+      0,
+      76,
+      0,
+      76
+     ],
+     "name": "WinsIcon",
+     "pos": [
+      0,
+      14,
+      0.5,
+      0
+     ],
+     "anchor": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "type": "label",
+     "text": "<unbound>",
+     "size": [
+      0,
+      200,
+      0,
+      64
+     ],
+     "textColour": "gold",
+     "align": "left",
+     "textScale": 0.9,
+     "pos": [
+      0,
+      102,
+      0.5,
+      0
+     ],
+     "anchor": [
+      0,
+      0.5
+     ],
+     "textStroke": 5,
+     "name": "WinsLabel",
+     "samples": [
+      "12.3Qa",
+      "999Qa"
+     ],
+     "_bind": "Wins: short(Wins attribute)"
+    }
+   ],
+   "pos": [
+    0,
+    40,
+    0,
+    384
+   ]
+  },
+  {
+   "type": "panel",
+   "name": "RebirthsPill",
+   "colour": "panel",
+   "size": [
+    0,
+    212,
+    0,
+    100
+   ],
+   "children": [
+    {
+     "type": "icon",
+     "icon": "icon_RebirthIcon",
+     "size": [
+      0,
+      76,
+      0,
+      76
+     ],
+     "name": "RebirthsIcon",
+     "pos": [
+      0,
+      14,
+      0.5,
+      0
+     ],
+     "anchor": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "type": "label",
+     "text": "<unbound>",
+     "size": [
+      0,
+      96,
+      0,
+      64
+     ],
+     "textColour": "purple",
+     "align": "left",
+     "textScale": 0.9,
+     "pos": [
+      0,
+      102,
+      0.5,
+      0
+     ],
+     "anchor": [
+      0,
+      0.5
+     ],
+     "textStroke": 5,
+     "name": "RebirthsLabel",
+     "samples": [
+      "999"
+     ],
+     "_bind": "Rebirth count: tostring(Rebirths attribute)"
+    }
+   ],
+   "pos": [
+    0,
+    368,
+    0,
+    384
+   ]
+  },
+  {
+   "type": "frame",
+   "name": "Menu",
+   "size": [
+    0,
+    540,
+    0,
+    140
+   ],
+   "pos": [
+    0,
+    40,
+    0,
+    500
+   ],
+   "layout": {
+    "type": "list",
+    "dir": "x",
+    "gap": 12,
+    "align": "start"
+   },
+   "children": [
+    {
+     "type": "button",
+     "name": "ShopButton",
+     "colour": "yellow",
+     "size": [
+      0,
+      172,
+      0,
+      140
+     ],
+     "children": [
+      {
+       "type": "icon",
+       "icon": "icon_ShopIcon",
+       "size": [
+        0,
+        76,
+        0,
+        76
+       ],
+       "name": "Icon",
+       "pos": [
+        0.5,
+        0,
+        0,
+        8
+       ],
+       "anchor": [
+        0.5,
+        0
+       ]
+      },
+      {
+       "type": "label",
+       "text": "SHOP",
+       "size": [
+        1,
+        -4,
+        0,
+        40
+       ],
+       "textColour": "onDark",
+       "align": "center",
+       "textScale": 0.9,
+       "pos": [
+        0.5,
+        0,
+        1,
+        -8
+       ],
+       "anchor": [
+        0.5,
+        1
+       ],
+       "textStroke": 5,
+       "name": "Caption"
+      }
+     ],
+     "opens": "ShopScreen",
+     "_bind": "Toggles ShopScreen (OpensPage attribute); also fire TutorialFlag 'shop'"
+    },
+    {
+     "type": "button",
+     "name": "RebirthButton",
+     "colour": "purple",
+     "size": [
+      0,
+      172,
+      0,
+      140
+     ],
+     "children": [
+      {
+       "type": "icon",
+       "icon": "icon_RebirthIcon",
+       "size": [
+        0,
+        76,
+        0,
+        76
+       ],
+       "name": "Icon",
+       "pos": [
+        0.5,
+        0,
+        0,
+        8
+       ],
+       "anchor": [
+        0.5,
+        0
+       ]
+      },
+      {
+       "type": "label",
+       "text": "REBIRTH",
+       "size": [
+        1,
+        -4,
+        0,
+        40
+       ],
+       "textColour": "onDark",
+       "align": "center",
+       "textScale": 0.9,
+       "pos": [
+        0.5,
+        0,
+        1,
+        -8
+       ],
+       "anchor": [
+        0.5,
+        1
+       ],
+       "textStroke": 5,
+       "name": "Caption"
+      }
+     ],
+     "opens": "RebirthScreen",
+     "_bind": "Toggles RebirthScreen (OpensPage attribute)"
+    },
+    {
+     "type": "button",
+     "name": "StoreButton",
+     "colour": "green",
+     "size": [
+      0,
+      172,
+      0,
+      140
+     ],
+     "children": [
+      {
+       "type": "icon",
+       "icon": "icon_StoreIcon",
+       "size": [
+        0,
+        76,
+        0,
+        76
+       ],
+       "name": "Icon",
+       "pos": [
+        0.5,
+        0,
+        0,
+        8
+       ],
+       "anchor": [
+        0.5,
+        0
+       ]
+      },
+      {
+       "type": "label",
+       "text": "STORE",
+       "size": [
+        1,
+        -4,
+        0,
+        40
+       ],
+       "textColour": "onDark",
+       "align": "center",
+       "textScale": 0.9,
+       "pos": [
+        0.5,
+        0,
+        1,
+        -8
+       ],
+       "anchor": [
+        0.5,
+        1
+       ],
+       "textStroke": 5,
+       "name": "Caption"
+      }
+     ],
+     "opens": "StoreScreen",
+     "_bind": "Toggles StoreScreen (OpensPage attribute)"
+    }
+   ],
+   "transparent": true
+  }
+ ]
+}

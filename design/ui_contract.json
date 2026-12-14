@@ -1,0 +1,605 @@
+{
+  "_generated": "by design/ui/build_ui.py from design/ui/specs + the emitted src/gui/*.model.json; do not edit",
+  "sentinel": "<unbound>",
+  "sentinelRule": "Every TextLabel shipping '<unbound>' must be written by a controller. Gate: python ~/.claude/skills/roblox-ui/scripts/verify_labels.py --ui src/gui --client src/client",
+  "sentinelLabels": [
+    "BalanceLabel",
+    "CostLabel",
+    "CurrentMultiplier",
+    "DistanceLabel",
+    "FromLabel",
+    "HintLabel",
+    "NameLabel",
+    "NextMultiplier",
+    "NextPadUnlock",
+    "PowerLabel",
+    "PriceLabel",
+    "RateLabel",
+    "RebirthsLabel",
+    "ToLabel",
+    "WinsGained",
+    "WinsLabel",
+    "ZoneTitle"
+  ],
+  "openClose": {
+    "convention": "ScreenGui.Enabled. HUD starts Enabled=true; HoldHint, ZoneToast, ShopScreen, RebirthScreen and StoreScreen ship Enabled=false. Opening a page = Enabled=true, closing = Enabled=false. One page open at a time.",
+    "attributes": "HUD menu buttons carry OpensPage='<ScreenGui name>'; every CloseButton carries ClosesPage=true; ScreenGuis carry UIKind ('hud'|'overlay'|'page') and OpenStyle/OpenFrom/OpenTime. The skill's references/UIController.client.lua drives exactly these attributes (toggle, close, Esc, hover/press motion) with no page names in code; a game controller may do the same by hand.",
+    "displayOrder": "HUD 1, HoldHint 5, ZoneToast 6, pages 10. The touch hold button (SwingController) must sit BELOW the HUD so the menu buttons win taps."
+  },
+  "scaling": {
+    "reference": [
+      1920,
+      1080
+    ],
+    "rule": "Each ScreenGui has CanvasFrame (attributes RefWidth/RefHeight) holding a UIScale named 'Scale'. On start and on AbsoluteSize change: s = min(gui.AbsoluteSize.X / 1920, gui.AbsoluteSize.Y / 1080); CanvasFrame.Size = UDim2.fromOffset(1920, 1080); Scale.Scale = s. CanvasFrame is anchored (0.5,0.5) at the centre, so the page letterboxes - exactly what verify_ui and the 844x390 mockups model. IgnoreGuiInset=true on every screen; the layout keeps the top corners clear itself."
+  },
+  "icons": {
+    "folder": "assets/upload (icon_<Name>.png, 256x256 RGBA, drawn by ~/.claude/skills/roblox-ui/scripts/draw_icons.py)",
+    "rule": "Every ImageLabel ships Image empty and an IconName attribute equal to its file stem. After upload_icons.py + gen_icon_bank.py, a controller sets img.Image = UiIcons[img:GetAttribute('IconName')]; for cloned template rows set the attribute first: 'icon_RopeIcon_'..id, 'icon_TrailIcon_'..id, 'icon_Pass_'..key, 'icon_Product_'..key."
+  },
+  "paint": {
+    "TabActive": "#FFD43B",
+    "TabInactive": "#EAF6FF",
+    "ConfirmReady": "#4CD137",
+    "ConfirmBlocked": "#B7C3D0",
+    "note": "TabRopes, TabTrails and ConfirmButton are selfFace+paintable: the NAMED TextButton is the visible face, so writing its BackgroundColor3 recolours it (neutral white->grey gradient on top keeps the top-light)."
+  },
+  "screens": {
+    "HUD": {
+      "file": "src/gui/HUD.model.json",
+      "kind": "hud",
+      "enabledAtStart": true,
+      "displayOrder": 1,
+      "ignoreGuiInset": true,
+      "bindings": [
+        {
+          "name": "FromLabel",
+          "path": "HUD/CanvasFrame/ZoneProgressBar/Face/FromLabel",
+          "class": "TextLabel",
+          "does": "Zone the player is in: 'Lobby' when zone 0, else 'Zone N'",
+          "placeholder": "<unbound>",
+          "samples": [
+            "Lobby",
+            "Zone 20"
+          ]
+        },
+        {
+          "name": "Fill",
+          "path": "HUD/CanvasFrame/ZoneProgressBar/Face/Track/Fill",
+          "class": "Frame",
+          "does": "Progress to the next gate: Size = UDim2.new(frac, -16, 1, -16), frac 0..1 (design value 0.35)",
+          "placeholder": null
+        },
+        {
+          "name": "ToLabel",
+          "path": "HUD/CanvasFrame/ZoneProgressBar/Face/ToLabel",
+          "class": "TextLabel",
+          "does": "Next zone: 'Zone N+1', or 'Far Side' past the last gate",
+          "placeholder": "<unbound>",
+          "samples": [
+            "Far Side",
+            "Zone 20"
+          ]
+        },
+        {
+          "name": "DistanceLabel",
+          "path": "HUD/CanvasFrame/ZoneProgressBar/Face/DistanceLabel",
+          "class": "TextLabel",
+          "does": "'{short(x - LaunchEdgeX)} studs   best {short(BestDistance)}'",
+          "placeholder": "<unbound>",
+          "samples": [
+            "12.3Qa studs   best 12.3Qa",
+            "1.23K studs   best 4.56K"
+          ]
+        },
+        {
+          "name": "PowerLabel",
+          "path": "HUD/CanvasFrame/PowerPanel/Face/PowerLabel",
+          "class": "TextLabel",
+          "does": "Fling Power: short(Power attribute)",
+          "placeholder": "<unbound>",
+          "samples": [
+            "12.3Qa",
+            "1.23Qi",
+            "999Qa"
+          ]
+        },
+        {
+          "name": "RateLabel",
+          "path": "HUD/CanvasFrame/PowerPanel/Face/RateLabel",
+          "class": "TextLabel",
+          "does": "'+{short(PowerRate)}/s  x{multiplier}' - gain per second and the current multiplier",
+          "placeholder": "<unbound>",
+          "samples": [
+            "+12.3Qa/s  x126.00",
+            "+7.5/s  x1.5"
+          ]
+        },
+        {
+          "name": "WinsLabel",
+          "path": "HUD/CanvasFrame/WinsPill/Face/WinsLabel",
+          "class": "TextLabel",
+          "does": "Wins: short(Wins attribute)",
+          "placeholder": "<unbound>",
+          "samples": [
+            "12.3Qa",
+            "999Qa"
+          ]
+        },
+        {
+          "name": "RebirthsLabel",
+          "path": "HUD/CanvasFrame/RebirthsPill/Face/RebirthsLabel",
+          "class": "TextLabel",
+          "does": "Rebirth count: tostring(Rebirths attribute)",
+          "placeholder": "<unbound>",
+          "samples": [
+            "999"
+          ]
+        },
+        {
+          "name": "ShopButton",
+          "path": "HUD/CanvasFrame/Menu/ShopButton",
+          "class": "TextButton",
+          "does": "Toggles ShopScreen (OpensPage attribute); also fire TutorialFlag 'shop'",
+          "placeholder": null,
+          "attributes": {
+            "OpensPage": "ShopScreen"
+          }
+        },
+        {
+          "name": "RebirthButton",
+          "path": "HUD/CanvasFrame/Menu/RebirthButton",
+          "class": "TextButton",
+          "does": "Toggles RebirthScreen (OpensPage attribute)",
+          "placeholder": null,
+          "attributes": {
+            "OpensPage": "RebirthScreen"
+          }
+        },
+        {
+          "name": "StoreButton",
+          "path": "HUD/CanvasFrame/Menu/StoreButton",
+          "class": "TextButton",
+          "does": "Toggles StoreScreen (OpensPage attribute)",
+          "placeholder": null,
+          "attributes": {
+            "OpensPage": "StoreScreen"
+          }
+        }
+      ]
+    },
+    "HoldHint": {
+      "file": "src/gui/HoldHint.model.json",
+      "kind": "overlay",
+      "enabledAtStart": false,
+      "displayOrder": 5,
+      "ignoreGuiInset": true,
+      "bindings": [
+        {
+          "name": "HoldPrompt",
+          "path": "HoldHint/CanvasFrame/Hint/Prompts/HoldPrompt",
+          "class": "TextLabel",
+          "does": "Shown while the player should hold; the controller pulses it (UIScale)",
+          "placeholder": "static text 'HOLD'"
+        },
+        {
+          "name": "Arrow",
+          "path": "HoldHint/CanvasFrame/Hint/Prompts/Arrow",
+          "class": "ImageLabel",
+          "does": "Points from HOLD to RELEASE; may be rotated toward the next ring",
+          "placeholder": "IconName attribute 'icon_ArrowRight' (template default; image applied from UiIcons)",
+          "attributes": {
+            "IconName": "icon_ArrowRight"
+          }
+        },
+        {
+          "name": "ReleasePrompt",
+          "path": "HoldHint/CanvasFrame/Hint/Prompts/ReleasePrompt",
+          "class": "TextLabel",
+          "does": "Highlighted when the swing angle is past the release point",
+          "placeholder": "static text 'RELEASE'"
+        },
+        {
+          "name": "HintLabel",
+          "path": "HoldHint/CanvasFrame/Hint/HintLabel",
+          "class": "TextLabel",
+          "does": "Tutorial / input hint text (device-specific wording, e.g. 'HOLD the screen'); Visible=false when empty",
+          "placeholder": "<unbound>",
+          "samples": [
+            "Your power grows every second - stand on a training pad!",
+            "HOLD click or Space to grab the ring",
+            "Walk to the edge ->"
+          ]
+        }
+      ]
+    },
+    "ZoneToast": {
+      "file": "src/gui/ZoneToast.model.json",
+      "kind": "overlay",
+      "enabledAtStart": false,
+      "displayOrder": 6,
+      "ignoreGuiInset": true,
+      "bindings": [
+        {
+          "name": "ZoneTitle",
+          "path": "ZoneToast/CanvasFrame/Toast/Face/ZoneTitle",
+          "class": "TextLabel",
+          "does": "Headline: 'ZONE N REACHED!' / 'THE FAR SIDE!' (also carries Toast remote text)",
+          "placeholder": "<unbound>",
+          "samples": [
+            "ZONE 20 REACHED!",
+            "THE FAR SIDE!",
+            "Bought Flame Streak!"
+          ]
+        },
+        {
+          "name": "WinsGained",
+          "path": "ZoneToast/CanvasFrame/Toast/Face/WinsGained",
+          "class": "TextLabel",
+          "does": "'+{short(winsForGate)} Wins'; Visible=false for a plain message toast",
+          "placeholder": "<unbound>",
+          "samples": [
+            "+12.3Qa Wins",
+            "+120 Wins"
+          ]
+        }
+      ]
+    },
+    "ShopScreen": {
+      "file": "src/gui/ShopScreen.model.json",
+      "kind": "page",
+      "enabledAtStart": false,
+      "displayOrder": 10,
+      "ignoreGuiInset": true,
+      "bindings": [
+        {
+          "name": "TabRopes",
+          "path": "ShopScreen/CanvasFrame/Window/Face/Tabs/TabRopesCell/TabRopes",
+          "class": "TextButton",
+          "does": "Selects the Ropes list. Active tab BackgroundColor3 = yellow #FFD43B, inactive = panelAlt #EAF6FF",
+          "placeholder": null
+        },
+        {
+          "name": "TabTrails",
+          "path": "ShopScreen/CanvasFrame/Window/Face/Tabs/TabTrailsCell/TabTrails",
+          "class": "TextButton",
+          "does": "Selects the Trails list (same colours as TabRopes)",
+          "placeholder": null
+        },
+        {
+          "name": "BalanceLabel",
+          "path": "ShopScreen/CanvasFrame/Window/Face/Balance/Face/BalanceLabel",
+          "class": "TextLabel",
+          "does": "Wins the player can spend: short(Wins)",
+          "placeholder": "<unbound>",
+          "samples": [
+            "12.3Qa"
+          ]
+        },
+        {
+          "name": "ItemGrid",
+          "path": "ShopScreen/CanvasFrame/Window/Face/ItemGrid",
+          "class": "Frame",
+          "does": "Container (UIGridLayout, 4 columns). Clone ItemTemplate into it",
+          "placeholder": null
+        },
+        {
+          "name": "ItemTemplate",
+          "path": "ShopScreen/CanvasFrame/Window/Face/ItemGrid/ItemTemplate",
+          "class": "Frame",
+          "does": "Template, Visible=false. Clone per GameConfig.Ropes/Trails item into ItemGrid, set LayoutOrder and Visible=true",
+          "placeholder": null,
+          "template": "ItemTemplate",
+          "pathInTemplate": "ItemTemplate",
+          "shipsVisible": false
+        },
+        {
+          "name": "Icon",
+          "path": "ShopScreen/CanvasFrame/Window/Face/ItemGrid/ItemTemplate/Face/Well/Icon",
+          "class": "ImageLabel",
+          "does": "Item art: IconName = 'icon_RopeIcon_<id>' or 'icon_TrailIcon_<id>'",
+          "placeholder": "IconName attribute 'icon_RopeIcon_basic' (template default; image applied from UiIcons)",
+          "template": "ItemTemplate",
+          "pathInTemplate": "ItemTemplate/Face/Well/Icon",
+          "attributes": {
+            "IconName": "icon_RopeIcon_basic"
+          }
+        },
+        {
+          "name": "NameLabel",
+          "path": "ShopScreen/CanvasFrame/Window/Face/ItemGrid/ItemTemplate/Face/NameLabel",
+          "class": "TextLabel",
+          "does": "item.name",
+          "placeholder": "<unbound>",
+          "template": "ItemTemplate",
+          "pathInTemplate": "ItemTemplate/Face/NameLabel",
+          "samples": [
+            "Flame Streak",
+            "Jungle Vine"
+          ]
+        },
+        {
+          "name": "EquipButton",
+          "path": "ShopScreen/CanvasFrame/Window/Face/ItemGrid/ItemTemplate/Face/EquipButton",
+          "class": "TextButton",
+          "does": "Owned, not equipped: fire ShopEquip(kind, id). Visible only in that state",
+          "placeholder": null,
+          "template": "ItemTemplate",
+          "pathInTemplate": "ItemTemplate/Face/EquipButton",
+          "shipsVisible": false
+        },
+        {
+          "name": "EquippedTag",
+          "path": "ShopScreen/CanvasFrame/Window/Face/ItemGrid/ItemTemplate/Face/EquippedTag",
+          "class": "Frame",
+          "does": "Equipped item marker. Visible only in that state",
+          "placeholder": null,
+          "template": "ItemTemplate",
+          "pathInTemplate": "ItemTemplate/Face/EquippedTag",
+          "shipsVisible": false
+        },
+        {
+          "name": "BuyButton",
+          "path": "ShopScreen/CanvasFrame/Window/Face/ItemGrid/ItemTemplate/Face/BuyButton",
+          "class": "TextButton",
+          "does": "Not owned: fire ShopBuy(kind, id). Visible only in that state; the controller may dim it when Wins < price",
+          "placeholder": null,
+          "template": "ItemTemplate",
+          "pathInTemplate": "ItemTemplate/Face/BuyButton"
+        },
+        {
+          "name": "PriceLabel",
+          "path": "ShopScreen/CanvasFrame/Window/Face/ItemGrid/ItemTemplate/Face/BuyButton/Face/PriceLabel",
+          "class": "TextLabel",
+          "does": "Item price in Wins, FlingMath.short(item.price)",
+          "placeholder": "<unbound>",
+          "template": "ItemTemplate",
+          "pathInTemplate": "ItemTemplate/Face/BuyButton/Face/PriceLabel",
+          "samples": [
+            "6K",
+            "800",
+            "3K"
+          ]
+        },
+        {
+          "name": "CloseButton",
+          "path": "ShopScreen/CanvasFrame/Window/Face/CloseButton",
+          "class": "TextButton",
+          "does": "Closes this screen (ClosesPage=true): set the ScreenGui's Enabled=false.",
+          "placeholder": null,
+          "attributes": {
+            "ClosesPage": true
+          }
+        }
+      ]
+    },
+    "RebirthScreen": {
+      "file": "src/gui/RebirthScreen.model.json",
+      "kind": "page",
+      "enabledAtStart": false,
+      "displayOrder": 10,
+      "ignoreGuiInset": true,
+      "bindings": [
+        {
+          "name": "CurrentMultiplier",
+          "path": "RebirthScreen/CanvasFrame/Window/Face/Compare/CurrentCard/Face/CurrentMultiplier",
+          "class": "TextLabel",
+          "does": "Power-gain multiplier now: 'x' .. short(1.5 ^ Rebirths)",
+          "placeholder": "<unbound>",
+          "samples": [
+            "x192K",
+            "x2.25"
+          ]
+        },
+        {
+          "name": "NextMultiplier",
+          "path": "RebirthScreen/CanvasFrame/Window/Face/Compare/NextCard/Face/NextMultiplier",
+          "class": "TextLabel",
+          "does": "Multiplier after this rebirth: 'x' .. short(1.5 ^ (Rebirths + 1))",
+          "placeholder": "<unbound>",
+          "samples": [
+            "x192K",
+            "x2.25"
+          ]
+        },
+        {
+          "name": "NextPadUnlock",
+          "path": "RebirthScreen/CanvasFrame/Window/Face/NextPadUnlock",
+          "class": "TextLabel",
+          "does": "'Unlocks the x{TrainingPadMultipliers[i]} training pad!' when the next rebirth unlocks one; Visible=false otherwise",
+          "placeholder": "<unbound>",
+          "samples": [
+            "Unlocks the x100 training pad!"
+          ]
+        },
+        {
+          "name": "CostLabel",
+          "path": "RebirthScreen/CanvasFrame/Window/Face/CostPill/Face/CostLabel",
+          "class": "TextLabel",
+          "does": "Rebirth cost in Wins: short(FlingMath.rebirthCost(cfg, Rebirths))",
+          "placeholder": "<unbound>",
+          "samples": [
+            "12.3Qa",
+            "1.2K"
+          ]
+        },
+        {
+          "name": "ConfirmButton",
+          "path": "RebirthScreen/CanvasFrame/Window/Face/ConfirmButtonCell/ConfirmButton",
+          "class": "TextButton",
+          "does": "Fire Rebirth when Wins >= cost. When not affordable: BackgroundColor3 = grey #B7C3D0 and Label.Text = 'NEED WINS'",
+          "placeholder": null
+        },
+        {
+          "name": "CloseButton",
+          "path": "RebirthScreen/CanvasFrame/Window/Face/CloseButton",
+          "class": "TextButton",
+          "does": "Closes this screen (ClosesPage=true): set the ScreenGui's Enabled=false.",
+          "placeholder": null,
+          "attributes": {
+            "ClosesPage": true
+          }
+        }
+      ]
+    },
+    "StoreScreen": {
+      "file": "src/gui/StoreScreen.model.json",
+      "kind": "page",
+      "enabledAtStart": false,
+      "displayOrder": 10,
+      "ignoreGuiInset": true,
+      "bindings": [
+        {
+          "name": "PassList",
+          "path": "StoreScreen/CanvasFrame/Window/Face/PassList",
+          "class": "Frame",
+          "does": "Container (UIGridLayout, 2 columns, 3 rows for 6 passes)",
+          "placeholder": null
+        },
+        {
+          "name": "PassTemplate",
+          "path": "StoreScreen/CanvasFrame/Window/Face/PassList/PassTemplate",
+          "class": "Frame",
+          "does": "Template, Visible=false. Clone per GameConfig.Passes into PassList, set LayoutOrder and Visible=true",
+          "placeholder": null,
+          "template": "PassTemplate",
+          "pathInTemplate": "PassTemplate",
+          "shipsVisible": false
+        },
+        {
+          "name": "Icon",
+          "path": "StoreScreen/CanvasFrame/Window/Face/PassList/PassTemplate/Face/Icon",
+          "class": "ImageLabel",
+          "does": "IconName = 'icon_Pass_<key>' / 'icon_Product_<key>'",
+          "placeholder": "IconName attribute 'icon_Pass_Power2x' (template default; image applied from UiIcons)",
+          "template": "PassTemplate",
+          "pathInTemplate": "PassTemplate/Face/Icon",
+          "attributes": {
+            "IconName": "icon_Pass_Power2x"
+          }
+        },
+        {
+          "name": "NameLabel",
+          "path": "StoreScreen/CanvasFrame/Window/Face/PassList/PassTemplate/Face/NameLabel",
+          "class": "TextLabel",
+          "does": "pass.name / product.name",
+          "placeholder": "<unbound>",
+          "template": "PassTemplate",
+          "pathInTemplate": "PassTemplate/Face/NameLabel",
+          "samples": [
+            "Power Boost (3x, 15 min)",
+            "Rainbow Rope",
+            "Auto-Swing"
+          ]
+        },
+        {
+          "name": "OwnedTag",
+          "path": "StoreScreen/CanvasFrame/Window/Face/PassList/PassTemplate/Face/OwnedTag",
+          "class": "Frame",
+          "does": "Shown instead of BuyButton when the Pass<key> attribute is true",
+          "placeholder": null,
+          "template": "PassTemplate",
+          "pathInTemplate": "PassTemplate/Face/OwnedTag",
+          "shipsVisible": false
+        },
+        {
+          "name": "BuyButton",
+          "path": "StoreScreen/CanvasFrame/Window/Face/PassList/PassTemplate/Face/BuyButton",
+          "class": "TextButton",
+          "does": "Fire BuyPass(key) / BuyProduct(key) (prompts the Robux purchase)",
+          "placeholder": null,
+          "template": "PassTemplate",
+          "pathInTemplate": "PassTemplate/Face/BuyButton"
+        },
+        {
+          "name": "PriceLabel",
+          "path": "StoreScreen/CanvasFrame/Window/Face/PassList/PassTemplate/Face/BuyButton/Face/PriceLabel",
+          "class": "TextLabel",
+          "does": "Robux price: tostring(pass.robux / product.robux)",
+          "placeholder": "<unbound>",
+          "template": "PassTemplate",
+          "pathInTemplate": "PassTemplate/Face/BuyButton/Face/PriceLabel",
+          "samples": [
+            "199",
+            "1.2K"
+          ]
+        },
+        {
+          "name": "ProductList",
+          "path": "StoreScreen/CanvasFrame/Window/Face/ProductList",
+          "class": "Frame",
+          "does": "Container (UIGridLayout, 2 columns, 1 row for 2 products)",
+          "placeholder": null
+        },
+        {
+          "name": "ProductTemplate",
+          "path": "StoreScreen/CanvasFrame/Window/Face/ProductList/ProductTemplate",
+          "class": "Frame",
+          "does": "Template, Visible=false. Clone per GameConfig.Products into ProductList, set LayoutOrder and Visible=true",
+          "placeholder": null,
+          "template": "ProductTemplate",
+          "pathInTemplate": "ProductTemplate",
+          "shipsVisible": false
+        },
+        {
+          "name": "Icon",
+          "path": "StoreScreen/CanvasFrame/Window/Face/ProductList/ProductTemplate/Face/Icon",
+          "class": "ImageLabel",
+          "does": "IconName = 'icon_Pass_<key>' / 'icon_Product_<key>'",
+          "placeholder": "IconName attribute 'icon_Product_PowerBoost' (template default; image applied from UiIcons)",
+          "template": "ProductTemplate",
+          "pathInTemplate": "ProductTemplate/Face/Icon",
+          "attributes": {
+            "IconName": "icon_Product_PowerBoost"
+          }
+        },
+        {
+          "name": "NameLabel",
+          "path": "StoreScreen/CanvasFrame/Window/Face/ProductList/ProductTemplate/Face/NameLabel",
+          "class": "TextLabel",
+          "does": "pass.name / product.name",
+          "placeholder": "<unbound>",
+          "template": "ProductTemplate",
+          "pathInTemplate": "ProductTemplate/Face/NameLabel",
+          "samples": [
+            "Power Boost (3x, 15 min)",
+            "Rainbow Rope",
+            "Auto-Swing"
+          ]
+        },
+        {
+          "name": "BuyButton",
+          "path": "StoreScreen/CanvasFrame/Window/Face/ProductList/ProductTemplate/Face/BuyButton",
+          "class": "TextButton",
+          "does": "Fire BuyPass(key) / BuyProduct(key) (prompts the Robux purchase)",
+          "placeholder": null,
+          "template": "ProductTemplate",
+          "pathInTemplate": "ProductTemplate/Face/BuyButton"
+        },
+        {
+          "name": "PriceLabel",
+          "path": "StoreScreen/CanvasFrame/Window/Face/ProductList/ProductTemplate/Face/BuyButton/Face/PriceLabel",
+          "class": "TextLabel",
+          "does": "Robux price: tostring(pass.robux / product.robux)",
+          "placeholder": "<unbound>",
+          "template": "ProductTemplate",
+          "pathInTemplate": "ProductTemplate/Face/BuyButton/Face/PriceLabel",
+          "samples": [
+            "199",
+            "1.2K"
+          ]
+        },
+        {
+          "name": "CloseButton",
+          "path": "StoreScreen/CanvasFrame/Window/Face/CloseButton",
+          "class": "TextButton",
+          "does": "Closes this screen (ClosesPage=true): set the ScreenGui's Enabled=false.",
+          "placeholder": null,
+          "attributes": {
+            "ClosesPage": true
+          }
+        }
+      ]
+    }
+  }
+}
