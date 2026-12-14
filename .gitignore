@@ -1,0 +1,11 @@
+Packages/
+ServerPackages/
+DevPackages/
+*.rbxlx.lock
+sourcemap.json
+
+# third-party reference images downloaded for the map stage (not ours to redistribute)
+design/refs/*
+!design/refs/NOTES.md
+# scratch upload probe
+assets/upload/_probe.png

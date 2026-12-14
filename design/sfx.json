@@ -1,0 +1,118 @@
+{
+ "name": "PlusOneFling",
+ "roles": [
+  {
+   "name": "hook_attach",
+   "query": "metal clink hook",
+   "kind": "SoundEffect",
+   "min_len": 0.05,
+   "max_len": 0.6,
+   "volume": 0.6
+  },
+  {
+   "name": "rope_creak",
+   "query": "rope creak stretch",
+   "kind": "SoundEffect",
+   "min_len": 0.3,
+   "max_len": 3.0,
+   "volume": 0.35
+  },
+  {
+   "name": "release_whoosh",
+   "query": "whoosh swing fast",
+   "kind": "SoundEffect",
+   "min_len": 0.15,
+   "max_len": 1.2,
+   "volume": 0.6
+  },
+  {
+   "name": "wind_air",
+   "query": "wind rushing loop",
+   "kind": "SoundEffect",
+   "min_len": 2.0,
+   "max_len": 20.0,
+   "volume": 0.4
+  },
+  {
+   "name": "land_thud",
+   "query": "soft landing thud",
+   "kind": "SoundEffect",
+   "min_len": 0.1,
+   "max_len": 0.8,
+   "volume": 0.6
+  },
+  {
+   "name": "zone_cross",
+   "query": "success chime ding",
+   "kind": "SoundEffect",
+   "min_len": 0.2,
+   "max_len": 2.0,
+   "volume": 0.6
+  },
+  {
+   "name": "wins_gain",
+   "query": "coin collect",
+   "kind": "SoundEffect",
+   "min_len": 0.1,
+   "max_len": 1.0,
+   "volume": 0.5
+  },
+  {
+   "name": "rebirth",
+   "query": "level up power up fanfare",
+   "kind": "SoundEffect",
+   "min_len": 0.8,
+   "max_len": 4.0,
+   "volume": 0.7
+  },
+  {
+   "name": "ui_click",
+   "query": "ui button click",
+   "kind": "SoundEffect",
+   "min_len": 0.03,
+   "max_len": 0.4,
+   "volume": 0.5
+  },
+  {
+   "name": "purchase",
+   "query": "purchase cash register success",
+   "kind": "SoundEffect",
+   "min_len": 0.2,
+   "max_len": 2.0,
+   "volume": 0.6
+  },
+  {
+   "name": "fall_whoosh",
+   "query": "falling whistle down",
+   "kind": "SoundEffect",
+   "min_len": 0.4,
+   "max_len": 3.0,
+   "volume": 0.5
+  },
+  {
+   "name": "power_tick",
+   "query": "soft pop tick",
+   "kind": "SoundEffect",
+   "min_len": 0.03,
+   "max_len": 0.3,
+   "volume": 0.2
+  },
+  {
+   "name": "music_lobby",
+   "query": "upbeat cheerful loop",
+   "kind": "Music",
+   "min_len": 30,
+   "max_len": 240,
+   "volume": 0.3
+  },
+  {
+   "name": "music_course",
+   "query": "energetic fast upbeat loop",
+   "kind": "Music",
+   "min_len": 30,
+   "max_len": 240,
+   "volume": 0.3
+  }
+ ],
+ "note": "roblox-sfx. One role per thing the game needs a sound FOR. Built in section 4."
+}

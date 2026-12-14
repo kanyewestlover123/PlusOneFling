@@ -1,0 +1,13 @@
+{"kind": "run-start", "mode": "fanout", "ts": "2026-12-14T17:01:00+02:00"}
+{"kind": "start", "stage": "market-research", "ts": "2026-12-14T17:01:00+02:00"}
+{"kind": "end", "stage": "market-research", "status": "ok", "ts": "2026-12-14T17:03:54+02:00"}
+{"kind": "start", "stage": "design-spec", "ts": "2026-12-14T17:03:54+02:00"}
+{"kind": "end", "stage": "design-spec", "status": "ok", "ts": "2026-12-14T17:08:03+02:00"}
+{"kind": "start", "stage": "code", "ts": "2026-12-14T17:10:57+02:00"}
+{"kind": "note", "stage": "code", "note": "Gaps first sized from level-ground range; real-swing spec showed Zone-1 power clearing Zone-2 gap (release height). Gaps now sized from FlingMath.reach (simulated swing). Fixed same session.", "ts": "2026-12-14T17:32:56+02:00"}
+{"kind": "note", "stage": "code", "note": "Playtest defects found and fixed: rope nil index; backwards fling past 90deg / hooking from above (canHook + 88deg cap, spec proven red); short() floored 1.5; station screen followed player onto course", "ts": "2026-12-14T17:32:56+02:00"}
+{"kind": "fallback", "stage": "code", "note": "ProximityPrompt never appeared for injected E in Studio playtest; added walk-up station trigger (prompt kept). Studio sync via rojo build + reopen instead of Rojo plugin connect (no UI clicking).", "ts": "2026-12-14T17:32:56+02:00"}
+{"kind": "end", "stage": "code", "status": "ok", "ts": "2026-12-14T17:32:56+02:00"}
+{"kind": "start", "stage": "map", "ts": "2026-12-14T17:38:05+02:00"}
+{"kind": "start", "stage": "3d-meshes", "ts": "2026-12-14T17:38:05+02:00"}
+{"kind": "start", "stage": "ui", "ts": "2026-12-14T17:38:05+02:00"}

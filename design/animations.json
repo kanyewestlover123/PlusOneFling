@@ -1,0 +1,38 @@
+{
+ "rig": "R15",
+ "clips": [
+  {
+   "name": "Hang",
+   "reference": "gymnast hanging from a bar/rope: both arms straight up gripping overhead, body long, legs together slightly trailing; loop with a slight sway",
+   "priority": "Action",
+   "loop": true
+  },
+  {
+   "name": "FlingTumble",
+   "reference": "diver's tuck somersault: knees to chest, arms wrapped, one full rotation per ~0.6 s",
+   "priority": "Action",
+   "loop": true
+  },
+  {
+   "name": "Land",
+   "reference": "parkour landing: knees bend to absorb, arms forward for balance, rise back to stand in ~0.4 s",
+   "priority": "Action",
+   "loop": false
+  },
+  {
+   "name": "ZoneCheer",
+   "reference": "single fist pump overhead, upper body only",
+   "priority": "Action",
+   "loop": false,
+   "joints": "upper body only"
+  },
+  {
+   "name": "TrainIdle",
+   "reference": "alternating overhead dumbbell press, upper body only so lobby walking legs are not masked",
+   "priority": "Action",
+   "loop": true,
+   "joints": "upper body only"
+  }
+ ],
+ "note": "roblox-animation, authored in Blender. Match a reference by ANGLE and fraction-of-reach, not distance. Built in section 4."
+}

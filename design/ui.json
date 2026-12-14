@@ -1,0 +1,73 @@
+{
+ "screens": [
+  {
+   "name": "HUD",
+   "elements": [
+    "ZoneProgressBar (top centre: 'Zone N' > 'Zone N+1', fill = progress)",
+    "DistanceLabel",
+    "PowerLabel (Fling Power, big)",
+    "RateLabel (+x/s and multiplier)",
+    "WinsLabel",
+    "ShopButton",
+    "RebirthButton",
+    "StoreButton"
+   ]
+  },
+  {
+   "name": "HoldHint",
+   "elements": [
+    "HoldPrompt ('HOLD' pulsing)",
+    "ReleasePrompt ('RELEASE')",
+    "Arrow"
+   ]
+  },
+  {
+   "name": "ZoneToast",
+   "elements": [
+    "ZoneTitle",
+    "WinsGained"
+   ]
+  },
+  {
+   "name": "ShopScreen",
+   "elements": [
+    "TabRopes",
+    "TabTrails",
+    "ItemGrid (RopeIcons / TrailIcons)",
+    "PriceLabel",
+    "BuyButton",
+    "EquipButton",
+    "CloseButton"
+   ]
+  },
+  {
+   "name": "RebirthScreen",
+   "elements": [
+    "CostLabel",
+    "CurrentMultiplier",
+    "NextMultiplier",
+    "NextPadUnlock",
+    "ConfirmButton",
+    "CloseButton"
+   ]
+  },
+  {
+   "name": "StoreScreen",
+   "elements": [
+    "PassList (2x Power, 4x Power, 2x Wins, VIP, Auto-Swing, Rainbow Rope)",
+    "ProductList (Power Boost, Zone Skip)",
+    "CloseButton"
+   ]
+  }
+ ],
+ "icons": [
+  "RopeIcons x5",
+  "TrailIcons x4",
+  "PowerIcon",
+  "WinsIcon",
+  "RebirthIcon",
+  "ShopIcon",
+  "StoreIcon"
+ ],
+ "note": "roblox-ui spec. One tree emits the mockup, the .model.json and the Luau. Section 2 uses placeholder HUD labels; section 3 builds this."
+}

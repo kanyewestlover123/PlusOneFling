@@ -1,0 +1,3619 @@
+{
+ "comment": "Prop definitions for procedural_props.py (roblox-3d-model skill). Blender units = studs, Z up. Regenerate: see HANDOFF / manifest.generator.",
+ "palette": {
+  "file": "FlingPalette.png",
+  "swatch_px": 32,
+  "grid": 8,
+  "colors": [
+   {
+    "name": "white",
+    "hex": "#F4F4F0"
+   },
+   {
+    "name": "steel_light",
+    "hex": "#C8CCD2"
+   },
+   {
+    "name": "steel",
+    "hex": "#969BA0"
+   },
+   {
+    "name": "steel_dark",
+    "hex": "#5A5F66"
+   },
+   {
+    "name": "charcoal",
+    "hex": "#33363B"
+   },
+   {
+    "name": "near_black",
+    "hex": "#1E1F24"
+   },
+   {
+    "name": "gold",
+    "hex": "#E8B83A"
+   },
+   {
+    "name": "gold_dark",
+    "hex": "#B08020"
+   },
+   {
+    "name": "wood_light",
+    "hex": "#C8915A"
+   },
+   {
+    "name": "wood_mid",
+    "hex": "#A06A3A"
+   },
+   {
+    "name": "wood_dark",
+    "hex": "#6E4424"
+   },
+   {
+    "name": "rope",
+    "hex": "#D9B77A"
+   },
+   {
+    "name": "rope_dark",
+    "hex": "#A8854E"
+   },
+   {
+    "name": "earth",
+    "hex": "#7A5232"
+   },
+   {
+    "name": "earth_dark",
+    "hex": "#4E331F"
+   },
+   {
+    "name": "sand",
+    "hex": "#E6CF94"
+   },
+   {
+    "name": "grass",
+    "hex": "#6CCB3C"
+   },
+   {
+    "name": "grass_mid",
+    "hex": "#4FA82E"
+   },
+   {
+    "name": "grass_dark",
+    "hex": "#357A22"
+   },
+   {
+    "name": "leaf_light",
+    "hex": "#8EDB52"
+   },
+   {
+    "name": "leaf_mid",
+    "hex": "#5DB33A"
+   },
+   {
+    "name": "leaf_dark",
+    "hex": "#3E8A2A"
+   },
+   {
+    "name": "moss",
+    "hex": "#7A9A3A"
+   },
+   {
+    "name": "mint",
+    "hex": "#A6E8B0"
+   },
+   {
+    "name": "sandstone_light",
+    "hex": "#E39A62"
+   },
+   {
+    "name": "sandstone",
+    "hex": "#D67A45"
+   },
+   {
+    "name": "sandstone_dark",
+    "hex": "#B85C33"
+   },
+   {
+    "name": "sandstone_deep",
+    "hex": "#8E4026"
+   },
+   {
+    "name": "canyon_shadow",
+    "hex": "#6A2E1C"
+   },
+   {
+    "name": "canyon_tan",
+    "hex": "#EBC08A"
+   },
+   {
+    "name": "rust",
+    "hex": "#C2552F"
+   },
+   {
+    "name": "clay",
+    "hex": "#F0B48A"
+   },
+   {
+    "name": "snow",
+    "hex": "#FFFFFF"
+   },
+   {
+    "name": "ice_pale",
+    "hex": "#DFF4FF"
+   },
+   {
+    "name": "ice_light",
+    "hex": "#B4E6FA"
+   },
+   {
+    "name": "ice_mid",
+    "hex": "#7FCDF0"
+   },
+   {
+    "name": "ice_deep",
+    "hex": "#4AA6DC"
+   },
+   {
+    "name": "ice_dark",
+    "hex": "#2C76B8"
+   },
+   {
+    "name": "glacier_rock",
+    "hex": "#8796A8"
+   },
+   {
+    "name": "glacier_rock_dark",
+    "hex": "#5C6A7E"
+   },
+   {
+    "name": "basalt",
+    "hex": "#3A3438"
+   },
+   {
+    "name": "basalt_dark",
+    "hex": "#252126"
+   },
+   {
+    "name": "basalt_light",
+    "hex": "#57505A"
+   },
+   {
+    "name": "lava_yellow",
+    "hex": "#FFE45C",
+    "glow": true
+   },
+   {
+    "name": "lava_orange",
+    "hex": "#FF9A1F",
+    "glow": true
+   },
+   {
+    "name": "lava_red",
+    "hex": "#F2541B",
+    "glow": true
+   },
+   {
+    "name": "ember",
+    "hex": "#A8301A"
+   },
+   {
+    "name": "ash",
+    "hex": "#7A7278"
+   },
+   {
+    "name": "marble",
+    "hex": "#FAF7F0"
+   },
+   {
+    "name": "marble_shade",
+    "hex": "#DDD8CC"
+   },
+   {
+    "name": "cloud",
+    "hex": "#EAF2FA"
+   },
+   {
+    "name": "sky_blue",
+    "hex": "#7EC8F5"
+   },
+   {
+    "name": "amber_glow",
+    "hex": "#FFC23A",
+    "glow": true
+   },
+   {
+    "name": "amber_core",
+    "hex": "#FFD970",
+    "glow": true
+   },
+   {
+    "name": "glow_cyan",
+    "hex": "#6FF2FF",
+    "glow": true
+   },
+   {
+    "name": "glow_white",
+    "hex": "#FFF8D6",
+    "glow": true
+   },
+   {
+    "name": "red",
+    "hex": "#E83A3A"
+   },
+   {
+    "name": "red_dark",
+    "hex": "#B02525"
+   },
+   {
+    "name": "blue",
+    "hex": "#3A7BE8"
+   },
+   {
+    "name": "blue_dark",
+    "hex": "#2452A8"
+   },
+   {
+    "name": "yellow",
+    "hex": "#FFD23A"
+   },
+   {
+    "name": "purple",
+    "hex": "#A060E8"
+   },
+   {
+    "name": "purple_light",
+    "hex": "#D0A8FF",
+    "glow": true
+   },
+   {
+    "name": "pink",
+    "hex": "#FF7EB8"
+   }
+  ]
+ },
+ "assets": [
+  {
+   "name": "HookRing",
+   "kind": "hook_ring",
+   "origin": "ring_centre",
+   "tri_cap": 2500,
+   "target_studs": [
+    6,
+    6,
+    1.2
+   ],
+   "front": {
+    "blender": "-Y (hole axis = Blender Y)",
+    "roblox": "hole axis along Z, symmetric"
+   },
+   "collision": "CanCollide=false recommended (rope anchor; a colliding ring snags the flung player)",
+   "glow_radius": 1.5,
+   "glow_max": 1,
+   "parts": [
+    {
+     "prim": "torus",
+     "R": 2.4,
+     "r": 0.6,
+     "seg": 28,
+     "seg2": 8,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "color": "steel",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 28,
+       "colors": [
+        "steel",
+        "steel",
+        "steel",
+        "steel_dark"
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.75,
+       "color": "steel_light"
+      }
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 0.85,
+     "subdiv": 1,
+     "scale": [
+      1,
+      0.8,
+      1
+     ],
+     "color": "amber_core",
+     "rules": [
+      {
+       "type": "normal",
+       "max_nz": -0.3,
+       "color": "amber_glow"
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -0.28
+      ],
+      [
+       1.1,
+       -0.28
+      ],
+      [
+       1.1,
+       0.28
+      ],
+      [
+       0,
+       0.28
+      ]
+     ],
+     "seg": 8,
+     "phase": 22.5,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "color": "steel_dark",
+     "rules": []
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       0.22,
+       0
+      ],
+      [
+       0.22,
+       1.25
+      ],
+      [
+       0,
+       1.25
+      ]
+     ],
+     "seg": 6,
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "pos": [
+      0.95,
+      0,
+      0
+     ],
+     "radial": {
+      "count": 4,
+      "axis": "y",
+      "offset": 45
+     },
+     "color": "steel_dark",
+     "rules": []
+    }
+   ]
+  },
+  {
+   "name": "ZoneGate",
+   "kind": "landmark",
+   "origin": "base_centre",
+   "tri_cap": 6000,
+   "tri_target": "3000-8000",
+   "target_studs": [
+    5,
+    34,
+    36
+   ],
+   "front": {
+    "blender": "symmetric; sign plate blank on both faces (normal +/-Y)",
+    "roblox": "sign normal +/-Z; player runs through along +X"
+   },
+   "collision": "PreciseConvexDecomposition (Box or Hull fill the opening and block the run), or CanCollide=false plus two invisible pillar boxes",
+   "parts": [
+    {
+     "prim": "box",
+     "size": [
+      5.4,
+      5.4,
+      2.0
+     ],
+     "bevel": 0.3,
+     "at": [
+      [
+       0,
+       -16,
+       1.0
+      ],
+      [
+       0,
+       16,
+       1.0
+      ]
+     ],
+     "color": "steel_dark",
+     "rules": [
+      {
+       "type": "normal",
+       "min_nz": 0.7,
+       "color": "steel"
+      }
+     ]
+    },
+    {
+     "prim": "box",
+     "size": [
+      4.2,
+      4.2,
+      6.0
+     ],
+     "bevel": 0.35,
+     "at": [
+      [
+       0,
+       -16,
+       5.0
+      ],
+      [
+       0,
+       16,
+       5.0
+      ]
+     ],
+     "rot": [
+      0,
+      0,
+      4
+     ],
+     "color": "steel_light",
+     "rules": []
+    },
+    {
+     "prim": "box",
+     "size": [
+      4.2,
+      4.2,
+      6.0
+     ],
+     "bevel": 0.35,
+     "at": [
+      [
+       0,
+       -16,
+       11.0
+      ],
+      [
+       0,
+       16,
+       11.0
+      ]
+     ],
+     "rot": [
+      0,
+      0,
+      -5
+     ],
+     "color": "steel",
+     "rules": []
+    },
+    {
+     "prim": "box",
+     "size": [
+      4.2,
+      4.2,
+      6.0
+     ],
+     "bevel": 0.35,
+     "at": [
+      [
+       0,
+       -16,
+       17.0
+      ],
+      [
+       0,
+       16,
+       17.0
+      ]
+     ],
+     "rot": [
+      0,
+      0,
+      3
+     ],
+     "color": "steel_light",
+     "rules": []
+    },
+    {
+     "prim": "box",
+     "size": [
+      5.4,
+      5.4,
+      1.6
+     ],
+     "bevel": 0.3,
+     "at": [
+      [
+       0,
+       -16,
+       20.8
+      ],
+      [
+       0,
+       16,
+       20.8
+      ]
+     ],
+     "color": "steel_dark",
+     "rules": []
+    },
+    {
+     "prim": "box",
+     "size": [
+      3.4,
+      36.0,
+      2.8
+     ],
+     "bevel": 0.25,
+     "pos": [
+      0,
+      0,
+      23.0
+     ],
+     "color": "wood_mid",
+     "rules": [
+      {
+       "type": "normal",
+       "min_nz": 0.7,
+       "color": "wood_light"
+      }
+     ]
+    },
+    {
+     "prim": "box",
+     "size": [
+      2.2,
+      28.4,
+      1.2
+     ],
+     "bevel": 0.15,
+     "pos": [
+      0,
+      0,
+      19.0
+     ],
+     "color": "wood_dark",
+     "rules": []
+    },
+    {
+     "prim": "box",
+     "size": [
+      3.7,
+      0.7,
+      3.1
+     ],
+     "bevel": 0.1,
+     "at": [
+      [
+       0,
+       -10,
+       23.0
+      ],
+      [
+       0,
+       10,
+       23.0
+      ]
+     ],
+     "color": "steel_dark",
+     "rules": []
+    },
+    {
+     "prim": "box",
+     "size": [
+      2.0,
+      1.6,
+      1.6
+     ],
+     "bevel": 0.15,
+     "pos": [
+      0,
+      0,
+      25.0
+     ],
+     "color": "wood_dark",
+     "rules": []
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -0.4
+      ],
+      [
+       4.4,
+       -0.4
+      ],
+      [
+       4.4,
+       0.4
+      ],
+      [
+       0,
+       0.4
+      ]
+     ],
+     "seg": 24,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0,
+      29.8
+     ],
+     "color": "gold",
+     "rules": [
+      {
+       "type": "normal",
+       "max_nz": -0.5,
+       "color": "gold_dark"
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -0.5
+      ],
+      [
+       3.9,
+       -0.5
+      ],
+      [
+       3.9,
+       0.5
+      ],
+      [
+       0,
+       0.5
+      ]
+     ],
+     "seg": 24,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0,
+      29.8
+     ],
+     "color": "marble",
+     "tag": "sign",
+     "rules": []
+    }
+   ]
+  },
+  {
+   "name": "TrainingPad",
+   "kind": "prop",
+   "origin": "base_centre",
+   "tri_cap": 4000,
+   "target_studs": [
+    10,
+    1.2,
+    10
+   ],
+   "front": {
+    "blender": "round; dumbbell along X",
+    "roblox": "round; dumbbell along X (course axis)"
+   },
+   "collision": "Box is fine (it is a step-on pad)",
+   "glow_radius": 6.0,
+   "glow_max": 1,
+   "notes": "base disc is 1.05 tall to the glowing top; the raised dumbbell emblem adds ~1 stud, so measured height is the emblem top",
+   "parts": [
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       5.0,
+       0
+      ],
+      [
+       5.0,
+       0.65
+      ],
+      [
+       4.75,
+       0.9
+      ],
+      [
+       0,
+       0.9
+      ]
+     ],
+     "seg": 24,
+     "color": "blue_dark",
+     "rules": [
+      {
+       "type": "normal",
+       "min_nz": 0.9,
+       "color": "steel_light"
+      },
+      {
+       "type": "bands",
+       "zmin": 0.66,
+       "stops": [
+        [
+         0.66,
+         "blue"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       4.5,
+       0.85
+      ],
+      [
+       4.5,
+       1.1
+      ],
+      [
+       3.9,
+       1.1
+      ],
+      [
+       3.9,
+       0.85
+      ]
+     ],
+     "closed": true,
+     "seg": 24,
+     "color": "glow_cyan",
+     "rules": []
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0.85
+      ],
+      [
+       3.6,
+       0.85
+      ],
+      [
+       3.6,
+       1.05
+      ],
+      [
+       0,
+       1.05
+      ]
+     ],
+     "seg": 24,
+     "color": "amber_glow",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 8,
+       "colors": [
+        "amber_glow",
+        "amber_core"
+       ],
+       "offset": 0
+      }
+     ]
+    },
+    {
+     "prim": "rod",
+     "a": [
+      -2.3,
+      0,
+      1.35
+     ],
+     "b": [
+      2.3,
+      0,
+      1.35
+     ],
+     "r": 0.24,
+     "seg": 8,
+     "color": "steel_light",
+     "rules": []
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -0.25
+      ],
+      [
+       0.75,
+       -0.25
+      ],
+      [
+       0.75,
+       0.25
+      ],
+      [
+       0,
+       0.25
+      ]
+     ],
+     "seg": 10,
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "at": [
+      [
+       -1.55,
+       0,
+       1.35
+      ],
+      [
+       1.55,
+       0,
+       1.35
+      ]
+     ],
+     "color": "charcoal",
+     "rules": []
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -0.17
+      ],
+      [
+       0.55,
+       -0.17
+      ],
+      [
+       0.55,
+       0.17
+      ],
+      [
+       0,
+       0.17
+      ]
+     ],
+     "seg": 10,
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "at": [
+      [
+       -2.0,
+       0,
+       1.35
+      ],
+      [
+       2.0,
+       0,
+       1.35
+      ]
+     ],
+     "color": "steel_dark",
+     "rules": []
+    }
+   ]
+  },
+  {
+   "name": "RebirthAltar",
+   "kind": "landmark",
+   "origin": "base_centre",
+   "tri_cap": 6000,
+   "target_studs": [
+    8,
+    10,
+    8
+   ],
+   "front": {
+    "blender": "octagonal, star faces +/-Y",
+    "roblox": "star faces +/-Z (camera)"
+   },
+   "collision": "Hull (the floating star is a disconnected island; Box would make a solid 10-tall block)",
+   "glow_radius": 2.0,
+   "glow_max": 3,
+   "parts": [
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       4.3,
+       0
+      ],
+      [
+       4.3,
+       0.9
+      ],
+      [
+       3.5,
+       0.9
+      ],
+      [
+       3.5,
+       1.8
+      ],
+      [
+       2.0,
+       1.8
+      ],
+      [
+       1.7,
+       2.4
+      ],
+      [
+       1.5,
+       4.6
+      ],
+      [
+       2.6,
+       5.3
+      ],
+      [
+       2.8,
+       5.8
+      ],
+      [
+       0,
+       5.8
+      ]
+     ],
+     "seg": 8,
+     "phase": 22.5,
+     "color": "marble",
+     "rules": [
+      {
+       "type": "bands",
+       "stops": [
+        [
+         2.3,
+         "marble_shade"
+        ]
+       ],
+       "zmin": 2.3,
+       "zmax": 5.0
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.9,
+       "zmax": 2.0,
+       "color": "gold"
+      },
+      {
+       "type": "bands",
+       "zmin": 5.0,
+       "stops": [
+        [
+         5.0,
+         "purple"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       5.5
+      ],
+      [
+       1.05,
+       6.3
+      ],
+      [
+       0.95,
+       7.3
+      ],
+      [
+       0,
+       7.95
+      ]
+     ],
+     "seg": 6,
+     "color": "purple_light",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 6,
+       "colors": [
+        "purple_light",
+        "pink"
+       ]
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       0.45,
+       0.4
+      ],
+      [
+       0.4,
+       1.2
+      ],
+      [
+       0,
+       1.7
+      ]
+     ],
+     "seg": 6,
+     "pos": [
+      1.3,
+      0.3,
+      5.3
+     ],
+     "rot": [
+      0,
+      28,
+      0
+     ],
+     "color": "purple_light",
+     "rules": []
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       0.45,
+       0.4
+      ],
+      [
+       0.4,
+       1.2
+      ],
+      [
+       0,
+       1.7
+      ]
+     ],
+     "seg": 6,
+     "pos": [
+      -1.3,
+      -0.3,
+      5.3
+     ],
+     "rot": [
+      0,
+      -28,
+      0
+     ],
+     "color": "purple_light",
+     "rules": []
+    },
+    {
+     "prim": "star",
+     "points": 5,
+     "r_out": 1.15,
+     "r_in": 0.5,
+     "depth": 0.6,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0,
+      9.0
+     ],
+     "color": "yellow",
+     "rules": [
+      {
+       "type": "normal",
+       "min_nz": -2,
+       "max_nz": 2,
+       "color": "yellow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ShopStall",
+   "kind": "prop",
+   "origin": "base_centre",
+   "tri_cap": 6000,
+   "target_studs": [
+    10,
+    10,
+    8
+   ],
+   "front": {
+    "blender": "-Y (counter front modelled facing Blender -Y)",
+    "roblox": "-Z under the measured importer convention (Roblox = (-x, z, y) of Blender). If Studio shows the counter at +Z, yaw the part 180 degrees"
+   },
+   "collision": "Box",
+   "parts": [
+    {
+     "prim": "box",
+     "size": [
+      9.0,
+      1.8,
+      3.4
+     ],
+     "bevel": 0.12,
+     "pos": [
+      0,
+      -2.9,
+      1.7
+     ],
+     "color": "wood_mid",
+     "rules": []
+    },
+    {
+     "prim": "box",
+     "size": [
+      9.6,
+      2.4,
+      0.35
+     ],
+     "bevel": 0.08,
+     "pos": [
+      0,
+      -2.9,
+      3.55
+     ],
+     "color": "wood_light",
+     "rules": []
+    },
+    {
+     "prim": "box",
+     "size": [
+      9.0,
+      0.5,
+      7.6
+     ],
+     "bevel": 0.1,
+     "pos": [
+      0,
+      3.4,
+      3.8
+     ],
+     "color": "wood_dark",
+     "rules": []
+    },
+    {
+     "prim": "box",
+     "size": [
+      0.4,
+      6.4,
+      3.4
+     ],
+     "bevel": 0.08,
+     "at": [
+      [
+       -4.4,
+       0.3,
+       1.7
+      ],
+      [
+       4.4,
+       0.3,
+       1.7
+      ]
+     ],
+     "color": "wood_mid",
+     "rules": []
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       0.3,
+       0
+      ],
+      [
+       0.3,
+       7.6
+      ],
+      [
+       0,
+       7.6
+      ]
+     ],
+     "seg": 6,
+     "at": [
+      [
+       -4.6,
+       -3.9,
+       0
+      ],
+      [
+       4.6,
+       -3.9,
+       0
+      ]
+     ],
+     "color": "wood_dark",
+     "rules": []
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       0.3,
+       0
+      ],
+      [
+       0.3,
+       9.7
+      ],
+      [
+       0,
+       9.7
+      ]
+     ],
+     "seg": 6,
+     "at": [
+      [
+       -4.6,
+       3.6,
+       0
+      ],
+      [
+       4.6,
+       3.6,
+       0
+      ]
+     ],
+     "color": "wood_dark",
+     "rules": []
+    },
+    {
+     "prim": "box",
+     "size": [
+      1.25,
+      8.83,
+      0.3
+     ],
+     "rot": [
+      15.8,
+      0,
+      0
+     ],
+     "at": [
+      [
+       -4.375,
+       -0.35,
+       8.6
+      ],
+      [
+       -1.875,
+       -0.35,
+       8.6
+      ],
+      [
+       0.625,
+       -0.35,
+       8.6
+      ],
+      [
+       3.125,
+       -0.35,
+       8.6
+      ]
+     ],
+     "color": "red",
+     "rules": []
+    },
+    {
+     "prim": "box",
+     "size": [
+      1.25,
+      8.83,
+      0.3
+     ],
+     "rot": [
+      15.8,
+      0,
+      0
+     ],
+     "at": [
+      [
+       -3.125,
+       -0.35,
+       8.6
+      ],
+      [
+       -0.625,
+       -0.35,
+       8.6
+      ],
+      [
+       1.875,
+       -0.35,
+       8.6
+      ],
+      [
+       4.375,
+       -0.35,
+       8.6
+      ]
+     ],
+     "color": "white",
+     "rules": []
+    },
+    {
+     "prim": "box",
+     "size": [
+      10.0,
+      0.2,
+      0.7
+     ],
+     "pos": [
+      0,
+      -4.62,
+      7.05
+     ],
+     "color": "red_dark",
+     "rules": []
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -0.09
+      ],
+      [
+       0.62,
+       -0.09
+      ],
+      [
+       0.62,
+       0.09
+      ],
+      [
+       0,
+       0.09
+      ]
+     ],
+     "seg": 10,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      [
+       -4.375,
+       -4.62,
+       6.75
+      ],
+      [
+       -1.875,
+       -4.62,
+       6.75
+      ],
+      [
+       0.625,
+       -4.62,
+       6.75
+      ],
+      [
+       3.125,
+       -4.62,
+       6.75
+      ]
+     ],
+     "color": "red",
+     "rules": []
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -0.09
+      ],
+      [
+       0.62,
+       -0.09
+      ],
+      [
+       0.62,
+       0.09
+      ],
+      [
+       0,
+       0.09
+      ]
+     ],
+     "seg": 10,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      [
+       -3.125,
+       -4.62,
+       6.75
+      ],
+      [
+       -0.625,
+       -4.62,
+       6.75
+      ],
+      [
+       1.875,
+       -4.62,
+       6.75
+      ],
+      [
+       4.375,
+       -4.62,
+       6.75
+      ]
+     ],
+     "color": "white",
+     "rules": []
+    },
+    {
+     "prim": "rod",
+     "a": [
+      -4.6,
+      -3.4,
+      6.5
+     ],
+     "b": [
+      4.6,
+      -3.4,
+      6.5
+     ],
+     "r": 0.12,
+     "seg": 6,
+     "color": "wood_dark",
+     "rules": []
+    },
+    {
+     "prim": "rod",
+     "a": [
+      0,
+      0,
+      0
+     ],
+     "b": [
+      0,
+      0,
+      0.55
+     ],
+     "r": 0.07,
+     "seg": 4,
+     "at": [
+      [
+       -2.6,
+       -3.4,
+       5.95
+      ],
+      [
+       0,
+       -3.4,
+       5.95
+      ],
+      [
+       2.6,
+       -3.4,
+       5.95
+      ]
+     ],
+     "color": "rope_dark",
+     "rules": []
+    },
+    {
+     "prim": "torus",
+     "R": 0.6,
+     "r": 0.19,
+     "seg": 12,
+     "seg2": 6,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      [
+       -2.6,
+       -3.4,
+       5.35
+      ],
+      [
+       0,
+       -3.4,
+       5.35
+      ],
+      [
+       2.6,
+       -3.4,
+       5.35
+      ]
+     ],
+     "color": "rope",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 12,
+       "colors": [
+        "rope",
+        "rope_dark"
+       ]
+      }
+     ]
+    },
+    {
+     "prim": "torus",
+     "R": 0.6,
+     "r": 0.19,
+     "seg": 12,
+     "seg2": 6,
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "at": [
+      [
+       -4.95,
+       -3.9,
+       5.0
+      ],
+      [
+       4.95,
+       -3.9,
+       5.0
+      ]
+     ],
+     "color": "rope",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 12,
+       "colors": [
+        "rope",
+        "rope_dark"
+       ]
+      }
+     ]
+    },
+    {
+     "prim": "torus",
+     "R": 0.65,
+     "r": 0.2,
+     "seg": 12,
+     "seg2": 6,
+     "at": [
+      [
+       3.0,
+       -2.9,
+       3.92
+      ],
+      [
+       3.0,
+       -2.9,
+       4.3
+      ]
+     ],
+     "color": "rope",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 12,
+       "colors": [
+        "rope",
+        "rope_dark"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MeadowTree",
+   "kind": "tree",
+   "origin": "base_centre",
+   "tri_cap": 4000,
+   "tri_target": 2500,
+   "target_studs": [
+    11,
+    14,
+    11
+   ],
+   "front": {
+    "blender": "none (radial)",
+    "roblox": "none (radial)"
+   },
+   "collision": "Box is acceptable; a trunk-sized invisible box is kinder",
+   "parts": [
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       1.35,
+       0
+      ],
+      [
+       0.95,
+       0.6
+      ],
+      [
+       0.75,
+       3.5
+      ],
+      [
+       0.7,
+       6.5
+      ],
+      [
+       0,
+       6.6
+      ]
+     ],
+     "seg": 7,
+     "color": "wood_mid",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 7,
+       "colors": [
+        "wood_mid",
+        "wood_dark"
+       ]
+      }
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 4.0,
+     "subdiv": 2,
+     "pos": [
+      0,
+      0,
+      9.0
+     ],
+     "color": "leaf_mid",
+     "noise": {
+      "amp": 0.36,
+      "scale": 1.6,
+      "seed": 1
+     },
+     "rules": [
+      {
+       "type": "normal",
+       "min_nz": 0.45,
+       "color": "leaf_light"
+      },
+      {
+       "type": "normal",
+       "max_nz": -0.35,
+       "color": "leaf_dark"
+      }
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 2.7,
+     "subdiv": 2,
+     "pos": [
+      2.9,
+      0.5,
+      7.9
+     ],
+     "color": "leaf_mid",
+     "noise": {
+      "amp": 0.243,
+      "scale": 1.6,
+      "seed": 2
+     },
+     "rules": [
+      {
+       "type": "normal",
+       "min_nz": 0.45,
+       "color": "leaf_light"
+      },
+      {
+       "type": "normal",
+       "max_nz": -0.35,
+       "color": "leaf_dark"
+      }
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 2.8,
+     "subdiv": 2,
+     "pos": [
+      -2.8,
+      -0.4,
+      8.1
+     ],
+     "color": "leaf_mid",
+     "noise": {
+      "amp": 0.252,
+      "scale": 1.6,
+      "seed": 3
+     },
+     "rules": [
+      {
+       "type": "normal",
+       "min_nz": 0.45,
+       "color": "leaf_light"
+      },
+      {
+       "type": "normal",
+       "max_nz": -0.35,
+       "color": "leaf_dark"
+      }
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 2.6,
+     "subdiv": 2,
+     "pos": [
+      0.4,
+      -2.6,
+      8.4
+     ],
+     "color": "leaf_mid",
+     "noise": {
+      "amp": 0.23399999999999999,
+      "scale": 1.6,
+      "seed": 4
+     },
+     "rules": [
+      {
+       "type": "normal",
+       "min_nz": 0.45,
+       "color": "leaf_light"
+      },
+      {
+       "type": "normal",
+       "max_nz": -0.35,
+       "color": "leaf_dark"
+      }
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 2.7,
+     "subdiv": 2,
+     "pos": [
+      -0.3,
+      2.7,
+      8.6
+     ],
+     "color": "leaf_mid",
+     "noise": {
+      "amp": 0.243,
+      "scale": 1.6,
+      "seed": 5
+     },
+     "rules": [
+      {
+       "type": "normal",
+       "min_nz": 0.45,
+       "color": "leaf_light"
+      },
+      {
+       "type": "normal",
+       "max_nz": -0.35,
+       "color": "leaf_dark"
+      }
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 2.6,
+     "subdiv": 2,
+     "pos": [
+      0.2,
+      0.3,
+      11.4
+     ],
+     "color": "leaf_mid",
+     "noise": {
+      "amp": 0.23399999999999999,
+      "scale": 1.6,
+      "seed": 6
+     },
+     "rules": [
+      {
+       "type": "normal",
+       "min_nz": 0.45,
+       "color": "leaf_light"
+      },
+      {
+       "type": "normal",
+       "max_nz": -0.35,
+       "color": "leaf_dark"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CanyonRockArch",
+   "kind": "landmark",
+   "origin": "base_centre",
+   "tri_cap": 5000,
+   "tri_target": "3000-8000",
+   "target_studs": [
+    30,
+    22,
+    10
+   ],
+   "front": {
+    "blender": "arch opening faces +/-Y",
+    "roblox": "opening faces +/-Z (camera sees through it)"
+   },
+   "collision": "PreciseConvexDecomposition if anything passes under the span; Box fills the opening",
+   "clip_below": 0.0,
+   "parts": [
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -10.6,
+       -0.8
+      ],
+      [
+       -10.542,
+       1.37
+      ],
+      [
+       -10.368,
+       3.508
+      ],
+      [
+       -10.079,
+       5.583
+      ],
+      [
+       -9.676,
+       7.565
+      ],
+      [
+       -9.159,
+       9.425
+      ],
+      [
+       -8.53,
+       11.136
+      ],
+      [
+       -7.789,
+       12.673
+      ],
+      [
+       -6.936,
+       14.014
+      ],
+      [
+       -5.966,
+       15.138
+      ],
+      [
+       -4.871,
+       16.03
+      ],
+      [
+       -3.627,
+       16.677
+      ],
+      [
+       -2.168,
+       17.069
+      ],
+      [
+       0.0,
+       17.2
+      ],
+      [
+       2.168,
+       17.069
+      ],
+      [
+       3.627,
+       16.677
+      ],
+      [
+       4.871,
+       16.03
+      ],
+      [
+       5.966,
+       15.138
+      ],
+      [
+       6.936,
+       14.014
+      ],
+      [
+       7.789,
+       12.673
+      ],
+      [
+       8.53,
+       11.136
+      ],
+      [
+       9.159,
+       9.425
+      ],
+      [
+       9.676,
+       7.565
+      ],
+      [
+       10.079,
+       5.583
+      ],
+      [
+       10.368,
+       3.508
+      ],
+      [
+       10.542,
+       1.37
+      ],
+      [
+       10.6,
+       -0.8
+      ]
+     ],
+     "sides": 9,
+     "rx": [
+      3.9,
+      3.0,
+      2.5,
+      3.0,
+      3.9
+     ],
+     "ry": [
+      4.7,
+      4.1,
+      3.6,
+      4.1,
+      4.7
+     ],
+     "color": "sandstone",
+     "noise": {
+      "amp": 0.55,
+      "scale": 0.35,
+      "seed": 7
+     },
+     "cap_color": "sandstone_dark",
+     "rules": [
+      {
+       "type": "strata",
+       "step": 2.3,
+       "colors": [
+        "sandstone",
+        "sandstone_light",
+        "sandstone",
+        "sandstone_dark"
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.75,
+       "color": "canyon_tan"
+      },
+      {
+       "type": "normal",
+       "max_nz": -0.6,
+       "color": "sandstone_deep"
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       4.3,
+       0
+      ],
+      [
+       4.2,
+       1.6
+      ],
+      [
+       3.3,
+       3.5
+      ],
+      [
+       1.6,
+       4.6
+      ],
+      [
+       0,
+       4.9
+      ]
+     ],
+     "seg": 9,
+     "scale": [
+      1,
+      1.15,
+      1
+     ],
+     "pos": [
+      -10.6,
+      0,
+      -0.4
+     ],
+     "noise": {
+      "amp": 0.12,
+      "scale": 0.5,
+      "seed": 3,
+      "mode": "radial"
+     },
+     "color": "sandstone",
+     "cap_color": "sandstone_dark",
+     "rules": [
+      {
+       "type": "strata",
+       "step": 2.3,
+       "colors": [
+        "sandstone",
+        "sandstone_light",
+        "sandstone",
+        "sandstone_dark"
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.75,
+       "color": "canyon_tan"
+      },
+      {
+       "type": "normal",
+       "max_nz": -0.6,
+       "color": "sandstone_deep"
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       4.3,
+       0
+      ],
+      [
+       4.2,
+       1.6
+      ],
+      [
+       3.3,
+       3.5
+      ],
+      [
+       1.6,
+       4.6
+      ],
+      [
+       0,
+       4.9
+      ]
+     ],
+     "seg": 9,
+     "scale": [
+      1,
+      1.15,
+      1
+     ],
+     "pos": [
+      10.6,
+      0,
+      -0.4
+     ],
+     "rot": [
+      0,
+      0,
+      20
+     ],
+     "noise": {
+      "amp": 0.12,
+      "scale": 0.5,
+      "seed": 5,
+      "mode": "radial"
+     },
+     "color": "sandstone",
+     "cap_color": "sandstone_dark",
+     "rules": [
+      {
+       "type": "strata",
+       "step": 2.3,
+       "colors": [
+        "sandstone",
+        "sandstone_light",
+        "sandstone",
+        "sandstone_dark"
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.75,
+       "color": "canyon_tan"
+      },
+      {
+       "type": "normal",
+       "max_nz": -0.6,
+       "color": "sandstone_deep"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GlacierCrystal",
+   "kind": "rock",
+   "origin": "base_centre",
+   "tri_cap": 4000,
+   "tri_target": 600,
+   "target_studs": [
+    7,
+    10,
+    7
+   ],
+   "front": {
+    "blender": "none",
+    "roblox": "none"
+   },
+   "collision": "Hull",
+   "clip_below": 0.0,
+   "parts": [
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "scale": [
+      3.3,
+      2.8,
+      1.5
+     ],
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "color": "glacier_rock",
+     "cap_color": "glacier_rock_dark",
+     "noise": {
+      "amp": 0.12,
+      "scale": 1.2,
+      "seed": 2
+     },
+     "rules": [
+      {
+       "type": "normal",
+       "min_nz": 0.55,
+       "color": "snow"
+      },
+      {
+       "type": "normal",
+       "max_nz": 0.0,
+       "color": "glacier_rock_dark"
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -1.2
+      ],
+      [
+       1.3,
+       -1.2
+      ],
+      [
+       1.3,
+       7.4
+      ],
+      [
+       0,
+       9.600000000000001
+      ]
+     ],
+     "seg": 6,
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "color": "ice_light",
+     "cap_color": "ice_deep",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 6,
+       "colors": [
+        "ice_light",
+        "ice_mid",
+        "ice_pale"
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.55,
+       "color": "ice_pale"
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -1.2
+      ],
+      [
+       0.9,
+       -1.2
+      ],
+      [
+       0.9,
+       4.4
+      ],
+      [
+       0,
+       5.9
+      ]
+     ],
+     "seg": 6,
+     "pos": [
+      1.9,
+      0.6,
+      0
+     ],
+     "rot": [
+      0,
+      24,
+      10
+     ],
+     "color": "ice_light",
+     "cap_color": "ice_deep",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 6,
+       "colors": [
+        "ice_light",
+        "ice_mid",
+        "ice_pale"
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.55,
+       "color": "ice_pale"
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -1.2
+      ],
+      [
+       0.95,
+       -1.2
+      ],
+      [
+       0.95,
+       4.8
+      ],
+      [
+       0,
+       6.3
+      ]
+     ],
+     "seg": 6,
+     "pos": [
+      -1.8,
+      -0.3,
+      0
+     ],
+     "rot": [
+      0,
+      -22,
+      -8
+     ],
+     "color": "ice_light",
+     "cap_color": "ice_deep",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 6,
+       "colors": [
+        "ice_light",
+        "ice_mid",
+        "ice_pale"
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.55,
+       "color": "ice_pale"
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -1.2
+      ],
+      [
+       0.7,
+       -1.2
+      ],
+      [
+       0.7,
+       3.0
+      ],
+      [
+       0,
+       4.1
+      ]
+     ],
+     "seg": 6,
+     "pos": [
+      0.6,
+      -1.9,
+      0
+     ],
+     "rot": [
+      28,
+      8,
+      0
+     ],
+     "color": "ice_light",
+     "cap_color": "ice_deep",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 6,
+       "colors": [
+        "ice_light",
+        "ice_mid",
+        "ice_pale"
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.55,
+       "color": "ice_pale"
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -1.2
+      ],
+      [
+       0.65,
+       -1.2
+      ],
+      [
+       0.65,
+       2.6
+      ],
+      [
+       0,
+       3.6
+      ]
+     ],
+     "seg": 6,
+     "pos": [
+      -0.7,
+      1.9,
+      0
+     ],
+     "rot": [
+      -30,
+      -6,
+      0
+     ],
+     "color": "ice_light",
+     "cap_color": "ice_deep",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 6,
+       "colors": [
+        "ice_light",
+        "ice_mid",
+        "ice_pale"
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.55,
+       "color": "ice_pale"
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -1.2
+      ],
+      [
+       0.5,
+       -1.2
+      ],
+      [
+       0.5,
+       1.8
+      ],
+      [
+       0,
+       2.6
+      ]
+     ],
+     "seg": 6,
+     "pos": [
+      2.6,
+      -1.4,
+      0
+     ],
+     "rot": [
+      15,
+      35,
+      0
+     ],
+     "color": "ice_light",
+     "cap_color": "ice_deep",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 6,
+       "colors": [
+        "ice_light",
+        "ice_mid",
+        "ice_pale"
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.55,
+       "color": "ice_pale"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "VolcanoBoulder",
+   "kind": "rock",
+   "origin": "base_centre",
+   "tri_cap": 4000,
+   "tri_target": 600,
+   "target_studs": [
+    9,
+    8,
+    8
+   ],
+   "front": {
+    "blender": "none",
+    "roblox": "none"
+   },
+   "collision": "Hull",
+   "clip_below": 0.0,
+   "glow_radius": 3.0,
+   "glow_max": 4,
+   "parts": [
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "scale": [
+      4.8,
+      4.2,
+      4.6
+     ],
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "color": "basalt",
+     "cap_color": "basalt_dark",
+     "noise": {
+      "amp": 0.17,
+      "scale": 1.3,
+      "seed": 11
+     },
+     "rules": [
+      {
+       "type": "normal",
+       "min_nz": 0.6,
+       "color": "basalt_light"
+      },
+      {
+       "type": "normal",
+       "max_nz": -0.3,
+       "color": "basalt_dark"
+      },
+      {
+       "type": "cracks",
+       "frac": 0.11,
+       "seed": 4,
+       "inset": 0.32,
+       "depth": -0.18,
+       "color": "lava_orange",
+       "zmin": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SkyBalloon",
+   "kind": "prop",
+   "origin": "base_centre",
+   "tri_cap": 5000,
+   "target_studs": [
+    10,
+    16,
+    10
+   ],
+   "front": {
+    "blender": "none (radial)",
+    "roblox": "none (radial)"
+   },
+   "collision": "CanCollide=false (sky decor)",
+   "glow_radius": 1.5,
+   "glow_max": 1,
+   "parts": [
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0.9,
+       6.6
+      ],
+      [
+       1.6,
+       7.3
+      ],
+      [
+       3.0,
+       8.6
+      ],
+      [
+       4.3,
+       10.2
+      ],
+      [
+       5.0,
+       12.0
+      ],
+      [
+       5.0,
+       13.6
+      ],
+      [
+       4.3,
+       15.0
+      ],
+      [
+       3.0,
+       15.9
+      ],
+      [
+       1.4,
+       16.4
+      ],
+      [
+       0,
+       16.5
+      ]
+     ],
+     "seg": 16,
+     "color": "red",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 16,
+       "colors": [
+        "red",
+        "white",
+        "yellow",
+        "white"
+       ]
+      },
+      {
+       "type": "bands",
+       "zmin": 16.0,
+       "stops": [
+        [
+         16.0,
+         "gold"
+        ]
+       ]
+      },
+      {
+       "type": "normal",
+       "max_nz": -0.95,
+       "color": "charcoal"
+      }
+     ]
+    },
+    {
+     "prim": "torus",
+     "R": 0.95,
+     "r": 0.16,
+     "seg": 12,
+     "seg2": 4,
+     "pos": [
+      0,
+      0,
+      6.6
+     ],
+     "color": "wood_dark",
+     "rules": []
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -0.2
+      ],
+      [
+       0.4,
+       -0.2
+      ],
+      [
+       0.4,
+       0.2
+      ],
+      [
+       0,
+       0.2
+      ]
+     ],
+     "seg": 8,
+     "pos": [
+      0,
+      0,
+      4.4
+     ],
+     "color": "steel_dark",
+     "rules": []
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       0.38,
+       0.35
+      ],
+      [
+       0,
+       1.3
+      ]
+     ],
+     "seg": 6,
+     "pos": [
+      0,
+      0,
+      4.6
+     ],
+     "color": "lava_orange",
+     "rules": [
+      {
+       "type": "normal",
+       "min_nz": 0.2,
+       "color": "lava_yellow"
+      }
+     ]
+    },
+    {
+     "prim": "box",
+     "size": [
+      2.4,
+      2.4,
+      2.0
+     ],
+     "bevel": 0.12,
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "color": "wood_light",
+     "rules": [
+      {
+       "type": "normal",
+       "max_nz": -0.5,
+       "color": "wood_dark"
+      }
+     ]
+    },
+    {
+     "prim": "box",
+     "size": [
+      2.65,
+      2.65,
+      0.35
+     ],
+     "bevel": 0.08,
+     "pos": [
+      0,
+      0,
+      2.05
+     ],
+     "color": "wood_dark",
+     "rules": []
+    },
+    {
+     "prim": "rod",
+     "a": [
+      1.05,
+      1.05,
+      2.2
+     ],
+     "b": [
+      0.72,
+      0.72,
+      6.6
+     ],
+     "r": 0.07,
+     "seg": 4,
+     "color": "rope_dark",
+     "rules": []
+    },
+    {
+     "prim": "rod",
+     "a": [
+      1.05,
+      -1.05,
+      2.2
+     ],
+     "b": [
+      0.72,
+      -0.72,
+      6.6
+     ],
+     "r": 0.07,
+     "seg": 4,
+     "color": "rope_dark",
+     "rules": []
+    },
+    {
+     "prim": "rod",
+     "a": [
+      -1.05,
+      1.05,
+      2.2
+     ],
+     "b": [
+      -0.72,
+      0.72,
+      6.6
+     ],
+     "r": 0.07,
+     "seg": 4,
+     "color": "rope_dark",
+     "rules": []
+    },
+    {
+     "prim": "rod",
+     "a": [
+      -1.05,
+      -1.05,
+      2.2
+     ],
+     "b": [
+      -0.72,
+      -0.72,
+      6.6
+     ],
+     "r": 0.07,
+     "seg": 4,
+     "color": "rope_dark",
+     "rules": []
+    },
+    {
+     "prim": "rod",
+     "a": [
+      1.0,
+      0,
+      4.4
+     ],
+     "b": [
+      0.4,
+      0,
+      4.4
+     ],
+     "r": 0.06,
+     "seg": 4,
+     "color": "steel_dark",
+     "rules": []
+    },
+    {
+     "prim": "rod",
+     "a": [
+      -1.0,
+      0,
+      4.4
+     ],
+     "b": [
+      -0.4,
+      0,
+      4.4
+     ],
+     "r": 0.06,
+     "seg": 4,
+     "color": "steel_dark",
+     "rules": []
+    }
+   ]
+  },
+  {
+   "name": "FloatingIsland_Meadow",
+   "kind": "cliff",
+   "origin": "top_centre",
+   "tri_cap": 1500,
+   "tri_target": 1500,
+   "target_studs": [
+    30,
+    18,
+    40
+   ],
+   "front": {
+    "blender": "none (top footprint 30 X by 40 Y)",
+    "roblox": "none (top footprint 30 X by 40 Z)"
+   },
+   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
+   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail.",
+   "parts": [
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       1.0,
+       0
+      ],
+      [
+       1.0,
+       -0.9
+      ],
+      [
+       0.97,
+       -1.9
+      ],
+      [
+       0.9,
+       -3.8
+      ],
+      [
+       0.8,
+       -6.1
+      ],
+      [
+       0.66,
+       -8.6
+      ],
+      [
+       0.5,
+       -11.2
+      ],
+      [
+       0.34,
+       -13.8
+      ],
+      [
+       0.19,
+       -16.0
+      ],
+      [
+       0,
+       -18.0
+      ]
+     ],
+     "seg": 24,
+     "superellipse": 5,
+     "scale": [
+      15,
+      20,
+      1
+     ],
+     "color": "earth",
+     "noise": {
+      "amp": 0.07,
+      "scale": 2.2,
+      "scale_z": 0.3,
+      "seed": 1,
+      "mode": "radial",
+      "lock_above": -1.0
+     },
+     "rules": [
+      {
+       "type": "strata",
+       "step": 3.0,
+       "colors": [
+        "earth",
+        "earth_dark"
+       ]
+      },
+      {
+       "type": "bands",
+       "zmin": -14.0,
+       "zmax": 99,
+       "stops": [
+        [
+         -1.0,
+         "grass"
+        ],
+        [
+         -2.0,
+         "grass_dark"
+        ]
+       ]
+      },
+      {
+       "type": "bands",
+       "zmax": -13.0,
+       "stops": [
+        [
+         -99,
+         "steel_dark"
+        ]
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.9,
+       "color": "grass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FloatingIsland_Canyon",
+   "kind": "cliff",
+   "origin": "top_centre",
+   "tri_cap": 1500,
+   "tri_target": 1500,
+   "target_studs": [
+    30,
+    18,
+    40
+   ],
+   "front": {
+    "blender": "none (top footprint 30 X by 40 Y)",
+    "roblox": "none (top footprint 30 X by 40 Z)"
+   },
+   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
+   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail.",
+   "parts": [
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       1.0,
+       0
+      ],
+      [
+       1.0,
+       -0.9
+      ],
+      [
+       0.97,
+       -1.9
+      ],
+      [
+       0.9,
+       -3.8
+      ],
+      [
+       0.8,
+       -6.1
+      ],
+      [
+       0.66,
+       -8.6
+      ],
+      [
+       0.5,
+       -11.2
+      ],
+      [
+       0.34,
+       -13.8
+      ],
+      [
+       0.19,
+       -16.0
+      ],
+      [
+       0,
+       -18.0
+      ]
+     ],
+     "seg": 24,
+     "superellipse": 5,
+     "scale": [
+      15,
+      20,
+      1
+     ],
+     "color": "sandstone",
+     "noise": {
+      "amp": 0.07,
+      "scale": 2.2,
+      "scale_z": 0.3,
+      "seed": 2,
+      "mode": "radial",
+      "lock_above": -1.0
+     },
+     "rules": [
+      {
+       "type": "strata",
+       "step": 2.3,
+       "colors": [
+        "sandstone_light",
+        "sandstone",
+        "sandstone_dark",
+        "sandstone"
+       ]
+      },
+      {
+       "type": "bands",
+       "zmin": -1.0,
+       "stops": [
+        [
+         -1.0,
+         "canyon_tan"
+        ]
+       ]
+      },
+      {
+       "type": "bands",
+       "zmax": -14.5,
+       "stops": [
+        [
+         -99,
+         "sandstone_deep"
+        ]
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.9,
+       "color": "canyon_tan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FloatingIsland_Glacier",
+   "kind": "cliff",
+   "origin": "top_centre",
+   "tri_cap": 1500,
+   "tri_target": 1500,
+   "target_studs": [
+    30,
+    18,
+    40
+   ],
+   "front": {
+    "blender": "none (top footprint 30 X by 40 Y)",
+    "roblox": "none (top footprint 30 X by 40 Z)"
+   },
+   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
+   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail.",
+   "parts": [
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       1.0,
+       0
+      ],
+      [
+       1.0,
+       -0.9
+      ],
+      [
+       0.97,
+       -1.9
+      ],
+      [
+       0.9,
+       -3.8
+      ],
+      [
+       0.8,
+       -6.1
+      ],
+      [
+       0.66,
+       -8.6
+      ],
+      [
+       0.5,
+       -11.2
+      ],
+      [
+       0.34,
+       -13.8
+      ],
+      [
+       0.19,
+       -16.0
+      ],
+      [
+       0,
+       -18.0
+      ]
+     ],
+     "seg": 24,
+     "superellipse": 5,
+     "scale": [
+      15,
+      20,
+      1
+     ],
+     "color": "ice_light",
+     "noise": {
+      "amp": 0.07,
+      "scale": 2.2,
+      "scale_z": 0.3,
+      "seed": 3,
+      "mode": "radial",
+      "lock_above": -1.0
+     },
+     "rules": [
+      {
+       "type": "strata",
+       "step": 3.0,
+       "colors": [
+        "ice_light",
+        "ice_mid"
+       ]
+      },
+      {
+       "type": "bands",
+       "zmax": -10.0,
+       "stops": [
+        [
+         -14.0,
+         "ice_deep"
+        ],
+        [
+         -99,
+         "ice_dark"
+        ]
+       ]
+      },
+      {
+       "type": "bands",
+       "zmin": -2.0,
+       "stops": [
+        [
+         -2.0,
+         "snow"
+        ]
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.9,
+       "color": "snow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FloatingIsland_Volcano",
+   "kind": "cliff",
+   "origin": "top_centre",
+   "tri_cap": 1500,
+   "tri_target": 1500,
+   "target_studs": [
+    30,
+    18,
+    40
+   ],
+   "front": {
+    "blender": "none (top footprint 30 X by 40 Y)",
+    "roblox": "none (top footprint 30 X by 40 Z)"
+   },
+   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
+   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail.",
+   "parts": [
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       1.0,
+       0
+      ],
+      [
+       1.0,
+       -0.9
+      ],
+      [
+       0.97,
+       -1.9
+      ],
+      [
+       0.9,
+       -3.8
+      ],
+      [
+       0.8,
+       -6.1
+      ],
+      [
+       0.66,
+       -8.6
+      ],
+      [
+       0.5,
+       -11.2
+      ],
+      [
+       0.34,
+       -13.8
+      ],
+      [
+       0.19,
+       -16.0
+      ],
+      [
+       0,
+       -18.0
+      ]
+     ],
+     "seg": 24,
+     "superellipse": 5,
+     "scale": [
+      15,
+      20,
+      1
+     ],
+     "color": "basalt",
+     "noise": {
+      "amp": 0.07,
+      "scale": 2.2,
+      "scale_z": 0.3,
+      "seed": 4,
+      "mode": "radial",
+      "lock_above": -1.0
+     },
+     "rules": [
+      {
+       "type": "strata",
+       "step": 2.6,
+       "colors": [
+        "basalt",
+        "basalt_dark"
+       ]
+      },
+      {
+       "type": "bands",
+       "zmin": -1.0,
+       "stops": [
+        [
+         -1.0,
+         "ash"
+        ]
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.9,
+       "color": "basalt_light"
+      },
+      {
+       "type": "cracks",
+       "frac": 0.16,
+       "seed": 9,
+       "inset": 0.6,
+       "depth": -0.25,
+       "color": "lava_orange",
+       "zmax": -2.0,
+       "zmin": -15.0
+      }
+     ]
+    }
+   ],
+   "glow_radius": 8.0,
+   "glow_max": 4
+  },
+  {
+   "name": "FloatingIsland_Sky",
+   "kind": "cliff",
+   "origin": "top_centre",
+   "tri_cap": 1500,
+   "tri_target": 1500,
+   "target_studs": [
+    30,
+    18,
+    40
+   ],
+   "front": {
+    "blender": "none (top footprint 30 X by 40 Y)",
+    "roblox": "none (top footprint 30 X by 40 Z)"
+   },
+   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
+   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail. Four cloud puffs ring the body at y~-6; stretched 4x they become longer cloud banks, which still reads.",
+   "parts": [
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       1.0,
+       0
+      ],
+      [
+       1.0,
+       -0.9
+      ],
+      [
+       0.97,
+       -1.9
+      ],
+      [
+       0.9,
+       -3.8
+      ],
+      [
+       0.8,
+       -6.1
+      ],
+      [
+       0.66,
+       -8.6
+      ],
+      [
+       0.5,
+       -11.2
+      ],
+      [
+       0.34,
+       -13.8
+      ],
+      [
+       0.19,
+       -16.0
+      ],
+      [
+       0,
+       -18.0
+      ]
+     ],
+     "seg": 24,
+     "superellipse": 5,
+     "scale": [
+      15,
+      20,
+      1
+     ],
+     "color": "marble",
+     "noise": {
+      "amp": 0.04,
+      "scale": 2.2,
+      "scale_z": 0.3,
+      "seed": 5,
+      "mode": "radial",
+      "lock_above": -1.0
+     },
+     "rules": [
+      {
+       "type": "strata",
+       "step": 3.0,
+       "colors": [
+        "marble",
+        "marble_shade"
+       ]
+      },
+      {
+       "type": "bands",
+       "zmin": -1.0,
+       "stops": [
+        [
+         -1.0,
+         "gold"
+        ]
+       ]
+      },
+      {
+       "type": "bands",
+       "zmax": -15.5,
+       "stops": [
+        [
+         -99,
+         "gold"
+        ]
+       ]
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.9,
+       "color": "marble"
+      }
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "scale": [
+      4.2,
+      4.2,
+      2.6
+     ],
+     "at": [
+      [
+       9.5,
+       0,
+       -6.0
+      ],
+      [
+       -9.5,
+       0,
+       -6.0
+      ],
+      [
+       0,
+       12.5,
+       -6.5
+      ],
+      [
+       0,
+       -12.5,
+       -6.5
+      ]
+     ],
+     "color": "cloud",
+     "noise": {
+      "amp": 0.15,
+      "scale": 1.5,
+      "seed": 6
+     },
+     "rules": [
+      {
+       "type": "normal",
+       "max_nz": -0.4,
+       "color": "sky_blue"
+      },
+      {
+       "type": "normal",
+       "min_nz": 0.5,
+       "color": "white"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

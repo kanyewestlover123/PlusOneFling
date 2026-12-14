@@ -1,0 +1,60 @@
+{
+ "effects": [
+  {
+   "name": "ReleaseBurst",
+   "from": "a recipe harvested into your own roblox-vfx library",
+   "use": "burst at the hand on release"
+  },
+  {
+   "name": "SpeedLines",
+   "from": "a recipe harvested into your own roblox-vfx library",
+   "use": "streaks around the flying character, rate by speed"
+  },
+  {
+   "name": "HookSpark",
+   "from": "a recipe harvested into your own roblox-vfx library",
+   "use": "spark on the ring when hooked"
+  },
+  {
+   "name": "RingGlow",
+   "from": "a recipe harvested into your own roblox-vfx library",
+   "use": "glow on the in-range ring"
+  },
+  {
+   "name": "ZoneCrossConfetti",
+   "from": "a recipe harvested into your own roblox-vfx library",
+   "use": "confetti at a gate when crossed"
+  },
+  {
+   "name": "TrainingAura",
+   "from": "a recipe harvested into your own roblox-vfx library",
+   "use": "aura on a player standing on a pad, tinted per tier"
+  },
+  {
+   "name": "RebirthNova",
+   "from": "a recipe harvested into your own roblox-vfx library",
+   "use": "big radial burst on rebirth"
+  },
+  {
+   "name": "LavaGlow",
+   "from": "a recipe harvested into your own roblox-vfx library",
+   "use": "glow and embers below the Volcano zones"
+  },
+  {
+   "name": "CloudDrift",
+   "from": "a recipe harvested into your own roblox-vfx library",
+   "use": "drifting clouds in the Stratosphere zones"
+  },
+  {
+   "name": "TrailSet",
+   "from": "a recipe harvested into your own roblox-vfx library",
+   "use": "4 Win trails (Trail instances) behind the character"
+  },
+  {
+   "name": "RopeTextures",
+   "from": "a recipe harvested into your own roblox-vfx library",
+   "use": "Beam textures for the 4 Win ropes + Rainbow Rope"
+  }
+ ],
+ "note": "roblox-vfx. Harvest effects, never generate them from scratch. Built in section 4."
+}

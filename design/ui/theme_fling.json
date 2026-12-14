@@ -1,0 +1,34 @@
+{
+  "_comment": "+1 Fling Power theme: bright sky blue, sunny yellow and white, chunky rounded type (Fredoka One). Authored for a 1920x1080 reference, so stroke/textStroke/shadow are 1.2-1.5x the 1280-reference defaults (stroke 5 -> 6); the CanvasFrame UIScale maps them down on a phone. Text colours are palette names only (ink on white/pale panels, onDark with a stroke on saturated ones).",
+  "font": "FredokaOne",
+  "stroke": 6,
+  "textStroke": 5,
+  "corner": 0.2,
+  "shadowOffset": 9,
+  "outline": "#14213D",
+  "backdrop": ["#5BB8F5", "#CBEBFF"],
+  "palette": {
+    "panel": "#FFFFFF",
+    "panelAlt": "#EAF6FF",
+    "slot": "#CDE8FC",
+    "sky": "#3FA9F5",
+    "skyDeep": "#1E7FD8",
+    "yellow": "#FFD43B",
+    "gold": "#FFC21A",
+    "green": "#4CD137",
+    "red": "#FF5A4E",
+    "purple": "#9B5CF6",
+    "orange": "#FF9F1C",
+    "grey": "#B7C3D0",
+    "ink": "#14213D",
+    "inkSoft": "#4A6A8A",
+    "inkGood": "#1E9E3A",
+    "onDark": "#FFFFFF"
+  },
+  "highlight": false,
+  "motion": {
+    "hover": {"scale": 1.08, "rotate": 3, "time": 0.12, "style": "Back"},
+    "press": {"scale": 0.92, "time": 0.06},
+    "open": {"style": "pop", "from": 0.85, "time": 0.16}
+  }
+}

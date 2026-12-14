@@ -1,0 +1,55 @@
+{
+ "assets": [
+  {
+   "name": "HookRing",
+   "prompt": "a shaded 3D toy render of a chunky metal grappling ring with a glowing amber core, low-poly, stylised, readable silhouette",
+   "tris": 2500
+  },
+  {
+   "name": "ZoneGate",
+   "prompt": "a shaded 3D toy render of a stone and wood arch gate with a large blank round sign plate on top for a number, stylised low-poly",
+   "tris": 6000
+  },
+  {
+   "name": "TrainingPad",
+   "prompt": "a shaded 3D toy render of a round glowing training platform with a dumbbell emblem, low-poly, stylised",
+   "tris": 4000
+  },
+  {
+   "name": "RebirthAltar",
+   "prompt": "a shaded 3D toy render of a small crystal altar with a floating star above it, stylised low-poly",
+   "tris": 6000
+  },
+  {
+   "name": "ShopStall",
+   "prompt": "a shaded 3D toy render of a small striped market stall with rope coils hanging, stylised low-poly",
+   "tris": 6000
+  },
+  {
+   "name": "MeadowTree",
+   "prompt": "a shaded 3D toy render of a round puffy cartoon tree, stylised low-poly",
+   "tris": 4000
+  },
+  {
+   "name": "CanyonRockArch",
+   "prompt": "a shaded 3D toy render of a red sandstone rock arch, stylised low-poly",
+   "tris": 5000
+  },
+  {
+   "name": "GlacierCrystal",
+   "prompt": "a shaded 3D toy render of a cluster of pale blue ice crystals, stylised low-poly",
+   "tris": 4000
+  },
+  {
+   "name": "VolcanoBoulder",
+   "prompt": "a shaded 3D toy render of a dark volcanic boulder with glowing orange cracks, stylised low-poly",
+   "tris": 4000
+  },
+  {
+   "name": "SkyBalloon",
+   "prompt": "a shaded 3D toy render of a small striped hot air balloon, stylised low-poly",
+   "tris": 5000
+  }
+ ],
+ "note": "roblox-3d-model, made in Blender. Colour: PAINT it (paint_texture.py), never project it. Built in section 3."
+}
