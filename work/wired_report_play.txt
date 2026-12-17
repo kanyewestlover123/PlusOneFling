@@ -1,0 +1,9 @@
+-- same probe, run in the Client DataModel during play (runtime-built instances); character sounds checked muted
+COUNT Beam 1
+COUNT ParticleEmitter 20
+COUNT Animation 27
+COUNT MeshPart 604
+COUNT ScreenGui 10
+COUNT ImageLabel 20
+DEFERRED_COUNT 0
+PROBE_OK

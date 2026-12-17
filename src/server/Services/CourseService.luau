@@ -27,7 +27,7 @@ local Knit = require(ReplicatedStorage.Packages.Knit)
 local GameConfig = require(ReplicatedStorage.Shared.Config.GameConfig)
 local FlingMath = require(ReplicatedStorage.Shared.Core.FlingMath)
 local Net = require(ReplicatedStorage.Shared.Net)
-local Blockout = require(ServerScriptService.Server.World.Blockout)
+local WorldBuilder = require(ServerScriptService.Server.World.WorldBuilder)
 
 local cfg = GameConfig :: any
 
@@ -41,6 +41,7 @@ type Run = {
 	zone: number, -- last gate credited this run
 	lastX: number?,
 	lastT: number,
+	credit: number, -- travel budget for the teleport check (FlingMath.travelBudget)
 	skipCheck: boolean, -- the server just moved them; do not teleport-check this sample
 	belowSince: number?,
 	hookTokens: number,
@@ -65,6 +66,7 @@ local function newRun(): Run
 		zone = 0,
 		lastX = nil,
 		lastT = os.clock(),
+		credit = 0,
 		skipCheck = true,
 		belowSince = nil,
 		hookTokens = cfg.HookRemoteRateLimitPerSecond,
@@ -77,7 +79,7 @@ function CourseService:GetLayout(): FlingMath.Layout
 end
 
 function CourseService:KnitInit()
-	self._layout = Blockout.build()
+	self._layout = WorldBuilder.build()
 	Workspace.Gravity = cfg.Gravity
 	pcall(function()
 		PhysicsService:RegisterCollisionGroup(PLAYER_GROUP)
@@ -90,7 +92,7 @@ function CourseService:KnitInit()
 	self._toast = Net.server("Toast")
 	self._tutorial = Net.server("TutorialFlag")
 	print(
-		`[CourseService] blockout built: {#self._layout.zones} zones, landing at x={math.floor(
+		`[CourseService] world built: {#self._layout.zones} zones, landing at x={math.floor(
 			self._layout.farSideX
 		)}`
 	)
@@ -188,15 +190,24 @@ function CourseService:_sample()
 		local suspect = false
 		if run.lastX ~= nil and not run.skipCheck then
 			local maxSpeed = FlingMath.launchSpeed(cfg, cfg.SwingSpeedCap, p.power)
-			local allowed = maxSpeed * dt * 1.5 + cfg.PositionToleranceStuds
 			local dx = pos.X - (run.lastX :: number)
-			if dx > allowed then
+			local ok, credit = FlingMath.travelBudget(
+				run.credit,
+				dx,
+				dt,
+				maxSpeed,
+				cfg.TravelSlack,
+				cfg.TravelWindowSeconds,
+				cfg.PositionToleranceStuds
+			)
+			run.credit = credit
+			if not ok then
 				suspect = true
 				warn(
 					`[CourseService] {player.Name} moved {math.floor(dx)} studs in {string.format(
 						"%.2f",
 						dt
-					)}s (allowed {math.floor(allowed)}); not credited`
+					)}s (budget {math.floor(credit)}); not credited`
 				)
 			end
 		end

@@ -1,0 +1,53 @@
+{
+ "stage": "animation",
+ "source": "design/anim/*.json -> r15_clip.py -> src/shared/Anim/Clips.luau; built in engine by src/shared/Anim/AnimBuild.luau",
+ "verify": "work/anim/verify.lua VERDICT PASS 17/17; pose strip read side-on; each clip seen on the live character in play 2026-12-15",
+ "ids": "src/shared/Config/AnimIds.luau (empty until section 6 upload; session-local registration meanwhile)",
+ "clips": [
+  {
+   "name": "Hang",
+   "spec": "design/anim/Hang.json",
+   "length": null,
+   "loop": true,
+   "priority": "Action",
+   "trigger": "SwingController state swing",
+   "used_by": "src/client/Controllers/FeedbackController.luau"
+  },
+  {
+   "name": "FlingTumble",
+   "spec": "design/anim/FlingTumble.json",
+   "length": null,
+   "loop": true,
+   "priority": "Action",
+   "trigger": "state fly (speed-scaled)",
+   "used_by": "src/client/Controllers/FeedbackController.luau"
+  },
+  {
+   "name": "Land",
+   "spec": "design/anim/Land.json",
+   "length": null,
+   "loop": false,
+   "priority": "Action",
+   "trigger": "fly -> ground",
+   "used_by": "src/client/Controllers/FeedbackController.luau"
+  },
+  {
+   "name": "ZoneCheer",
+   "spec": "design/anim/ZoneCheer.json",
+   "length": null,
+   "loop": false,
+   "priority": "Action2",
+   "trigger": "Toast kind zone (Action2, upper body)",
+   "used_by": "src/client/Controllers/FeedbackController.luau"
+  },
+  {
+   "name": "TrainIdle",
+   "spec": "design/anim/TrainIdle.json",
+   "length": null,
+   "loop": true,
+   "priority": "Action",
+   "trigger": "lobby with Pad > 0 (upper body)",
+   "used_by": "src/client/Controllers/FeedbackController.luau"
+  }
+ ]
+}

@@ -9,7 +9,10 @@ end
 return {
 	["zero power multiplies by exactly the base"] = function()
 		assert(near(M.multiplier(cfg, 0), cfg.FlingMultiplierBase))
-		assert(near(M.multiplier(cfg, -50), cfg.FlingMultiplierBase), "negative power must be inert")
+		assert(
+			near(M.multiplier(cfg, -50), cfg.FlingMultiplierBase),
+			"negative power must be inert"
+		)
 	end,
 
 	["chained hooks cannot compound: launch speed is bounded by the cap times the multiplier"] = function()
@@ -35,7 +38,10 @@ return {
 			-- fixed offset dominates (measured 0.95-0.96): a great release there
 			-- may sneak a gap early, which is a skill reward, not a broken gate.
 			local margin = if n >= 5 then 0.95 else 1
-			assert(below < gap * margin, `zone {n}: one zone below ({below}) clears gap {gap} x {margin}`)
+			assert(
+				below < gap * margin,
+				`zone {n}: one zone below ({below}) clears gap {gap} x {margin}`
+			)
 		end
 	end,
 
@@ -43,7 +49,10 @@ return {
 		-- Measured in the first sim: with a log multiplier and a 900 cap, zones 19
 		-- and 20 had the same gap, so Zone 19 power walked into Zone 20.
 		for n = 2, cfg.ZoneCount do
-			assert(M.gapWidth(cfg, n) > M.gapWidth(cfg, n - 1) * 1.1, `gap {n} not wider than gap {n - 1}`)
+			assert(
+				M.gapWidth(cfg, n) > M.gapWidth(cfg, n - 1) * 1.1,
+				`gap {n} not wider than gap {n - 1}`
+			)
 		end
 	end,
 
@@ -51,7 +60,10 @@ return {
 		assert(M.reachableZone(cfg, 0) == 1)
 		assert(M.reachableZone(cfg, M.zoneThreshold(cfg, 1) - 1) == 1)
 		assert(M.reachableZone(cfg, M.zoneThreshold(cfg, 1)) == 2)
-		assert(M.reachableZone(cfg, math.huge) == cfg.ZoneCount + 1, "infinite power reaches the Far Side")
+		assert(
+			M.reachableZone(cfg, math.huge) == cfg.ZoneCount + 1,
+			"infinite power reaches the Far Side"
+		)
 	end,
 
 	["a 45-degree release launches at 45 degrees up and forward"] = function()
@@ -80,7 +92,10 @@ return {
 
 	["a locked training pad multiplies by 1, not by its value"] = function()
 		assert(M.padMultiplier(cfg, 4, 0) == 1)
-		assert(M.padMultiplier(cfg, 4, cfg.TrainingPadRebirthsRequired[4]) == cfg.TrainingPadMultipliers[4])
+		assert(
+			M.padMultiplier(cfg, 4, cfg.TrainingPadRebirthsRequired[4])
+				== cfg.TrainingPadMultipliers[4]
+		)
 		assert(M.bestPad(cfg, 0) == 1)
 	end,
 
@@ -95,9 +110,14 @@ return {
 		assert(layout.zones[1].gateX == cfg.LaunchEdgeX)
 		for n = 2, #layout.zones do
 			local prev, z = layout.zones[n - 1], layout.zones[n]
-			assert(z.gateX >= prev.gapStartX + prev.gapWidth - 1e-6, `zone {n} overlaps zone {n - 1}'s gap`)
+			assert(
+				z.gateX >= prev.gapStartX + prev.gapWidth - 1e-6,
+				`zone {n} overlaps zone {n - 1}'s gap`
+			)
 		end
-		assert(M.zoneAtX(layout, 0) == 0 and M.zoneAtX(layout, layout.farSideX) == cfg.ZoneCount + 1)
+		assert(
+			M.zoneAtX(layout, 0) == 0 and M.zoneAtX(layout, layout.farSideX) == cfg.ZoneCount + 1
+		)
 		assert(M.zoneAtX(layout, layout.zones[3].gateX + 1) == 3)
 	end,
 
@@ -155,8 +175,38 @@ return {
 			local at = M.attemptX(cfg, px, py, ring.x, ring.y, z.threshold, math.rad(45))
 			local belowPower = if n == 1 then 0 else layout.zones[n - 1].threshold
 			local below = M.attemptX(cfg, px, py, ring.x, ring.y, belowPower, math.rad(45))
-			assert(at >= nextX + 1, `zone {n}: threshold lands at {math.floor(at)}, platform starts {math.floor(nextX)}`)
-			assert(below < nextX, `zone {n}: one zone below still lands at {math.floor(below)} >= {math.floor(nextX)}`)
+			assert(
+				at >= nextX + 1,
+				`zone {n}: threshold lands at {math.floor(at)}, platform starts {math.floor(nextX)}`
+			)
+			assert(
+				below < nextX,
+				`zone {n}: one zone below still lands at {math.floor(below)} >= {math.floor(nextX)}`
+			)
 		end
+	end,
+
+	["travel budget: the measured replication burst is credited, a teleport is not"] = function()
+		-- 2026-12-15: a real power-31 throw showed 56 studs in 0.22 s against a
+		-- per-sample allowance of 53. With samples arriving at 0.2 s and one
+		-- stalled sample before the burst, the budget must accept it.
+		local maxSpeed = 53 / (0.22 * 1.5) -- the speed that produced "allowed 53"
+		local credit = 0
+		local ok
+		ok, credit = M.travelBudget(credit, 10, 0.2, maxSpeed, cfg.TravelSlack, cfg.TravelWindowSeconds, cfg.PositionToleranceStuds)
+		assert(ok, "a slow sample must pass")
+		ok, credit = M.travelBudget(credit, 0, 0.2, maxSpeed, cfg.TravelSlack, cfg.TravelWindowSeconds, cfg.PositionToleranceStuds)
+		assert(ok, "a stalled sample must pass")
+		ok, credit = M.travelBudget(credit, 56, 0.22, maxSpeed, cfg.TravelSlack, cfg.TravelWindowSeconds, cfg.PositionToleranceStuds)
+		assert(ok, `the measured burst must be credited (credit {credit})`)
+		-- a teleport: three windows of max-speed travel in one sample, from a full bank
+		local full = maxSpeed * cfg.TravelWindowSeconds + cfg.PositionToleranceStuds
+		ok = M.travelBudget(full, maxSpeed * 3, 0.2, maxSpeed, cfg.TravelSlack, cfg.TravelWindowSeconds, cfg.PositionToleranceStuds)
+		assert(not ok, "a jump of three seconds of max-speed travel must not be credited")
+	end,
+
+	["travel budget banks at most one window, so idling cannot store a teleport"] = function()
+		local _, c = M.travelBudget(0, 0, 3600, 100, cfg.TravelSlack, cfg.TravelWindowSeconds, cfg.PositionToleranceStuds)
+		assert(c <= 100 * cfg.TravelWindowSeconds + cfg.PositionToleranceStuds + 1e-6, `banked {c}`)
 	end,
 }

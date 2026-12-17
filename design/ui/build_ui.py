@@ -181,7 +181,7 @@ def build_contract(theme):
                           "references/UIController.client.lua drives exactly these attributes "
                           "(toggle, close, Esc, hover/press motion) with no page names in code; "
                           "a game controller may do the same by hand.",
-            "displayOrder": "HUD 1, HoldHint 5, ZoneToast 6, pages 10. The touch hold button "
+            "displayOrder": "HUD 1, HoldHint 5, pages 10, ZoneToast 20. The touch hold button "
                             "(SwingController) must sit BELOW the HUD so the menu buttons win taps.",
         },
         "scaling": {

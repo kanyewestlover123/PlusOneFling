@@ -1,0 +1,157 @@
+{
+ "name": "ZoneCheer",
+ "fps": 30,
+ "duration": 0.9,
+ "loop": false,
+ "priority": "Action2",
+ "_intent": "one fist pump overhead with the right arm, chin up, left fist clenched at the hip; upper body only so the run is not interrupted",
+ "keyframes": [
+  {
+   "t": 0,
+   "ease": "in",
+   "joints": {
+    "Waist": {},
+    "Neck": {},
+    "RightShoulder": {},
+    "RightElbow": {},
+    "LeftShoulder": {},
+    "LeftElbow": {}
+   }
+  },
+  {
+   "t": 0.15,
+   "ease": "in",
+   "joints": {
+    "Waist": {
+     "pitch": -6
+    },
+    "Neck": {
+     "pitch": -15
+    },
+    "RightShoulder": {
+     "swing": 120,
+     "spread": 18
+    },
+    "RightElbow": {
+     "swing": 120
+    },
+    "LeftShoulder": {
+     "swing": 15,
+     "spread": 10
+    },
+    "LeftElbow": {
+     "swing": 60
+    }
+   }
+  },
+  {
+   "t": 0.3,
+   "ease": "out",
+   "joints": {
+    "Waist": {
+     "pitch": -6
+    },
+    "Neck": {
+     "pitch": -15
+    },
+    "RightShoulder": {
+     "swing": 172,
+     "spread": 18
+    },
+    "RightElbow": {
+     "swing": 10
+    },
+    "LeftShoulder": {
+     "swing": 15,
+     "spread": 10
+    },
+    "LeftElbow": {
+     "swing": 60
+    }
+   }
+  },
+  {
+   "t": 0.45,
+   "ease": "in",
+   "joints": {
+    "Waist": {
+     "pitch": -6
+    },
+    "Neck": {
+     "pitch": -15
+    },
+    "RightShoulder": {
+     "swing": 140,
+     "spread": 18
+    },
+    "RightElbow": {
+     "swing": 100
+    },
+    "LeftShoulder": {
+     "swing": 15,
+     "spread": 10
+    },
+    "LeftElbow": {
+     "swing": 60
+    }
+   }
+  },
+  {
+   "t": 0.6,
+   "ease": "out",
+   "joints": {
+    "Waist": {
+     "pitch": -6
+    },
+    "Neck": {
+     "pitch": -15
+    },
+    "RightShoulder": {
+     "swing": 172,
+     "spread": 18
+    },
+    "RightElbow": {
+     "swing": 10
+    },
+    "LeftShoulder": {
+     "swing": 15,
+     "spread": 10
+    },
+    "LeftElbow": {
+     "swing": 60
+    }
+   }
+  },
+  {
+   "t": 0.9,
+   "ease": "smooth",
+   "joints": {
+    "Waist": {},
+    "Neck": {},
+    "RightShoulder": {},
+    "RightElbow": {},
+    "LeftShoulder": {},
+    "LeftElbow": {}
+   }
+  }
+ ],
+ "checks": [
+  {
+   "t": 0.3,
+   "a": "RightHand",
+   "b": "Head",
+   "axis": "y",
+   "min": 0.8
+  },
+  {
+   "t": 0.3,
+   "rest": "RightFoot",
+   "tol": 0.01
+  },
+  {
+   "t": 0.3,
+   "rest": "LowerTorso",
+   "tol": 0.01
+  }
+ ]
+}

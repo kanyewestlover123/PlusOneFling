@@ -10,3 +10,13 @@ design/refs/*
 # scratch upload probe
 assets/upload/_probe.png
 *.rbxl.lock
+
+# regenerable art build scratch (sources: design/stud/fling_stud.py, design/mesh_build_src.py);
+# the shipped GLBs live in assets/upload/
+work/stud/*.blend
+work/stud/*.blend1
+work/stud/*.glb
+work/import/
+work/cute/
+work/upload_ui/
+work/ui_pair.png

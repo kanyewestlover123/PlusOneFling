@@ -46,6 +46,12 @@
        "name": "Title"
       }
      ],
+     "pattern": {
+      "name": "studs",
+      "colour": "#FFFFFF",
+      "opacity": 0.3,
+      "tile": 32
+     },
      "pos": [
       0.5,
       0,
@@ -448,7 +454,7 @@
     {
      "type": "button",
      "name": "CloseButton",
-     "colour": "red",
+     "colour": "magenta",
      "size": [
       0,
       132,

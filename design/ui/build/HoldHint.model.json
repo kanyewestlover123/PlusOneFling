@@ -11,7 +11,7 @@
     "UIKind": "overlay",
     "OpenStyle": "pop",
     "OpenFrom": 0.85,
-    "OpenTime": 0.16
+    "OpenTime": 0.2
   },
   "children": [
     {
@@ -86,7 +86,7 @@
                 ],
                 [
                   0,
-                  250
+                  680
                 ]
               ]
             },
@@ -194,7 +194,7 @@
                     "TextScaled": true,
                     "FontFace": {
                       "Font": {
-                        "family": "rbxasset://fonts/families/FredokaOne.json",
+                        "family": "rbxasset://fonts/families/PressStart2P.json",
                         "weight": "Regular",
                         "style": "Normal"
                       }
@@ -202,8 +202,8 @@
                     "TextColor3": {
                       "Color3": [
                         1.0,
-                        0.8314,
-                        0.2314
+                        0.6902,
+                        0.0
                       ]
                     },
                     "TextXAlignment": "Center",
@@ -215,12 +215,12 @@
                       "name": "Stroke",
                       "properties": {
                         "Thickness": 6,
-                        "ApplyStrokeMode": "Border",
+                        "ApplyStrokeMode": "Contextual",
                         "Color": {
                           "Color3": [
-                            0.0784,
-                            0.1294,
-                            0.2392
+                            0.0,
+                            0.0,
+                            0.0
                           ]
                         },
                         "LineJoinMode": "Bevel"
@@ -319,7 +319,7 @@
                     "TextScaled": true,
                     "FontFace": {
                       "Font": {
-                        "family": "rbxasset://fonts/families/FredokaOne.json",
+                        "family": "rbxasset://fonts/families/PressStart2P.json",
                         "weight": "Regular",
                         "style": "Normal"
                       }
@@ -340,12 +340,12 @@
                       "name": "Stroke",
                       "properties": {
                         "Thickness": 6,
-                        "ApplyStrokeMode": "Border",
+                        "ApplyStrokeMode": "Contextual",
                         "Color": {
                           "Color3": [
-                            0.0784,
-                            0.1294,
-                            0.2392
+                            0.0,
+                            0.0,
+                            0.0
                           ]
                         },
                         "LineJoinMode": "Bevel"
@@ -402,7 +402,7 @@
                 "TextScaled": true,
                 "FontFace": {
                   "Font": {
-                    "family": "rbxasset://fonts/families/FredokaOne.json",
+                    "family": "rbxasset://fonts/families/PressStart2P.json",
                     "weight": "Regular",
                     "style": "Normal"
                   }
@@ -423,12 +423,12 @@
                   "name": "Stroke",
                   "properties": {
                     "Thickness": 5,
-                    "ApplyStrokeMode": "Border",
+                    "ApplyStrokeMode": "Contextual",
                     "Color": {
                       "Color3": [
-                        0.0784,
-                        0.1294,
-                        0.2392
+                        0.0,
+                        0.0,
+                        0.0
                       ]
                     },
                     "LineJoinMode": "Bevel"

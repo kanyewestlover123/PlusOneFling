@@ -24,7 +24,7 @@
   "openClose": {
     "convention": "ScreenGui.Enabled. HUD starts Enabled=true; HoldHint, ZoneToast, ShopScreen, RebirthScreen and StoreScreen ship Enabled=false. Opening a page = Enabled=true, closing = Enabled=false. One page open at a time.",
     "attributes": "HUD menu buttons carry OpensPage='<ScreenGui name>'; every CloseButton carries ClosesPage=true; ScreenGuis carry UIKind ('hud'|'overlay'|'page') and OpenStyle/OpenFrom/OpenTime. The skill's references/UIController.client.lua drives exactly these attributes (toggle, close, Esc, hover/press motion) with no page names in code; a game controller may do the same by hand.",
-    "displayOrder": "HUD 1, HoldHint 5, ZoneToast 6, pages 10. The touch hold button (SwingController) must sit BELOW the HUD so the menu buttons win taps."
+    "displayOrder": "HUD 1, HoldHint 5, pages 10, ZoneToast 20. The touch hold button (SwingController) must sit BELOW the HUD so the menu buttons win taps."
   },
   "scaling": {
     "reference": [
@@ -38,10 +38,10 @@
     "rule": "Every ImageLabel ships Image empty and an IconName attribute equal to its file stem. After upload_icons.py + gen_icon_bank.py, a controller sets img.Image = UiIcons[img:GetAttribute('IconName')]; for cloned template rows set the attribute first: 'icon_RopeIcon_'..id, 'icon_TrailIcon_'..id, 'icon_Pass_'..key, 'icon_Product_'..key."
   },
   "paint": {
-    "TabActive": "#FFD43B",
-    "TabInactive": "#EAF6FF",
-    "ConfirmReady": "#4CD137",
-    "ConfirmBlocked": "#B7C3D0",
+    "TabActive": "#FFB000",
+    "TabInactive": "#3A3A3A",
+    "ConfirmReady": "#3FD10F",
+    "ConfirmBlocked": "#6E6E6E",
     "note": "TabRopes, TabTrails and ConfirmButton are selfFace+paintable: the NAMED TextButton is the visible face, so writing its BackgroundColor3 recolours it (neutral white->grey gradient on top keeps the top-light)."
   },
   "screens": {
@@ -94,7 +94,7 @@
         },
         {
           "name": "PowerLabel",
-          "path": "HUD/CanvasFrame/PowerPanel/Face/PowerLabel",
+          "path": "HUD/CanvasFrame/PowerPanel/Face/Content/PowerLabel",
           "class": "TextLabel",
           "does": "Fling Power: short(Power attribute)",
           "placeholder": "<unbound>",
@@ -106,7 +106,7 @@
         },
         {
           "name": "RateLabel",
-          "path": "HUD/CanvasFrame/PowerPanel/Face/RateLabel",
+          "path": "HUD/CanvasFrame/PowerPanel/Face/Content/RateLabel",
           "class": "TextLabel",
           "does": "'+{short(PowerRate)}/s  x{multiplier}' - gain per second and the current multiplier",
           "placeholder": "<unbound>",
@@ -117,7 +117,7 @@
         },
         {
           "name": "WinsLabel",
-          "path": "HUD/CanvasFrame/WinsPill/Face/WinsLabel",
+          "path": "HUD/CanvasFrame/WinsPill/Face/Content/WinsLabel",
           "class": "TextLabel",
           "does": "Wins: short(Wins attribute)",
           "placeholder": "<unbound>",
@@ -128,7 +128,7 @@
         },
         {
           "name": "RebirthsLabel",
-          "path": "HUD/CanvasFrame/RebirthsPill/Face/RebirthsLabel",
+          "path": "HUD/CanvasFrame/RebirthsPill/Face/Content/RebirthsLabel",
           "class": "TextLabel",
           "does": "Rebirth count: tostring(Rebirths attribute)",
           "placeholder": "<unbound>",
@@ -217,7 +217,7 @@
       "file": "src/gui/ZoneToast.model.json",
       "kind": "overlay",
       "enabledAtStart": false,
-      "displayOrder": 6,
+      "displayOrder": 20,
       "ignoreGuiInset": true,
       "bindings": [
         {

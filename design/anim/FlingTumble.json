@@ -1,0 +1,275 @@
+{
+ "name": "FlingTumble",
+ "fps": 30,
+ "duration": 0.6,
+ "loop": true,
+ "priority": "Action",
+ "_intent": "diver's tuck somersault in the air after release: knees to chest, arms wrapped round the shins, one full BACKWARD rotation (feet lead, as off a swing) every 0.6 s",
+ "keyframes": [
+  {
+   "t": 0,
+   "ease": "linear",
+   "joints": {
+    "Waist": {
+     "pitch": 30
+    },
+    "Neck": {
+     "pitch": 25
+    },
+    "RightHip": {
+     "swing": 105,
+     "spread": 8
+    },
+    "LeftHip": {
+     "swing": 105,
+     "spread": 8
+    },
+    "RightKnee": {
+     "swing": -130
+    },
+    "LeftKnee": {
+     "swing": -130
+    },
+    "RightAnkle": {
+     "swing": 20
+    },
+    "LeftAnkle": {
+     "swing": 20
+    },
+    "RightShoulder": {
+     "swing": 55,
+     "spread": 12
+    },
+    "LeftShoulder": {
+     "swing": 55,
+     "spread": 12
+    },
+    "RightElbow": {
+     "swing": 95
+    },
+    "LeftElbow": {
+     "swing": 95
+    },
+    "Root": {
+     "pitch": 0
+    }
+   }
+  },
+  {
+   "t": 0.15,
+   "ease": "linear",
+   "joints": {
+    "Waist": {
+     "pitch": 30
+    },
+    "Neck": {
+     "pitch": 25
+    },
+    "RightHip": {
+     "swing": 105,
+     "spread": 8
+    },
+    "LeftHip": {
+     "swing": 105,
+     "spread": 8
+    },
+    "RightKnee": {
+     "swing": -130
+    },
+    "LeftKnee": {
+     "swing": -130
+    },
+    "RightAnkle": {
+     "swing": 20
+    },
+    "LeftAnkle": {
+     "swing": 20
+    },
+    "RightShoulder": {
+     "swing": 55,
+     "spread": 12
+    },
+    "LeftShoulder": {
+     "swing": 55,
+     "spread": 12
+    },
+    "RightElbow": {
+     "swing": 95
+    },
+    "LeftElbow": {
+     "swing": 95
+    },
+    "Root": {
+     "pitch": -90
+    }
+   }
+  },
+  {
+   "t": 0.3,
+   "ease": "linear",
+   "joints": {
+    "Waist": {
+     "pitch": 30
+    },
+    "Neck": {
+     "pitch": 25
+    },
+    "RightHip": {
+     "swing": 105,
+     "spread": 8
+    },
+    "LeftHip": {
+     "swing": 105,
+     "spread": 8
+    },
+    "RightKnee": {
+     "swing": -130
+    },
+    "LeftKnee": {
+     "swing": -130
+    },
+    "RightAnkle": {
+     "swing": 20
+    },
+    "LeftAnkle": {
+     "swing": 20
+    },
+    "RightShoulder": {
+     "swing": 55,
+     "spread": 12
+    },
+    "LeftShoulder": {
+     "swing": 55,
+     "spread": 12
+    },
+    "RightElbow": {
+     "swing": 95
+    },
+    "LeftElbow": {
+     "swing": 95
+    },
+    "Root": {
+     "pitch": -180
+    }
+   }
+  },
+  {
+   "t": 0.45,
+   "ease": "linear",
+   "joints": {
+    "Waist": {
+     "pitch": 30
+    },
+    "Neck": {
+     "pitch": 25
+    },
+    "RightHip": {
+     "swing": 105,
+     "spread": 8
+    },
+    "LeftHip": {
+     "swing": 105,
+     "spread": 8
+    },
+    "RightKnee": {
+     "swing": -130
+    },
+    "LeftKnee": {
+     "swing": -130
+    },
+    "RightAnkle": {
+     "swing": 20
+    },
+    "LeftAnkle": {
+     "swing": 20
+    },
+    "RightShoulder": {
+     "swing": 55,
+     "spread": 12
+    },
+    "LeftShoulder": {
+     "swing": 55,
+     "spread": 12
+    },
+    "RightElbow": {
+     "swing": 95
+    },
+    "LeftElbow": {
+     "swing": 95
+    },
+    "Root": {
+     "pitch": -270
+    }
+   }
+  },
+  {
+   "t": 0.6,
+   "ease": "linear",
+   "joints": {
+    "Waist": {
+     "pitch": 30
+    },
+    "Neck": {
+     "pitch": 25
+    },
+    "RightHip": {
+     "swing": 105,
+     "spread": 8
+    },
+    "LeftHip": {
+     "swing": 105,
+     "spread": 8
+    },
+    "RightKnee": {
+     "swing": -130
+    },
+    "LeftKnee": {
+     "swing": -130
+    },
+    "RightAnkle": {
+     "swing": 20
+    },
+    "LeftAnkle": {
+     "swing": 20
+    },
+    "RightShoulder": {
+     "swing": 55,
+     "spread": 12
+    },
+    "LeftShoulder": {
+     "swing": 55,
+     "spread": 12
+    },
+    "RightElbow": {
+     "swing": 95
+    },
+    "LeftElbow": {
+     "swing": 95
+    },
+    "Root": {
+     "pitch": -360
+    }
+   }
+  }
+ ],
+ "checks": [
+  {
+   "t": 0.3,
+   "up": "LowerTorso",
+   "max": -0.9
+  },
+  {
+   "t": 0.15,
+   "up": "LowerTorso",
+   "min": -0.2,
+   "max": 0.2
+  },
+  {
+   "t": 0.0,
+   "a": "RightLowerLeg",
+   "b": "LowerTorso",
+   "axis": "y",
+   "min": -1.2
+  }
+ ]
+}

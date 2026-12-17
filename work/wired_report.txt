@@ -1,0 +1,33 @@
+COUNT MeshPart 494
+COUNT ScreenGui 6
+COUNT ImageLabel 29
+DEFERRED ImageLabel|Image|StarterGui.HUD.CanvasFrame.PowerPanel.Face.Pattern|pattern_studs
+DEFERRED ImageLabel|Image|StarterGui.HUD.CanvasFrame.PowerPanel.Face.Content.PowerIcon|icon_PowerIcon
+DEFERRED ImageLabel|Image|StarterGui.HUD.CanvasFrame.WinsPill.Face.Pattern|pattern_studs
+DEFERRED ImageLabel|Image|StarterGui.HUD.CanvasFrame.WinsPill.Face.Content.WinsIcon|icon_WinsIcon
+DEFERRED ImageLabel|Image|StarterGui.HUD.CanvasFrame.RebirthsPill.Face.Pattern|pattern_studs
+DEFERRED ImageLabel|Image|StarterGui.HUD.CanvasFrame.RebirthsPill.Face.Content.RebirthsIcon|icon_RebirthIcon
+DEFERRED ImageLabel|Image|StarterGui.HUD.CanvasFrame.Menu.ShopButton.Face.Pattern|pattern_studs
+DEFERRED ImageLabel|Image|StarterGui.HUD.CanvasFrame.Menu.ShopButton.Face.Content.Icon|icon_ShopIcon
+DEFERRED ImageLabel|Image|StarterGui.HUD.CanvasFrame.Menu.RebirthButton.Face.Pattern|pattern_studs
+DEFERRED ImageLabel|Image|StarterGui.HUD.CanvasFrame.Menu.RebirthButton.Face.Content.Icon|icon_RebirthIcon
+DEFERRED ImageLabel|Image|StarterGui.HUD.CanvasFrame.Menu.StoreButton.Face.Pattern|pattern_studs
+DEFERRED ImageLabel|Image|StarterGui.HUD.CanvasFrame.Menu.StoreButton.Face.Content.Icon|icon_StoreIcon
+DEFERRED ImageLabel|Image|StarterGui.HoldHint.CanvasFrame.Hint.Prompts.Arrow|icon_ArrowRight
+DEFERRED ImageLabel|Image|StarterGui.RebirthScreen.CanvasFrame.Window.Face.Header.Face.Pattern|pattern_studs
+DEFERRED ImageLabel|Image|StarterGui.RebirthScreen.CanvasFrame.Window.Face.Compare.Arrow|icon_ArrowRight
+DEFERRED ImageLabel|Image|StarterGui.RebirthScreen.CanvasFrame.Window.Face.CostPill.Face.WinsIcon|icon_WinsIcon
+DEFERRED ImageLabel|Image|StarterGui.RebirthScreen.CanvasFrame.Window.Face.CloseButton.Face.Icon|icon_Close
+DEFERRED ImageLabel|Image|StarterGui.ShopScreen.CanvasFrame.Window.Face.Header.Face.Pattern|pattern_studs
+DEFERRED ImageLabel|Image|StarterGui.ShopScreen.CanvasFrame.Window.Face.Balance.Face.WinsIcon|icon_WinsIcon
+DEFERRED ImageLabel|Image|StarterGui.ShopScreen.CanvasFrame.Window.Face.ItemGrid.ItemTemplate.Face.Well.Icon|icon_RopeIcon_basic
+DEFERRED ImageLabel|Image|StarterGui.ShopScreen.CanvasFrame.Window.Face.ItemGrid.ItemTemplate.Face.BuyButton.Face.Currency|icon_WinsIcon
+DEFERRED ImageLabel|Image|StarterGui.ShopScreen.CanvasFrame.Window.Face.CloseButton.Face.Icon|icon_Close
+DEFERRED ImageLabel|Image|StarterGui.StoreScreen.CanvasFrame.Window.Face.Header.Face.Pattern|pattern_studs
+DEFERRED ImageLabel|Image|StarterGui.StoreScreen.CanvasFrame.Window.Face.PassList.PassTemplate.Face.Icon|icon_Pass_Power2x
+DEFERRED ImageLabel|Image|StarterGui.StoreScreen.CanvasFrame.Window.Face.PassList.PassTemplate.Face.BuyButton.Face.Currency|icon_Robux
+DEFERRED ImageLabel|Image|StarterGui.StoreScreen.CanvasFrame.Window.Face.ProductList.ProductTemplate.Face.Icon|icon_Product_PowerBoost
+DEFERRED ImageLabel|Image|StarterGui.StoreScreen.CanvasFrame.Window.Face.ProductList.ProductTemplate.Face.BuyButton.Face.Currency|icon_Robux
+DEFERRED ImageLabel|Image|StarterGui.StoreScreen.CanvasFrame.Window.Face.CloseButton.Face.Icon|icon_Close
+DEFERRED ImageLabel|Image|StarterGui.ZoneToast.CanvasFrame.Toast.Face.ToastIcon|icon_WinsIcon
+PROBE_OK

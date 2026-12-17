@@ -1,0 +1,110 @@
+{
+ "name": "TrainIdle",
+ "fps": 30,
+ "duration": 1.6,
+ "loop": true,
+ "priority": "Action",
+ "_intent": "alternating overhead press on a training pad: one arm drives straight up while the other comes down to the shoulder, torso tilts slightly away from the pressing arm; upper body only",
+ "keyframes": [
+  {
+   "t": 0,
+   "ease": "smooth",
+   "joints": {
+    "RightShoulder": {
+     "swing": 172,
+     "spread": 10
+    },
+    "RightElbow": {
+     "swing": 8
+    },
+    "LeftShoulder": {
+     "swing": 85,
+     "spread": 20
+    },
+    "LeftElbow": {
+     "swing": 110
+    },
+    "Waist": {
+     "pitch": -3,
+     "lean": 4
+    }
+   }
+  },
+  {
+   "t": 0.8,
+   "ease": "smooth",
+   "joints": {
+    "LeftShoulder": {
+     "swing": 172,
+     "spread": 10
+    },
+    "LeftElbow": {
+     "swing": 8
+    },
+    "RightShoulder": {
+     "swing": 85,
+     "spread": 20
+    },
+    "RightElbow": {
+     "swing": 110
+    },
+    "Waist": {
+     "pitch": -3,
+     "lean": -4
+    }
+   }
+  },
+  {
+   "t": 1.6,
+   "ease": "smooth",
+   "joints": {
+    "RightShoulder": {
+     "swing": 172,
+     "spread": 10
+    },
+    "RightElbow": {
+     "swing": 8
+    },
+    "LeftShoulder": {
+     "swing": 85,
+     "spread": 20
+    },
+    "LeftElbow": {
+     "swing": 110
+    },
+    "Waist": {
+     "pitch": -3,
+     "lean": 4
+    }
+   }
+  }
+ ],
+ "checks": [
+  {
+   "t": 0.0,
+   "a": "RightHand",
+   "b": "Head",
+   "axis": "y",
+   "min": 0.8
+  },
+  {
+   "t": 0.8,
+   "a": "LeftHand",
+   "b": "Head",
+   "axis": "y",
+   "min": 0.8
+  },
+  {
+   "t": 0.8,
+   "a": "RightHand",
+   "b": "Head",
+   "axis": "y",
+   "max": 0.6
+  },
+  {
+   "t": 0.4,
+   "rest": "LeftFoot",
+   "tol": 0.01
+  }
+ ]
+}

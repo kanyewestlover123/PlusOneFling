@@ -6,16 +6,27 @@
    "query": "metal clink hook",
    "kind": "SoundEffect",
    "min_len": 0.05,
-   "max_len": 0.6,
-   "volume": 0.6
+   "max_len": 1.4,
+   "volume": 0.6,
+   "queries": [
+    "metal clank",
+    "relay clicks",
+    "metal latch click"
+   ]
   },
   {
    "name": "rope_creak",
    "query": "rope creak stretch",
    "kind": "SoundEffect",
    "min_len": 0.3,
-   "max_len": 3.0,
-   "volume": 0.35
+   "max_len": 6.0,
+   "volume": 0.35,
+   "queries": [
+    "rope creaks",
+    "rope creak",
+    "wood creak"
+   ],
+   "looped": true
   },
   {
    "name": "release_whoosh",
@@ -23,7 +34,12 @@
    "kind": "SoundEffect",
    "min_len": 0.15,
    "max_len": 1.2,
-   "volume": 0.6
+   "volume": 0.6,
+   "queries": [
+    "whoosh fast",
+    "swoosh",
+    "whoosh"
+   ]
   },
   {
    "name": "wind_air",
@@ -31,23 +47,39 @@
    "kind": "SoundEffect",
    "min_len": 2.0,
    "max_len": 20.0,
-   "volume": 0.4
+   "volume": 0.4,
+   "queries": [
+    "wind rush loop",
+    "wind loop",
+    "wind howling"
+   ],
+   "looped": true
   },
   {
    "name": "land_thud",
    "query": "soft landing thud",
    "kind": "SoundEffect",
    "min_len": 0.1,
-   "max_len": 0.8,
-   "volume": 0.6
+   "max_len": 1.6,
+   "volume": 0.6,
+   "queries": [
+    "body fall thud",
+    "body impact",
+    "thud"
+   ]
   },
   {
    "name": "zone_cross",
    "query": "success chime ding",
    "kind": "SoundEffect",
    "min_len": 0.2,
-   "max_len": 2.0,
-   "volume": 0.6
+   "max_len": 2.5,
+   "volume": 0.6,
+   "queries": [
+    "success chime",
+    "bell chime positive",
+    "achievement"
+   ]
   },
   {
    "name": "wins_gain",
@@ -55,15 +87,25 @@
    "kind": "SoundEffect",
    "min_len": 0.1,
    "max_len": 1.0,
-   "volume": 0.5
+   "volume": 0.5,
+   "queries": [
+    "coin collect",
+    "coins pickup",
+    "coin"
+   ]
   },
   {
    "name": "rebirth",
    "query": "level up power up fanfare",
    "kind": "SoundEffect",
    "min_len": 0.8,
-   "max_len": 4.0,
-   "volume": 0.7
+   "max_len": 4.5,
+   "volume": 0.7,
+   "queries": [
+    "magic power up",
+    "power up",
+    "level up"
+   ]
   },
   {
    "name": "ui_click",
@@ -71,15 +113,25 @@
    "kind": "SoundEffect",
    "min_len": 0.03,
    "max_len": 0.4,
-   "volume": 0.5
+   "volume": 0.5,
+   "queries": [
+    "button click",
+    "ui click",
+    "click"
+   ]
   },
   {
    "name": "purchase",
    "query": "purchase cash register success",
    "kind": "SoundEffect",
    "min_len": 0.2,
-   "max_len": 2.0,
-   "volume": 0.6
+   "max_len": 3.5,
+   "volume": 0.6,
+   "queries": [
+    "cash register",
+    "coins purchase",
+    "cha ching"
+   ]
   },
   {
    "name": "fall_whoosh",
@@ -87,7 +139,12 @@
    "kind": "SoundEffect",
    "min_len": 0.4,
    "max_len": 3.0,
-   "volume": 0.5
+   "volume": 0.5,
+   "queries": [
+    "falling whistle",
+    "cartoon fall",
+    "falling"
+   ]
   },
   {
    "name": "power_tick",
@@ -95,7 +152,12 @@
    "kind": "SoundEffect",
    "min_len": 0.03,
    "max_len": 0.3,
-   "volume": 0.2
+   "volume": 0.2,
+   "queries": [
+    "tick",
+    "pop",
+    "soft click"
+   ]
   },
   {
    "name": "music_lobby",
@@ -103,7 +165,16 @@
    "kind": "Music",
    "min_len": 30,
    "max_len": 240,
-   "volume": 0.3
+   "volume": 0.3,
+   "queries": [
+    "happy",
+    "cheerful",
+    "sunny"
+   ],
+   "prefer_creators": [
+    "APMOfficial"
+   ],
+   "looped": true
   },
   {
    "name": "music_course",
@@ -111,8 +182,17 @@
    "kind": "Music",
    "min_len": 30,
    "max_len": 240,
-   "volume": 0.3
+   "volume": 0.3,
+   "queries": [
+    "energetic",
+    "action sport",
+    "workout"
+   ],
+   "prefer_creators": [
+    "APMOfficial"
+   ],
+   "looped": true
   }
  ],
- "note": "roblox-sfx. One role per thing the game needs a sound FOR. Built in section 4."
+ "note": "roblox-sfx. One role per thing the game needs a sound FOR. Built in section 4. Queries per role are merged; Roblox's licensed libraries (ProSoundEffects, APMOfficial) are preferred and franchise names are scored out (find_sfx.py)."
 }

@@ -46,6 +46,7 @@ THEME = "../theme_fling.json"          # relative to the spec folder
 REF = (1920, 1080)
 TOUCH = 132
 SENT = "<unbound>"
+STUDS = {"name": "studs", "colour": "#FFFFFF", "opacity": 0.3, "tile": 32}  # Stud UI kit plate texture
 
 # Catalogue mirrored from src/shared/Config/GameConfig.luau - used ONLY by the
 # preview variants. The shipped tree carries one template; the controller clones
@@ -96,7 +97,7 @@ def btn(name, colour, size, children=None, **kw):
 
 
 def menu_button(name, icon_name, caption, colour, opens, bind):
-    return btn(name, colour, [0, 172, 0, 140], [
+    return btn(name, colour, [0, 172, 0, 140], pattern=STUDS, children=[
         icon(I(icon_name), [0, 76, 0, 76], pos=[0.5, 0, 0, 8], anchor=[0.5, 0], name="Icon"),
         static("Caption", caption, [1, -4, 0, 40], ON_DARK, pos=[0.5, 0, 1, -8],
                anchor=[0.5, 1], scale=0.9, textStroke=5),
@@ -106,11 +107,11 @@ def menu_button(name, icon_name, caption, colour, opens, bind):
 def window(title, w, h, accent, body):
     """One modal frame per page (ui_kit.window, with this game's names)."""
     return panel("Window", "panel", [0, w, 0, h], [
-        panel("Header", accent, [1, -28, 0, 104], [
+        panel("Header", accent, [1, -28, 0, 104], pattern=STUDS, children=[
             static("Title", title, [1, 0, 1, 0], ON_DARK, scale=0.62, textStroke=6)],
             pos=[0.5, 0, 0, 14], anchor=[0.5, 0]),
         *body,
-        btn("CloseButton", "red", [0, TOUCH, 0, TOUCH],
+        btn("CloseButton", "magenta", [0, TOUCH, 0, TOUCH],
             [icon(I("Close"), [1, 0, 1, 0], name="Icon")],
             pos=[1, 30, 0, -30], anchor=[1, 0], padding=22, z=3,
             overhang=True, closes=True,
@@ -160,30 +161,30 @@ def hud():
     ], pos=[0.5, 0, 0, 24], anchor=[0.5, 0])
     progress["children"][0]["pos"] = [0, 22, 0, 18]
 
-    power = panel("PowerPanel", "panel", [0, 540, 0, 200], [
+    power = panel("PowerPanel", "green", [0, 540, 0, 200], pattern=STUDS, children=[
         icon(I("PowerIcon"), [0, 140, 0, 140], pos=[0, 18, 0.5, 0], anchor=[0, 0.5],
              name="PowerIcon"),
-        static("PowerCaption", "FLING POWER", [0, 340, 0, 40], INK_SOFT, align="left",
+        static("PowerCaption", "FLING POWER", [0, 340, 0, 40], ON_DARK, align="left",
                pos=[0, 176, 0, 12], scale=0.85),
-        dyn("PowerLabel", ["12.3Qa", "1.23Qi", "999Qa"], [0, 340, 0, 72], "yellow",
+        dyn("PowerLabel", ["12.3Qa", "1.23Qi", "999Qa"], [0, 340, 0, 72], ON_DARK,
             align="left", pos=[0, 176, 0, 60], scale=0.95, textStroke=5,
             bind="Fling Power: short(Power attribute)"),
-        dyn("RateLabel", ["+12.3Qa/s  x126.00", "+7.5/s  x1.5"], [0, 340, 0, 42], "inkGood",
+        dyn("RateLabel", ["+12.3Qa/s  x126.00", "+7.5/s  x1.5"], [0, 340, 0, 42], ON_DARK,
             align="left", pos=[0, 176, 0, 142], scale=0.88,
             bind="'+{short(PowerRate)}/s  x{multiplier}' - gain per second and the current multiplier"),
     ], pos=[0, 40, 0, 168])
 
-    wins = panel("WinsPill", "panel", [0, 316, 0, 100], [
+    wins = panel("WinsPill", "yellow", [0, 316, 0, 100], pattern=STUDS, children=[
         icon(I("WinsIcon"), [0, 76, 0, 76], pos=[0, 14, 0.5, 0], anchor=[0, 0.5], name="WinsIcon"),
-        dyn("WinsLabel", ["12.3Qa", "999Qa"], [0, 200, 0, 64], "gold", align="left",
+        dyn("WinsLabel", ["12.3Qa", "999Qa"], [0, 200, 0, 64], ON_DARK, align="left",
             pos=[0, 102, 0.5, 0], anchor=[0, 0.5], scale=0.9, textStroke=5,
             bind="Wins: short(Wins attribute)"),
     ], pos=[0, 40, 0, 384])
 
-    rebirths = panel("RebirthsPill", "panel", [0, 212, 0, 100], [
+    rebirths = panel("RebirthsPill", "purple", [0, 212, 0, 100], pattern=STUDS, children=[
         icon(I("RebirthIcon"), [0, 76, 0, 76], pos=[0, 14, 0.5, 0], anchor=[0, 0.5],
              name="RebirthsIcon"),
-        dyn("RebirthsLabel", ["999"], [0, 96, 0, 64], "purple", align="left",
+        dyn("RebirthsLabel", ["999"], [0, 96, 0, 64], ON_DARK, align="left",
             pos=[0, 102, 0.5, 0], anchor=[0, 0.5], scale=0.9, textStroke=5,
             bind="Rebirth count: tostring(Rebirths attribute)"),
     ], pos=[0, 368, 0, 384])
@@ -194,7 +195,7 @@ def hud():
                     "Toggles ShopScreen (OpensPage attribute); also fire TutorialFlag 'shop'"),
         menu_button("RebirthButton", "RebirthIcon", "REBIRTH", "purple", "RebirthScreen",
                     "Toggles RebirthScreen (OpensPage attribute)"),
-        menu_button("StoreButton", "StoreIcon", "STORE", "green", "StoreScreen",
+        menu_button("StoreButton", "StoreIcon", "STORE", "magenta", "StoreScreen",
                     "Toggles StoreScreen (OpensPage attribute)"),
     ])
     return screen("HUD", [progress, power, wins, rebirths, menu], "hud")
@@ -220,7 +221,7 @@ def hold_hint():
                [1, 0, 0, 104], ON_DARK, pos=[0, 0, 0, 140], scale=0.42, textStroke=5,
                wrap=True, bind="Tutorial / input hint text (device-specific wording, "
                                "e.g. 'HOLD the screen'); Visible=false when empty")
-    root = frame("Hint", [0, 1000, 0, 250], pos=[0.5, 0, 0, 250], anchor=[0.5, 0],
+    root = frame("Hint", [0, 1000, 0, 250], pos=[0.5, 0, 0, 680], anchor=[0.5, 0],
                  children=[prompts, hint])
     return screen("HoldHint", [root], "overlay", display=5)
 
@@ -238,7 +239,9 @@ def zone_toast():
             pos=[0, 130, 0, 112], scale=0.85,
             bind="'+{short(winsForGate)} Wins'; Visible=false for a plain message toast"),
     ], pos=[0.5, 0, 0, 220], anchor=[0.5, 0])
-    return screen("ZoneToast", [toast], "overlay", display=6)
+    # 20, above the pages (10): a purchase toast fires while the Shop or Store is open and
+    # was drawn underneath it at 6 (measured in play 2026-12-15).
+    return screen("ZoneToast", [toast], "overlay", display=20)
 
 
 # ----------------------------------------------------------------- 4 ShopScreen

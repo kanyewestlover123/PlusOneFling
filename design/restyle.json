@@ -1,0 +1,11 @@
+{"comment": "Stud Sky art redo 2026-12-17 (design/art_direction.md, Mold Evolution vault). Decks keep collision but are hidden; the voxel-stud island meshes are the visible walking surface. The lobby and Far Side use meshes built at their own size (FloatingIsland_Lobby / _FarSide) so their studs are not stretched. Applied by roblox-map/scripts/restyle_rbxmx.py --ids assets/meshes/mesh_ids.json after bake_mesh_ids.py.",
+ "rules": [
+  {"match": "^LobbyIsland$", "set": {"Transparency": 1, "Material": "SmoothPlastic", "CastShadow": false}},
+  {"match": "^Platform\\d+$", "set": {"Transparency": 1, "Material": "SmoothPlastic", "CastShadow": false}},
+  {"match": "^FarSide$", "set": {"Transparency": 1, "Material": "SmoothPlastic", "CastShadow": false}},
+  {"match": "^DeckIsland\\d+$", "move": [0, 6, 0]},
+  {"match": "^LobbyIsland1$", "size": [124, 24, 64], "pos": [0, -12, 0], "mesh": "FloatingIsland_Lobby"},
+  {"match": "^LobbyIsland[23]$", "delete": true},
+  {"match": "^FarSideIsland1$", "size": [84, 18, 42], "pos": [22873.6, -9, 0], "mesh": "FloatingIsland_FarSide"},
+  {"match": "^FarSideIsland2$", "delete": true}
+ ]}

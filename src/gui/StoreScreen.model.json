@@ -11,7 +11,7 @@
     "UIKind": "page",
     "OpenStyle": "pop",
     "OpenFrom": 0.85,
-    "OpenTime": 0.16
+    "OpenTime": 0.2
   },
   "children": [
     {
@@ -124,16 +124,16 @@
                     ],
                     [
                       0,
-                      9
+                      6
                     ]
                   ]
                 },
                 "ZIndex": 0,
                 "BackgroundColor3": {
                   "Color3": [
-                    0.6588,
-                    0.6314,
-                    0.6196
+                    0.1098,
+                    0.1059,
+                    0.1059
                   ]
                 }
               },
@@ -154,13 +154,13 @@
                   "className": "UIStroke",
                   "name": "Stroke",
                   "properties": {
-                    "Thickness": 6,
+                    "Thickness": 4,
                     "ApplyStrokeMode": "Border",
                     "Color": {
                       "Color3": [
-                        0.0784,
-                        0.1294,
-                        0.2392
+                        0.0,
+                        0.0,
+                        0.0
                       ]
                     }
                   }
@@ -228,17 +228,17 @@
                           {
                             "time": 0,
                             "color": [
-                              1.0,
-                              1.0,
-                              1.0
+                              0.1686,
+                              0.1686,
+                              0.1686
                             ]
                           },
                           {
                             "time": 1,
                             "color": [
-                              1.0,
-                              1.0,
-                              1.0
+                              0.3098,
+                              0.3098,
+                              0.3098
                             ]
                           }
                         ]
@@ -250,13 +250,13 @@
                   "className": "UIStroke",
                   "name": "Stroke",
                   "properties": {
-                    "Thickness": 6,
+                    "Thickness": 4,
                     "ApplyStrokeMode": "Border",
                     "Color": {
                       "Color3": [
-                        0.0784,
-                        0.1294,
-                        0.2392
+                        0.0,
+                        0.0,
+                        0.0
                       ]
                     }
                   }
@@ -323,7 +323,7 @@
                             ],
                             [
                               0,
-                              9
+                              6
                             ]
                           ]
                         },
@@ -343,7 +343,7 @@
                           "properties": {
                             "CornerRadius": {
                               "UDim": [
-                                0.2,
+                                0.12,
                                 0
                               ]
                             }
@@ -353,13 +353,13 @@
                           "className": "UIStroke",
                           "name": "Stroke",
                           "properties": {
-                            "Thickness": 6,
+                            "Thickness": 4,
                             "ApplyStrokeMode": "Border",
                             "Color": {
                               "Color3": [
-                                0.0784,
-                                0.1294,
-                                0.2392
+                                0.0,
+                                0.0,
+                                0.0
                               ]
                             }
                           }
@@ -410,7 +410,7 @@
                           "properties": {
                             "CornerRadius": {
                               "UDim": [
-                                0.2,
+                                0.12,
                                 0
                               ]
                             }
@@ -449,20 +449,20 @@
                           "className": "UIStroke",
                           "name": "Stroke",
                           "properties": {
-                            "Thickness": 6,
+                            "Thickness": 4,
                             "ApplyStrokeMode": "Border",
                             "Color": {
                               "Color3": [
-                                0.0784,
-                                0.1294,
-                                0.2392
+                                0.0,
+                                0.0,
+                                0.0
                               ]
                             }
                           }
                         },
                         {
-                          "className": "TextLabel",
-                          "name": "Title",
+                          "className": "ImageLabel",
+                          "name": "Pattern",
                           "properties": {
                             "Size": {
                               "UDim2": [
@@ -476,67 +476,147 @@
                                 ]
                               ]
                             },
-                            "Position": {
-                              "UDim2": [
-                                [
-                                  0,
-                                  0
-                                ],
-                                [
-                                  0,
-                                  0
-                                ]
-                              ]
-                            },
-                            "AnchorPoint": {
-                              "Vector2": [
-                                0,
-                                0
-                              ]
-                            },
-                            "ZIndex": 0,
                             "BackgroundTransparency": 1,
-                            "Text": "STORE",
-                            "TextScaled": true,
-                            "FontFace": {
-                              "Font": {
-                                "family": "rbxasset://fonts/families/FredokaOne.json",
-                                "weight": "Regular",
-                                "style": "Normal"
-                              }
-                            },
-                            "TextColor3": {
+                            "ZIndex": 1,
+                            "ImageColor3": {
                               "Color3": [
                                 1.0,
                                 1.0,
                                 1.0
                               ]
                             },
-                            "TextXAlignment": "Center"
+                            "ImageTransparency": 0.7,
+                            "ScaleType": "Tile",
+                            "TileSize": {
+                              "UDim2": [
+                                [
+                                  0,
+                                  32
+                                ],
+                                [
+                                  0,
+                                  32
+                                ]
+                              ]
+                            }
+                          },
+                          "attributes": {
+                            "PatternName": "pattern_studs"
                           },
                           "children": [
                             {
-                              "className": "UIStroke",
-                              "name": "Stroke",
+                              "className": "UICorner",
+                              "name": "Corner",
                               "properties": {
-                                "Thickness": 6,
-                                "ApplyStrokeMode": "Border",
-                                "Color": {
-                                  "Color3": [
-                                    0.0784,
-                                    0.1294,
-                                    0.2392
+                                "CornerRadius": {
+                                  "UDim": [
+                                    0.12,
+                                    0
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "className": "Frame",
+                          "name": "Content",
+                          "properties": {
+                            "Size": {
+                              "UDim2": [
+                                [
+                                  1,
+                                  0
+                                ],
+                                [
+                                  1,
+                                  0
+                                ]
+                              ]
+                            },
+                            "BackgroundTransparency": 1,
+                            "ZIndex": 1
+                          },
+                          "children": [
+                            {
+                              "className": "TextLabel",
+                              "name": "Title",
+                              "properties": {
+                                "Size": {
+                                  "UDim2": [
+                                    [
+                                      1,
+                                      0
+                                    ],
+                                    [
+                                      1,
+                                      0
+                                    ]
                                   ]
                                 },
-                                "LineJoinMode": "Bevel"
-                              }
-                            },
-                            {
-                              "className": "UITextSizeConstraint",
-                              "name": "SizeCap",
-                              "properties": {
-                                "MaxTextSize": 64
-                              }
+                                "Position": {
+                                  "UDim2": [
+                                    [
+                                      0,
+                                      0
+                                    ],
+                                    [
+                                      0,
+                                      0
+                                    ]
+                                  ]
+                                },
+                                "AnchorPoint": {
+                                  "Vector2": [
+                                    0,
+                                    0
+                                  ]
+                                },
+                                "ZIndex": 0,
+                                "BackgroundTransparency": 1,
+                                "Text": "STORE",
+                                "TextScaled": true,
+                                "FontFace": {
+                                  "Font": {
+                                    "family": "rbxasset://fonts/families/PressStart2P.json",
+                                    "weight": "Regular",
+                                    "style": "Normal"
+                                  }
+                                },
+                                "TextColor3": {
+                                  "Color3": [
+                                    1.0,
+                                    1.0,
+                                    1.0
+                                  ]
+                                },
+                                "TextXAlignment": "Center"
+                              },
+                              "children": [
+                                {
+                                  "className": "UIStroke",
+                                  "name": "Stroke",
+                                  "properties": {
+                                    "Thickness": 6,
+                                    "ApplyStrokeMode": "Contextual",
+                                    "Color": {
+                                      "Color3": [
+                                        0.0,
+                                        0.0,
+                                        0.0
+                                      ]
+                                    },
+                                    "LineJoinMode": "Bevel"
+                                  }
+                                },
+                                {
+                                  "className": "UITextSizeConstraint",
+                                  "name": "SizeCap",
+                                  "properties": {
+                                    "MaxTextSize": 64
+                                  }
+                                }
+                              ]
                             }
                           ]
                         }
@@ -584,16 +664,16 @@
                     "TextScaled": true,
                     "FontFace": {
                       "Font": {
-                        "family": "rbxasset://fonts/families/FredokaOne.json",
+                        "family": "rbxasset://fonts/families/PressStart2P.json",
                         "weight": "Regular",
                         "style": "Normal"
                       }
                     },
                     "TextColor3": {
                       "Color3": [
-                        0.0784,
-                        0.1294,
-                        0.2392
+                        1.0,
+                        1.0,
+                        1.0
                       ]
                     },
                     "TextXAlignment": "Left"
@@ -749,16 +829,16 @@
                                 ],
                                 [
                                   0,
-                                  9
+                                  6
                                 ]
                               ]
                             },
                             "ZIndex": 0,
                             "BackgroundColor3": {
                               "Color3": [
-                                0.5647,
-                                0.5922,
-                                0.6588
+                                0.149,
+                                0.1451,
+                                0.1412
                               ]
                             }
                           },
@@ -769,7 +849,7 @@
                               "properties": {
                                 "CornerRadius": {
                                   "UDim": [
-                                    0.2,
+                                    0.12,
                                     0
                                   ]
                                 }
@@ -779,13 +859,13 @@
                               "className": "UIStroke",
                               "name": "Stroke",
                               "properties": {
-                                "Thickness": 6,
+                                "Thickness": 4,
                                 "ApplyStrokeMode": "Border",
                                 "Color": {
                                   "Color3": [
-                                    0.0784,
-                                    0.1294,
-                                    0.2392
+                                    0.0,
+                                    0.0,
+                                    0.0
                                   ]
                                 }
                               }
@@ -836,7 +916,7 @@
                               "properties": {
                                 "CornerRadius": {
                                   "UDim": [
-                                    0.2,
+                                    0.12,
                                     0
                                   ]
                                 }
@@ -853,17 +933,17 @@
                                       {
                                         "time": 0,
                                         "color": [
-                                          0.9176,
-                                          0.9647,
-                                          1.0
+                                          0.2275,
+                                          0.2275,
+                                          0.2275
                                         ]
                                       },
                                       {
                                         "time": 1,
                                         "color": [
-                                          1.0,
-                                          1.0,
-                                          1.0
+                                          0.3686,
+                                          0.3686,
+                                          0.3686
                                         ]
                                       }
                                     ]
@@ -875,13 +955,13 @@
                               "className": "UIStroke",
                               "name": "Stroke",
                               "properties": {
-                                "Thickness": 6,
+                                "Thickness": 4,
                                 "ApplyStrokeMode": "Border",
                                 "Color": {
                                   "Color3": [
-                                    0.0784,
-                                    0.1294,
-                                    0.2392
+                                    0.0,
+                                    0.0,
+                                    0.0
                                   ]
                                 }
                               }
@@ -969,16 +1049,16 @@
                                 "TextScaled": true,
                                 "FontFace": {
                                   "Font": {
-                                    "family": "rbxasset://fonts/families/FredokaOne.json",
+                                    "family": "rbxasset://fonts/families/PressStart2P.json",
                                     "weight": "Regular",
                                     "style": "Normal"
                                   }
                                 },
                                 "TextColor3": {
                                   "Color3": [
-                                    0.0784,
-                                    0.1294,
-                                    0.2392
+                                    1.0,
+                                    1.0,
+                                    1.0
                                   ]
                                 },
                                 "TextXAlignment": "Left",
@@ -1057,16 +1137,16 @@
                                         ],
                                         [
                                           0,
-                                          9
+                                          6
                                         ]
                                       ]
                                     },
                                     "ZIndex": 0,
                                     "BackgroundColor3": {
                                       "Color3": [
-                                        0.4431,
-                                        0.4588,
-                                        0.5373
+                                        0.2863,
+                                        0.2745,
+                                        0.2667
                                       ]
                                     }
                                   },
@@ -1077,7 +1157,7 @@
                                       "properties": {
                                         "CornerRadius": {
                                           "UDim": [
-                                            0.2,
+                                            0.12,
                                             0
                                           ]
                                         }
@@ -1087,13 +1167,13 @@
                                       "className": "UIStroke",
                                       "name": "Stroke",
                                       "properties": {
-                                        "Thickness": 6,
+                                        "Thickness": 4,
                                         "ApplyStrokeMode": "Border",
                                         "Color": {
                                           "Color3": [
-                                            0.0784,
-                                            0.1294,
-                                            0.2392
+                                            0.0,
+                                            0.0,
+                                            0.0
                                           ]
                                         }
                                       }
@@ -1144,7 +1224,7 @@
                                       "properties": {
                                         "CornerRadius": {
                                           "UDim": [
-                                            0.2,
+                                            0.12,
                                             0
                                           ]
                                         }
@@ -1161,17 +1241,17 @@
                                               {
                                                 "time": 0,
                                                 "color": [
-                                                  0.7176,
-                                                  0.7647,
-                                                  0.8157
+                                                  0.4314,
+                                                  0.4314,
+                                                  0.4314
                                                 ]
                                               },
                                               {
                                                 "time": 1,
                                                 "color": [
-                                                  0.9373,
-                                                  0.9451,
-                                                  0.9569
+                                                  0.5725,
+                                                  0.5725,
+                                                  0.5725
                                                 ]
                                               }
                                             ]
@@ -1183,13 +1263,13 @@
                                       "className": "UIStroke",
                                       "name": "Stroke",
                                       "properties": {
-                                        "Thickness": 6,
+                                        "Thickness": 4,
                                         "ApplyStrokeMode": "Border",
                                         "Color": {
                                           "Color3": [
-                                            0.0784,
-                                            0.1294,
-                                            0.2392
+                                            0.0,
+                                            0.0,
+                                            0.0
                                           ]
                                         }
                                       }
@@ -1234,7 +1314,7 @@
                                         "TextScaled": true,
                                         "FontFace": {
                                           "Font": {
-                                            "family": "rbxasset://fonts/families/FredokaOne.json",
+                                            "family": "rbxasset://fonts/families/PressStart2P.json",
                                             "weight": "Regular",
                                             "style": "Normal"
                                           }
@@ -1254,12 +1334,12 @@
                                           "name": "Stroke",
                                           "properties": {
                                             "Thickness": 5,
-                                            "ApplyStrokeMode": "Border",
+                                            "ApplyStrokeMode": "Contextual",
                                             "Color": {
                                               "Color3": [
-                                                0.0784,
-                                                0.1294,
-                                                0.2392
+                                                0.0,
+                                                0.0,
+                                                0.0
                                               ]
                                             },
                                             "LineJoinMode": "Bevel"
@@ -1319,10 +1399,10 @@
                               },
                               "attributes": {
                                 "HoverScale": 1.08,
-                                "HoverRotate": 3.0,
+                                "HoverRotate": 0.0,
                                 "HoverTime": 0.12,
                                 "HoverStyle": "Back",
-                                "PressScale": 0.92,
+                                "PressScale": 0.9,
                                 "PressTime": 0.06
                               },
                               "children": [
@@ -1350,16 +1430,16 @@
                                         ],
                                         [
                                           0,
-                                          9
+                                          6
                                         ]
                                       ]
                                     },
                                     "ZIndex": 0,
                                     "BackgroundColor3": {
                                       "Color3": [
-                                        0.1098,
+                                        0.0078,
                                         0.5412,
-                                        0.1804
+                                        0.0353
                                       ]
                                     }
                                   },
@@ -1370,7 +1450,7 @@
                                       "properties": {
                                         "CornerRadius": {
                                           "UDim": [
-                                            0.2,
+                                            0.12,
                                             0
                                           ]
                                         }
@@ -1380,13 +1460,13 @@
                                       "className": "UIStroke",
                                       "name": "Stroke",
                                       "properties": {
-                                        "Thickness": 6,
+                                        "Thickness": 4,
                                         "ApplyStrokeMode": "Border",
                                         "Color": {
                                           "Color3": [
-                                            0.0784,
-                                            0.1294,
-                                            0.2392
+                                            0.0,
+                                            0.0,
+                                            0.0
                                           ]
                                         }
                                       }
@@ -1437,7 +1517,7 @@
                                       "properties": {
                                         "CornerRadius": {
                                           "UDim": [
-                                            0.2,
+                                            0.12,
                                             0
                                           ]
                                         }
@@ -1454,17 +1534,17 @@
                                               {
                                                 "time": 0,
                                                 "color": [
-                                                  0.298,
+                                                  0.2471,
                                                   0.8196,
-                                                  0.2157
+                                                  0.0588
                                                 ]
                                               },
                                               {
                                                 "time": 1,
                                                 "color": [
-                                                  0.4314,
+                                                  0.3608,
                                                   0.9608,
-                                                  0.349
+                                                  0.1647
                                                 ]
                                               }
                                             ]
@@ -1476,13 +1556,13 @@
                                       "className": "UIStroke",
                                       "name": "Stroke",
                                       "properties": {
-                                        "Thickness": 6,
+                                        "Thickness": 4,
                                         "ApplyStrokeMode": "Border",
                                         "Color": {
                                           "Color3": [
-                                            0.0784,
-                                            0.1294,
-                                            0.2392
+                                            0.0,
+                                            0.0,
+                                            0.0
                                           ]
                                         }
                                       }
@@ -1617,7 +1697,7 @@
                                         "TextScaled": true,
                                         "FontFace": {
                                           "Font": {
-                                            "family": "rbxasset://fonts/families/FredokaOne.json",
+                                            "family": "rbxasset://fonts/families/PressStart2P.json",
                                             "weight": "Regular",
                                             "style": "Normal"
                                           }
@@ -1638,12 +1718,12 @@
                                           "name": "Stroke",
                                           "properties": {
                                             "Thickness": 5,
-                                            "ApplyStrokeMode": "Border",
+                                            "ApplyStrokeMode": "Contextual",
                                             "Color": {
                                               "Color3": [
-                                                0.0784,
-                                                0.1294,
-                                                0.2392
+                                                0.0,
+                                                0.0,
+                                                0.0
                                               ]
                                             },
                                             "LineJoinMode": "Bevel"
@@ -1708,16 +1788,16 @@
                     "TextScaled": true,
                     "FontFace": {
                       "Font": {
-                        "family": "rbxasset://fonts/families/FredokaOne.json",
+                        "family": "rbxasset://fonts/families/PressStart2P.json",
                         "weight": "Regular",
                         "style": "Normal"
                       }
                     },
                     "TextColor3": {
                       "Color3": [
-                        0.0784,
-                        0.1294,
-                        0.2392
+                        1.0,
+                        1.0,
+                        1.0
                       ]
                     },
                     "TextXAlignment": "Left"
@@ -1873,16 +1953,16 @@
                                 ],
                                 [
                                   0,
-                                  9
+                                  6
                                 ]
                               ]
                             },
                             "ZIndex": 0,
                             "BackgroundColor3": {
                               "Color3": [
-                                0.5647,
-                                0.5922,
-                                0.6588
+                                0.149,
+                                0.1451,
+                                0.1412
                               ]
                             }
                           },
@@ -1893,7 +1973,7 @@
                               "properties": {
                                 "CornerRadius": {
                                   "UDim": [
-                                    0.2,
+                                    0.12,
                                     0
                                   ]
                                 }
@@ -1903,13 +1983,13 @@
                               "className": "UIStroke",
                               "name": "Stroke",
                               "properties": {
-                                "Thickness": 6,
+                                "Thickness": 4,
                                 "ApplyStrokeMode": "Border",
                                 "Color": {
                                   "Color3": [
-                                    0.0784,
-                                    0.1294,
-                                    0.2392
+                                    0.0,
+                                    0.0,
+                                    0.0
                                   ]
                                 }
                               }
@@ -1960,7 +2040,7 @@
                               "properties": {
                                 "CornerRadius": {
                                   "UDim": [
-                                    0.2,
+                                    0.12,
                                     0
                                   ]
                                 }
@@ -1977,17 +2057,17 @@
                                       {
                                         "time": 0,
                                         "color": [
-                                          0.9176,
-                                          0.9647,
-                                          1.0
+                                          0.2275,
+                                          0.2275,
+                                          0.2275
                                         ]
                                       },
                                       {
                                         "time": 1,
                                         "color": [
-                                          1.0,
-                                          1.0,
-                                          1.0
+                                          0.3686,
+                                          0.3686,
+                                          0.3686
                                         ]
                                       }
                                     ]
@@ -1999,13 +2079,13 @@
                               "className": "UIStroke",
                               "name": "Stroke",
                               "properties": {
-                                "Thickness": 6,
+                                "Thickness": 4,
                                 "ApplyStrokeMode": "Border",
                                 "Color": {
                                   "Color3": [
-                                    0.0784,
-                                    0.1294,
-                                    0.2392
+                                    0.0,
+                                    0.0,
+                                    0.0
                                   ]
                                 }
                               }
@@ -2093,16 +2173,16 @@
                                 "TextScaled": true,
                                 "FontFace": {
                                   "Font": {
-                                    "family": "rbxasset://fonts/families/FredokaOne.json",
+                                    "family": "rbxasset://fonts/families/PressStart2P.json",
                                     "weight": "Regular",
                                     "style": "Normal"
                                   }
                                 },
                                 "TextColor3": {
                                   "Color3": [
-                                    0.0784,
-                                    0.1294,
-                                    0.2392
+                                    1.0,
+                                    1.0,
+                                    1.0
                                   ]
                                 },
                                 "TextXAlignment": "Left",
@@ -2159,10 +2239,10 @@
                               },
                               "attributes": {
                                 "HoverScale": 1.08,
-                                "HoverRotate": 3.0,
+                                "HoverRotate": 0.0,
                                 "HoverTime": 0.12,
                                 "HoverStyle": "Back",
-                                "PressScale": 0.92,
+                                "PressScale": 0.9,
                                 "PressTime": 0.06
                               },
                               "children": [
@@ -2190,16 +2270,16 @@
                                         ],
                                         [
                                           0,
-                                          9
+                                          6
                                         ]
                                       ]
                                     },
                                     "ZIndex": 0,
                                     "BackgroundColor3": {
                                       "Color3": [
-                                        0.1098,
+                                        0.0078,
                                         0.5412,
-                                        0.1804
+                                        0.0353
                                       ]
                                     }
                                   },
@@ -2210,7 +2290,7 @@
                                       "properties": {
                                         "CornerRadius": {
                                           "UDim": [
-                                            0.2,
+                                            0.12,
                                             0
                                           ]
                                         }
@@ -2220,13 +2300,13 @@
                                       "className": "UIStroke",
                                       "name": "Stroke",
                                       "properties": {
-                                        "Thickness": 6,
+                                        "Thickness": 4,
                                         "ApplyStrokeMode": "Border",
                                         "Color": {
                                           "Color3": [
-                                            0.0784,
-                                            0.1294,
-                                            0.2392
+                                            0.0,
+                                            0.0,
+                                            0.0
                                           ]
                                         }
                                       }
@@ -2277,7 +2357,7 @@
                                       "properties": {
                                         "CornerRadius": {
                                           "UDim": [
-                                            0.2,
+                                            0.12,
                                             0
                                           ]
                                         }
@@ -2294,17 +2374,17 @@
                                               {
                                                 "time": 0,
                                                 "color": [
-                                                  0.298,
+                                                  0.2471,
                                                   0.8196,
-                                                  0.2157
+                                                  0.0588
                                                 ]
                                               },
                                               {
                                                 "time": 1,
                                                 "color": [
-                                                  0.4314,
+                                                  0.3608,
                                                   0.9608,
-                                                  0.349
+                                                  0.1647
                                                 ]
                                               }
                                             ]
@@ -2316,13 +2396,13 @@
                                       "className": "UIStroke",
                                       "name": "Stroke",
                                       "properties": {
-                                        "Thickness": 6,
+                                        "Thickness": 4,
                                         "ApplyStrokeMode": "Border",
                                         "Color": {
                                           "Color3": [
-                                            0.0784,
-                                            0.1294,
-                                            0.2392
+                                            0.0,
+                                            0.0,
+                                            0.0
                                           ]
                                         }
                                       }
@@ -2457,7 +2537,7 @@
                                         "TextScaled": true,
                                         "FontFace": {
                                           "Font": {
-                                            "family": "rbxasset://fonts/families/FredokaOne.json",
+                                            "family": "rbxasset://fonts/families/PressStart2P.json",
                                             "weight": "Regular",
                                             "style": "Normal"
                                           }
@@ -2478,12 +2558,12 @@
                                           "name": "Stroke",
                                           "properties": {
                                             "Thickness": 5,
-                                            "ApplyStrokeMode": "Border",
+                                            "ApplyStrokeMode": "Contextual",
                                             "Color": {
                                               "Color3": [
-                                                0.0784,
-                                                0.1294,
-                                                0.2392
+                                                0.0,
+                                                0.0,
+                                                0.0
                                               ]
                                             },
                                             "LineJoinMode": "Bevel"
@@ -2549,10 +2629,10 @@
                   },
                   "attributes": {
                     "HoverScale": 1.08,
-                    "HoverRotate": 3.0,
+                    "HoverRotate": 0.0,
                     "HoverTime": 0.12,
                     "HoverStyle": "Back",
-                    "PressScale": 0.92,
+                    "PressScale": 0.9,
                     "PressTime": 0.06,
                     "ClosesPage": true
                   },
@@ -2581,16 +2661,16 @@
                             ],
                             [
                               0,
-                              9
+                              6
                             ]
                           ]
                         },
                         "ZIndex": 3,
                         "BackgroundColor3": {
                           "Color3": [
-                            0.6588,
-                            0.3451,
-                            0.1608
+                            0.4,
+                            0.0353,
+                            0.5608
                           ]
                         }
                       },
@@ -2601,7 +2681,7 @@
                           "properties": {
                             "CornerRadius": {
                               "UDim": [
-                                0.2,
+                                0.12,
                                 0
                               ]
                             }
@@ -2611,13 +2691,13 @@
                           "className": "UIStroke",
                           "name": "Stroke",
                           "properties": {
-                            "Thickness": 6,
+                            "Thickness": 4,
                             "ApplyStrokeMode": "Border",
                             "Color": {
                               "Color3": [
-                                0.0784,
-                                0.1294,
-                                0.2392
+                                0.0,
+                                0.0,
+                                0.0
                               ]
                             }
                           }
@@ -2668,7 +2748,7 @@
                           "properties": {
                             "CornerRadius": {
                               "UDim": [
-                                0.2,
+                                0.12,
                                 0
                               ]
                             }
@@ -2685,17 +2765,17 @@
                                   {
                                     "time": 0,
                                     "color": [
-                                      1.0,
-                                      0.3529,
-                                      0.3059
+                                      0.8471,
+                                      0.102,
+                                      0.8471
                                     ]
                                   },
                                   {
                                     "time": 1,
                                     "color": [
-                                      1.0,
-                                      0.4471,
-                                      0.4078
+                                      0.9882,
+                                      0.2157,
+                                      0.9882
                                     ]
                                   }
                                 ]
@@ -2707,13 +2787,13 @@
                           "className": "UIStroke",
                           "name": "Stroke",
                           "properties": {
-                            "Thickness": 6,
+                            "Thickness": 4,
                             "ApplyStrokeMode": "Border",
                             "Color": {
                               "Color3": [
-                                0.0784,
-                                0.1294,
-                                0.2392
+                                0.0,
+                                0.0,
+                                0.0
                               ]
                             }
                           }

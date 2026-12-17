@@ -1,0 +1,207 @@
+{
+ "name": "PlusOneFling",
+ "sounds": [
+  {
+   "role": "hook_attach",
+   "id": 9125782643,
+   "name": "Pot Clank Put Down Metal Lid On Pot Handle 1 (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 1.046,
+   "volume": 0.6,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "rope_creak",
+   "id": 9118714213,
+   "name": "Rope Creaks Handling Various Creaks 2 (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 5.273,
+   "volume": 0.35,
+   "looped": true,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "release_whoosh",
+   "id": 12222200,
+   "name": "swoosh.wav",
+   "creator": "Roblox",
+   "length": 0.202,
+   "volume": 0.6,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 0.0s, Studio measured 0.202s"
+  },
+  {
+   "role": "wind_air",
+   "id": 9120698415,
+   "name": "Whoosh By Howling Wind Light Rumbling 12 (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 5.621,
+   "volume": 0.4,
+   "looped": true,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "land_thud",
+   "id": 9113480915,
+   "name": "Body Fall Thud 2 (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 1.081,
+   "volume": 0.6,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "zone_cross",
+   "id": 99465753537158,
+   "name": "Success_Chime",
+   "creator": "LosPalmosLLC",
+   "length": 1.8,
+   "volume": 0.6,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "wins_gain",
+   "id": 135483737426662,
+   "name": "Coin Collect",
+   "creator": "G00byBBQSauce",
+   "length": 0.874,
+   "volume": 0.5,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "rebirth",
+   "id": 3406813517,
+   "name": "Power_Up",
+   "creator": "thienbao2109",
+   "length": 1.895,
+   "volume": 0.7,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "ui_click",
+   "id": 15675059323,
+   "name": "Roblox_UI_Bright_Click",
+   "creator": "Roblox",
+   "length": 0.371,
+   "volume": 0.5,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 0.0s, Studio measured 0.371s"
+  },
+  {
+   "role": "purchase",
+   "id": 9113728049,
+   "name": "Cash Register 2 (SFX)",
+   "creator": "ProSoundEffects",
+   "length": 1.717,
+   "volume": 0.6,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "fall_whoosh",
+   "id": 132173082718180,
+   "name": "falling object whistling",
+   "creator": "cinder_end",
+   "length": 2.685,
+   "volume": 0.5,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "power_tick",
+   "id": 134410911353980,
+   "name": "clock tick",
+   "creator": "(official) soul fighters",
+   "length": 0.18,
+   "volume": 0.2,
+   "looped": false,
+   "kind": "SoundEffect",
+   "source": "Roblox Creator Store, free, inserted by id. No upload.",
+   "listing_was_wrong": "listing said 0.0s, Studio measured 0.180s"
+  },
+  {
+   "role": "music_lobby",
+   "id": 9047876673,
+   "name": "Happy Adventure",
+   "creator": "APMOfficial",
+   "length": 70.844,
+   "volume": 0.3,
+   "looped": true,
+   "kind": "Music",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  },
+  {
+   "role": "music_course",
+   "id": 1836137248,
+   "name": "Energetic FPS",
+   "creator": "APMOfficial",
+   "length": 126.641,
+   "volume": 0.3,
+   "looped": true,
+   "kind": "Music",
+   "source": "Roblox Creator Store, free, inserted by id. No upload."
+  }
+ ],
+ "unfilled": [],
+ "rejected": [
+  {
+   "role": "hook_attach",
+   "id": 9125781216,
+   "name": "Pot Clank Hit Metal Pan Some Ring Handle Sto (SFX)",
+   "reason": "length 1.684s outside the 0.05-1.4s band for this role"
+  },
+  {
+   "role": "fall_whoosh",
+   "id": 116150406781332,
+   "name": "Falling whistle sound effect",
+   "reason": "length 5.991s outside the 0.4-3.0s band for this role"
+  },
+  {
+   "role": "power_tick",
+   "id": 16480568148,
+   "name": "Audio/Roblox_Pinball_Bumper_Soft_Click_05",
+   "reason": "length 0.693s outside the 0.03-0.3s band for this role"
+  },
+  {
+   "role": "power_tick",
+   "id": 16480568294,
+   "name": "Audio/Roblox_Pinball_Bumper_Soft_Click_04",
+   "reason": "length 0.693s outside the 0.03-0.3s band for this role"
+  },
+  {
+   "role": "power_tick",
+   "id": 16480568432,
+   "name": "Audio/Roblox_Pinball_Bumper_Soft_Click_03",
+   "reason": "length 0.693s outside the 0.03-0.3s band for this role"
+  },
+  {
+   "role": "power_tick",
+   "id": 16480568611,
+   "name": "Audio/Roblox_Pinball_Bumper_Soft_Click_02",
+   "reason": "length 0.693s outside the 0.03-0.3s band for this role"
+  },
+  {
+   "role": "power_tick",
+   "id": 16480568821,
+   "name": "Audio/Roblox_Pinball_Bumper_Soft_Click_01",
+   "reason": "length 0.693s outside the 0.03-0.3s band for this role"
+  }
+ ]
+}

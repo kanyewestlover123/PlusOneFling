@@ -1,0 +1,83 @@
+{
+ "rope_twist": {
+  "use": "3-strand rope Beam skin, U tiles (TextureMode Wrap, TextureLength ~2)",
+  "grey": true,
+  "size": [
+   256,
+   64
+  ]
+ },
+ "vine_leafy": {
+  "use": "Jungle Vine Beam skin: stem + alternating leaves, authored colour (Beam Color white), Wrap",
+  "grey": false,
+  "size": [
+   512,
+   128
+  ]
+ },
+ "chain_links": {
+  "use": "Gold Chain Beam skin: links, grey - tint gold via Beam Color, Wrap",
+  "grey": true,
+  "size": [
+   256,
+   64
+  ]
+ },
+ "cable_neon": {
+  "use": "Neon Cable Beam skin: core + glow + pulse bands, LightEmission 1, tint cyan, Wrap",
+  "grey": true,
+  "size": [
+   256,
+   64
+  ]
+ },
+ "trail_cloud": {
+  "use": "Cloud Puff Trail strip: cel puffs, TextureMode Wrap, fade via Transparency seq",
+  "grey": true,
+  "size": [
+   512,
+   128
+  ]
+ },
+ "trail_flame": {
+  "use": "Flame Streak Trail strip, grey: tint by Trail Color sequence (yellow->orange->red), LightEmission 0.8, Wrap",
+  "grey": true,
+  "size": [
+   512,
+   128
+  ]
+ },
+ "trail_stardust": {
+  "use": "Star Dust Trail strip: stars + dust band, tint pale gold, LightEmission 1, Wrap",
+  "grey": true,
+  "size": [
+   512,
+   128
+  ]
+ },
+ "confetti_2x2": {
+  "use": "confetti pieces Grid2x2, FlipbookStartRandom, framerate 0, colour per-emitter, RotSpeed",
+  "flipbook": "Grid2x2",
+  "grey": true,
+  "size": [
+   512,
+   512
+  ]
+ },
+ "aura_wisp": {
+  "use": "training aura wisp: particles rising round the body, tint per pad tier, LightEmission 0.6",
+  "grey": true,
+  "size": [
+   256,
+   512
+  ]
+ },
+ "cloud_bank": {
+  "use": "drifting cloud bank sprite (large, slow, Orientation FacingCamera)",
+  "grey": true,
+  "size": [
+   512,
+   256
+  ]
+ }
+}

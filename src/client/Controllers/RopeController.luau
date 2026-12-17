@@ -13,6 +13,7 @@ local Workspace = game:GetService("Workspace")
 
 local Knit = require(ReplicatedStorage.Packages.Knit)
 local GameConfig = require(ReplicatedStorage.Shared.Config.GameConfig)
+local Vfx = require(ReplicatedStorage.Shared.Vfx)
 
 local cfg = GameConfig :: any
 local localPlayer = Players.LocalPlayer
@@ -21,21 +22,14 @@ local RopeController = Knit.CreateController({ Name = "RopeController" })
 
 local beams: { [Player]: Beam } = {}
 
-local function ropeColor(player: Player): ColorSequence
-	if player:GetAttribute("PassRainbowRope") == true then
-		local keys = {}
-		for i = 0, 6 do
-			table.insert(keys, ColorSequenceKeypoint.new(i / 6, Color3.fromHSV(i / 6, 0.8, 1)))
-		end
-		return ColorSequence.new(keys)
-	end
+local function ropeDef(player: Player): (string, Color3)
 	local id = player:GetAttribute("EquippedRope")
 	for _, rope in cfg.Ropes do
 		if rope.id == id then
-			return ColorSequence.new(Color3.fromRGB(rope.color[1], rope.color[2], rope.color[3]))
+			return rope.id, Color3.fromRGB(rope.color[1], rope.color[2], rope.color[3])
 		end
 	end
-	return ColorSequence.new(Color3.new(1, 1, 1))
+	return "basic", Color3.new(1, 1, 1)
 end
 
 local function update(player: Player, swing: any)
@@ -59,7 +53,12 @@ local function update(player: Player, swing: any)
 		end
 		return
 	end
-	local a0 = root:FindFirstChild("RootAttachment") :: Attachment?
+	-- The rope ends in the hands (the Hang clip holds both overhead); the root is the fallback for
+	-- a rig without grip attachments.
+	local hand = char and char:FindFirstChild("RightHand")
+	local a0 = (
+		hand and hand:FindFirstChild("RightGripAttachment") or root:FindFirstChild("RootAttachment")
+	) :: Attachment?
 	local a1 = (ring :: Instance):FindFirstChild("RopeAttach") :: Attachment?
 	if a0 == nil or a1 == nil then
 		return
@@ -67,10 +66,7 @@ local function update(player: Player, swing: any)
 	if beam == nil or beam.Parent == nil then
 		local b = Instance.new("Beam")
 		b.Name = "FlingRope"
-		b.Width0 = 0.35
-		b.Width1 = 0.35
 		b.FaceCamera = true
-		b.LightEmission = 0.3
 		b.Segments = 1
 		b.Parent = Workspace
 		beams[player] = b
@@ -79,7 +75,8 @@ local function update(player: Player, swing: any)
 	local bm = beam :: Beam
 	bm.Attachment0 = a0
 	bm.Attachment1 = a1
-	bm.Color = ropeColor(player)
+	local id, color = ropeDef(player)
+	Vfx.ropeStyle(bm, id, color, player:GetAttribute("PassRainbowRope") == true)
 	bm.Enabled = true
 end
 

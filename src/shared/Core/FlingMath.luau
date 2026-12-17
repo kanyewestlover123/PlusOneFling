@@ -323,4 +323,31 @@ function FlingMath.short(n: number): string
 	return sign .. text .. SUFFIXES[i]
 end
 
+--- Server travel budget (teleport check). Credit accrues at the player's own
+--- max launch speed times `slack`, capped at `windowSeconds` of travel, and
+--- each sample's forward distance spends it. Returns (ok, creditAfter).
+---
+--- WHY A BUDGET AND NOT A PER-SAMPLE LIMIT. The client moves its own character
+--- every frame, but the server receives those positions in network bursts: one
+--- 0.22 s server sample held 56 studs of a legitimate throw where 0.22 s at max
+--- speed allows 53 (section 4 playtest, 2026-12-15), so real throws went
+--- uncredited. Credit banked while replication stalls pays for the burst that
+--- follows; a jump larger than a full window of max-speed travel still fails.
+function FlingMath.travelBudget(
+	credit: number,
+	dx: number,
+	dt: number,
+	maxSpeed: number,
+	slack: number,
+	windowSeconds: number,
+	tolerance: number
+): (boolean, number)
+	local cap = maxSpeed * windowSeconds + tolerance
+	local c = math.min(credit + maxSpeed * math.max(dt, 0) * slack, cap)
+	if dx > c then
+		return false, c
+	end
+	return true, c - math.max(dx, 0)
+end
+
 return FlingMath

@@ -1,0 +1,170 @@
+{
+ "name": "Land",
+ "fps": 30,
+ "duration": 0.45,
+ "loop": false,
+ "priority": "Action",
+ "_intent": "parkour landing: knees bend to absorb, arms forward for balance, chest over knees, rise back to standing",
+ "keyframes": [
+  {
+   "t": 0,
+   "ease": "out",
+   "joints": {
+    "Root": {
+     "pos": [
+      0,
+      -0.75,
+      0
+     ]
+    },
+    "Waist": {
+     "pitch": 25
+    },
+    "Neck": {
+     "pitch": -15
+    },
+    "RightHip": {
+     "swing": 70,
+     "spread": 6
+    },
+    "LeftHip": {
+     "swing": 70,
+     "spread": 6
+    },
+    "RightKnee": {
+     "swing": -100
+    },
+    "LeftKnee": {
+     "swing": -100
+    },
+    "RightAnkle": {
+     "swing": 30
+    },
+    "LeftAnkle": {
+     "swing": 30
+    },
+    "RightShoulder": {
+     "swing": 60,
+     "spread": 15
+    },
+    "LeftShoulder": {
+     "swing": 60,
+     "spread": 15
+    },
+    "RightElbow": {
+     "swing": 25
+    },
+    "LeftElbow": {
+     "swing": 25
+    }
+   }
+  },
+  {
+   "t": 0.12,
+   "ease": "smooth",
+   "joints": {
+    "Root": {
+     "pos": [
+      0,
+      -0.95,
+      0
+     ]
+    },
+    "Waist": {
+     "pitch": 25
+    },
+    "Neck": {
+     "pitch": -15
+    },
+    "RightHip": {
+     "swing": 85,
+     "spread": 6
+    },
+    "LeftHip": {
+     "swing": 85,
+     "spread": 6
+    },
+    "RightKnee": {
+     "swing": -118
+    },
+    "LeftKnee": {
+     "swing": -118
+    },
+    "RightAnkle": {
+     "swing": 33
+    },
+    "LeftAnkle": {
+     "swing": 33
+    },
+    "RightShoulder": {
+     "swing": 60,
+     "spread": 15
+    },
+    "LeftShoulder": {
+     "swing": 60,
+     "spread": 15
+    },
+    "RightElbow": {
+     "swing": 25
+    },
+    "LeftElbow": {
+     "swing": 25
+    }
+   }
+  },
+  {
+   "t": 0.45,
+   "ease": "smooth",
+   "joints": {
+    "Root": {
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    "Waist": {},
+    "Neck": {},
+    "RightHip": {},
+    "LeftHip": {},
+    "RightKnee": {},
+    "LeftKnee": {},
+    "RightAnkle": {},
+    "LeftAnkle": {},
+    "RightShoulder": {},
+    "LeftShoulder": {},
+    "RightElbow": {},
+    "LeftElbow": {}
+   }
+  }
+ ],
+ "checks": [
+  {
+   "t": 0.12,
+   "a": "Head",
+   "b": "HRP",
+   "axis": "y",
+   "max": 1.0
+  },
+  {
+   "t": 0.12,
+   "a": "RightFoot",
+   "b": "HRP",
+   "axis": "y",
+   "min": -3.05,
+   "max": -2.65
+  },
+  {
+   "t": 0.12,
+   "a": "RightHand",
+   "b": "UpperTorso",
+   "axis": "z",
+   "max": -0.6
+  },
+  {
+   "t": 0.45,
+   "rest": "Head",
+   "tol": 0.02
+  }
+ ]
+}

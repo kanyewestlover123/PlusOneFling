@@ -1,0 +1,1332 @@
+{
+ "generator": "~/.claude/skills/roblox-3d-model/scripts/procedural_props.py",
+ "spec": "design/mesh_build.json",
+ "texture": "C:/Users/lenovo/Projects/Roblox-Games/PlusOneFling/assets/upload/FlingPalette.png",
+ "texture_note": "ONE shared palette for every asset. Upload once as Image (never Decal); set MeshPart.TextureID to the IMAGE id. GLBs carry no image.",
+ "axis_convention": "Blender Z-up, 1 unit = 1 stud. glTF = (x, z, -y) of Blender. 'roblox' positions assume the measured importer behaviour (roblox-map skill: Blender -Y lands at Roblox -Z), i.e. Roblox = (-x, z, y) of Blender; 'gltf' positions are the raw file. Sizes agree in both.",
+ "ids_note": "Three ids per asset: model_id (Open Cloud upload of the GLB as Model), mesh_id (read MeshPart.MeshId out of the inserted model; CreateMeshPartAsync wants it as a STRING 'rbxassetid://N'), texture_image_id (the palette Image, shared).",
+ "assets": [
+  {
+   "name": "HookRing",
+   "file": "assets/upload/HookRing.glb",
+   "kind": "hook_ring",
+   "tris": 596,
+   "tri_cap": 2500,
+   "tri_target": null,
+   "bounds_studs": [
+    6.0,
+    6.0,
+    1.2
+   ],
+   "target_studs": [
+    6,
+    6,
+    1.2
+   ],
+   "origin": "ring_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "hole axis along Z, symmetric",
+   "front_axis_blender": "-Y (hole axis = Blender Y)",
+   "collision": "CanCollide=false recommended (rope anchor; a colliding ring snags the flung player)",
+   "glow": [
+    {
+     "pos": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "pos_gltf": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "color": "#FFD970",
+     "swatch": "amber_core",
+     "area": 8.13
+    }
+   ],
+   "colours_requested": [
+    "amber_core",
+    "amber_glow",
+    "steel",
+    "steel_dark",
+    "steel_light"
+   ],
+   "colours_present": [
+    {
+     "name": "steel",
+     "hex": "#969BA0",
+     "area_pct": 48.1
+    },
+    {
+     "name": "steel_dark",
+     "hex": "#5A5F66",
+     "area_pct": 33.5
+    },
+    {
+     "name": "amber_core",
+     "hex": "#FFD970",
+     "area_pct": 8.2
+    },
+    {
+     "name": "steel_light",
+     "hex": "#C8CCD2",
+     "area_pct": 7.7
+    },
+    {
+     "name": "amber_glow",
+     "hex": "#FFC23A",
+     "area_pct": 2.4
+    }
+   ],
+   "colours_missing": [],
+   "notes": "",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  },
+  {
+   "name": "ZoneGate",
+   "file": "assets/upload/ZoneGate.glb",
+   "kind": "landmark",
+   "tris": 852,
+   "tri_cap": 6000,
+   "tri_target": "3000-8000",
+   "bounds_studs": [
+    8.8,
+    34.2,
+    37.4
+   ],
+   "target_studs": [
+    5,
+    34,
+    36
+   ],
+   "origin": "base_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "sign normal +/-Z; player runs through along +X",
+   "front_axis_blender": "symmetric; sign plate blank on both faces (normal +/-Y)",
+   "collision": "PreciseConvexDecomposition (Box or Hull fill the opening and block the run), or CanCollide=false plus two invisible pillar boxes",
+   "glow": [],
+   "colours_requested": [
+    "gold",
+    "gold_dark",
+    "marble",
+    "steel",
+    "steel_dark",
+    "steel_light",
+    "wood_dark",
+    "wood_light",
+    "wood_mid"
+   ],
+   "colours_present": [
+    {
+     "name": "steel_light",
+     "hex": "#C8CCD2",
+     "area_pct": 24.0
+    },
+    {
+     "name": "steel_dark",
+     "hex": "#5A5F66",
+     "area_pct": 17.0
+    },
+    {
+     "name": "wood_mid",
+     "hex": "#A06A3A",
+     "area_pct": 15.1
+    },
+    {
+     "name": "steel",
+     "hex": "#969BA0",
+     "area_pct": 15.0
+    },
+    {
+     "name": "wood_dark",
+     "hex": "#6E4424",
+     "area_pct": 9.9
+    },
+    {
+     "name": "gold",
+     "hex": "#E8B83A",
+     "area_pct": 6.5
+    },
+    {
+     "name": "wood_light",
+     "hex": "#C8915A",
+     "area_pct": 6.3
+    },
+    {
+     "name": "marble",
+     "hex": "#FAF7F0",
+     "area_pct": 5.8
+    },
+    {
+     "name": "gold_dark",
+     "hex": "#B08020",
+     "area_pct": 0.4
+    }
+   ],
+   "colours_missing": [],
+   "notes": "",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null,
+   "sign": {
+    "centre": [
+     -0.0,
+     29.8,
+     0.0
+    ],
+    "centre_gltf": [
+     0.0,
+     29.8,
+     -0.0
+    ],
+    "front_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "radius": 3.9,
+    "half_thickness": 0.5,
+    "front_face_centre": [
+     0.0,
+     29.8,
+     0.5
+    ],
+    "note": "solid disc, blank on BOTH faces, so it reads from +Z whichever way the importer yaws. Put the SurfaceGui part's face just proud of front_face_centre (e.g. +0.05 along front_normal)"
+   }
+  },
+  {
+   "name": "TrainingPad",
+   "file": "assets/upload/TrainingPad.glb",
+   "kind": "prop",
+   "tris": 624,
+   "tri_cap": 4000,
+   "tri_target": null,
+   "bounds_studs": [
+    10.0,
+    2.1,
+    10.0
+   ],
+   "target_studs": [
+    10,
+    1.2,
+    10
+   ],
+   "origin": "base_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "round; dumbbell along X (course axis)",
+   "front_axis_blender": "round; dumbbell along X",
+   "collision": "Box is fine (it is a step-on pad)",
+   "glow": [
+    {
+     "pos": [
+      -0.0,
+      0.959,
+      0.0
+     ],
+     "pos_gltf": [
+      0.0,
+      0.959,
+      -0.0
+     ],
+     "color": "#6FF2FF",
+     "swatch": "glow_cyan",
+     "area": 129.48
+    }
+   ],
+   "colours_requested": [
+    "amber_core",
+    "amber_glow",
+    "blue",
+    "blue_dark",
+    "charcoal",
+    "glow_cyan",
+    "steel_dark",
+    "steel_light"
+   ],
+   "colours_present": [
+    {
+     "name": "blue_dark",
+     "hex": "#2452A8",
+     "area_pct": 29.5
+    },
+    {
+     "name": "blue",
+     "hex": "#3A7BE8",
+     "area_pct": 24.3
+    },
+    {
+     "name": "glow_cyan",
+     "hex": "#6FF2FF",
+     "area_pct": 13.4
+    },
+    {
+     "name": "amber_glow",
+     "hex": "#FFC23A",
+     "area_pct": 12.8
+    },
+    {
+     "name": "amber_core",
+     "hex": "#FFD970",
+     "area_pct": 12.8
+    },
+    {
+     "name": "charcoal",
+     "hex": "#33363B",
+     "area_pct": 3.4
+    },
+    {
+     "name": "steel_light",
+     "hex": "#C8CCD2",
+     "area_pct": 2.1
+    },
+    {
+     "name": "steel_dark",
+     "hex": "#5A5F66",
+     "area_pct": 1.8
+    }
+   ],
+   "colours_missing": [],
+   "notes": "base disc is 1.05 tall to the glowing top; the raised dumbbell emblem adds ~1 stud, so measured height is the emblem top",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  },
+  {
+   "name": "RebirthAltar",
+   "file": "assets/upload/RebirthAltar.glb",
+   "kind": "landmark",
+   "tris": 236,
+   "tri_cap": 6000,
+   "tri_target": null,
+   "bounds_studs": [
+    7.945,
+    11.15,
+    7.945
+   ],
+   "target_studs": [
+    8,
+    10,
+    8
+   ],
+   "origin": "base_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "star faces +/-Z (camera)",
+   "front_axis_blender": "octagonal, star faces +/-Y",
+   "collision": "Hull (the floating star is a disconnected island; Box would make a solid 10-tall block)",
+   "glow": [
+    {
+     "pos": [
+      -0.045,
+      6.458,
+      -0.0
+     ],
+     "pos_gltf": [
+      0.045,
+      6.458,
+      0.0
+     ],
+     "color": "#D0A8FF",
+     "swatch": "purple_light",
+     "area": 11.55
+    },
+    {
+     "pos": [
+      1.796,
+      5.441,
+      -0.3
+     ],
+     "pos_gltf": [
+      -1.796,
+      5.441,
+      0.3
+     ],
+     "color": "#D0A8FF",
+     "swatch": "purple_light",
+     "area": 2.35
+    },
+    {
+     "pos": [
+      -1.809,
+      5.409,
+      0.347
+     ],
+     "pos_gltf": [
+      1.809,
+      5.409,
+      -0.347
+     ],
+     "color": "#D0A8FF",
+     "swatch": "purple_light",
+     "area": 2.05
+    }
+   ],
+   "colours_requested": [
+    "gold",
+    "marble",
+    "marble_shade",
+    "pink",
+    "purple",
+    "purple_light",
+    "yellow"
+   ],
+   "colours_present": [
+    {
+     "name": "marble",
+     "hex": "#FAF7F0",
+     "area_pct": 43.4
+    },
+    {
+     "name": "gold",
+     "hex": "#E8B83A",
+     "area_pct": 17.3
+    },
+    {
+     "name": "marble_shade",
+     "hex": "#DDD8CC",
+     "area_pct": 13.2
+    },
+    {
+     "name": "purple",
+     "hex": "#A060E8",
+     "area_pct": 13.1
+    },
+    {
+     "name": "purple_light",
+     "hex": "#D0A8FF",
+     "area_pct": 6.7
+    },
+    {
+     "name": "pink",
+     "hex": "#FF7EB8",
+     "area_pct": 3.8
+    },
+    {
+     "name": "yellow",
+     "hex": "#FFD23A",
+     "area_pct": 2.5
+    }
+   ],
+   "colours_missing": [],
+   "notes": "",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  },
+  {
+   "name": "ShopStall",
+   "file": "assets/upload/ShopStall.glb",
+   "kind": "prop",
+   "tris": 1824,
+   "tri_cap": 6000,
+   "tri_target": null,
+   "bounds_studs": [
+    10.229,
+    9.946,
+    8.659
+   ],
+   "target_studs": [
+    10,
+    10,
+    8
+   ],
+   "origin": "base_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "-Z under the measured importer convention (Roblox = (-x, z, y) of Blender). If Studio shows the counter at +Z, yaw the part 180 degrees",
+   "front_axis_blender": "-Y (counter front modelled facing Blender -Y)",
+   "collision": "Box",
+   "glow": [],
+   "colours_requested": [
+    "red",
+    "red_dark",
+    "rope",
+    "rope_dark",
+    "white",
+    "wood_dark",
+    "wood_light",
+    "wood_mid"
+   ],
+   "colours_present": [
+    {
+     "name": "wood_dark",
+     "hex": "#6E4424",
+     "area_pct": 28.6
+    },
+    {
+     "name": "wood_mid",
+     "hex": "#A06A3A",
+     "area_pct": 26.0
+    },
+    {
+     "name": "red",
+     "hex": "#E83A3A",
+     "area_pct": 16.1
+    },
+    {
+     "name": "white",
+     "hex": "#F4F4F0",
+     "area_pct": 16.1
+    },
+    {
+     "name": "wood_light",
+     "hex": "#C8915A",
+     "area_pct": 6.8
+    },
+    {
+     "name": "red_dark",
+     "hex": "#B02525",
+     "area_pct": 2.4
+    },
+    {
+     "name": "rope_dark",
+     "hex": "#A8854E",
+     "area_pct": 2.1
+    },
+    {
+     "name": "rope",
+     "hex": "#D9B77A",
+     "area_pct": 2.0
+    }
+   ],
+   "colours_missing": [],
+   "notes": "",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  },
+  {
+   "name": "MeadowTree",
+   "file": "assets/upload/MeadowTree.glb",
+   "kind": "tree",
+   "tris": 1976,
+   "tri_cap": 4000,
+   "tri_target": 2500,
+   "bounds_studs": [
+    11.202,
+    13.959,
+    10.651
+   ],
+   "target_studs": [
+    11,
+    14,
+    11
+   ],
+   "origin": "base_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "none (radial)",
+   "front_axis_blender": "none (radial)",
+   "collision": "Box is acceptable; a trunk-sized invisible box is kinder",
+   "glow": [],
+   "colours_requested": [
+    "leaf_dark",
+    "leaf_light",
+    "leaf_mid",
+    "wood_dark",
+    "wood_mid"
+   ],
+   "colours_present": [
+    {
+     "name": "leaf_mid",
+     "hex": "#5DB33A",
+     "area_pct": 37.4
+    },
+    {
+     "name": "leaf_dark",
+     "hex": "#3E8A2A",
+     "area_pct": 30.2
+    },
+    {
+     "name": "leaf_light",
+     "hex": "#8EDB52",
+     "area_pct": 26.7
+    },
+    {
+     "name": "wood_mid",
+     "hex": "#A06A3A",
+     "area_pct": 3.3
+    },
+    {
+     "name": "wood_dark",
+     "hex": "#6E4424",
+     "area_pct": 2.5
+    }
+   ],
+   "colours_missing": [],
+   "notes": "",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  },
+  {
+   "name": "CanyonRockArch",
+   "file": "assets/upload/CanyonRockArch.glb",
+   "kind": "landmark",
+   "tris": 622,
+   "tri_cap": 5000,
+   "tri_target": "3000-8000",
+   "bounds_studs": [
+    30.506,
+    21.605,
+    9.857
+   ],
+   "target_studs": [
+    30,
+    22,
+    10
+   ],
+   "origin": "base_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "opening faces +/-Z (camera sees through it)",
+   "front_axis_blender": "arch opening faces +/-Y",
+   "collision": "PreciseConvexDecomposition if anything passes under the span; Box fills the opening",
+   "glow": [],
+   "colours_requested": [
+    "canyon_tan",
+    "sandstone",
+    "sandstone_dark",
+    "sandstone_deep",
+    "sandstone_light"
+   ],
+   "colours_present": [
+    {
+     "name": "sandstone",
+     "hex": "#D67A45",
+     "area_pct": 39.7
+    },
+    {
+     "name": "sandstone_dark",
+     "hex": "#B85C33",
+     "area_pct": 28.8
+    },
+    {
+     "name": "sandstone_light",
+     "hex": "#E39A62",
+     "area_pct": 15.9
+    },
+    {
+     "name": "canyon_tan",
+     "hex": "#EBC08A",
+     "area_pct": 12.2
+    },
+    {
+     "name": "sandstone_deep",
+     "hex": "#8E4026",
+     "area_pct": 3.4
+    }
+   ],
+   "colours_missing": [],
+   "notes": "",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  },
+  {
+   "name": "GlacierCrystal",
+   "file": "assets/upload/GlacierCrystal.glb",
+   "kind": "rock",
+   "tris": 160,
+   "tri_cap": 4000,
+   "tri_target": 600,
+   "bounds_studs": [
+    8.925,
+    9.6,
+    7.544
+   ],
+   "target_studs": [
+    7,
+    10,
+    7
+   ],
+   "origin": "base_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "none",
+   "front_axis_blender": "none",
+   "collision": "Hull",
+   "glow": [],
+   "colours_requested": [
+    "glacier_rock",
+    "glacier_rock_dark",
+    "ice_light",
+    "ice_mid",
+    "ice_pale",
+    "snow"
+   ],
+   "colours_present": [
+    {
+     "name": "ice_pale",
+     "hex": "#DFF4FF",
+     "area_pct": 25.0
+    },
+    {
+     "name": "ice_mid",
+     "hex": "#7FCDF0",
+     "area_pct": 23.2
+    },
+    {
+     "name": "ice_light",
+     "hex": "#B4E6FA",
+     "area_pct": 22.7
+    },
+    {
+     "name": "glacier_rock_dark",
+     "hex": "#5C6A7E",
+     "area_pct": 11.0
+    },
+    {
+     "name": "snow",
+     "hex": "#FFFFFF",
+     "area_pct": 8.0
+    },
+    {
+     "name": "ice_deep",
+     "hex": "#4AA6DC",
+     "area_pct": 5.6
+    },
+    {
+     "name": "glacier_rock",
+     "hex": "#8796A8",
+     "area_pct": 4.6
+    }
+   ],
+   "colours_missing": [],
+   "notes": "",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  },
+  {
+   "name": "VolcanoBoulder",
+   "file": "assets/upload/VolcanoBoulder.glb",
+   "kind": "rock",
+   "tris": 410,
+   "tri_cap": 4000,
+   "tri_target": 600,
+   "bounds_studs": [
+    10.0,
+    8.22,
+    9.279
+   ],
+   "target_studs": [
+    9,
+    8,
+    8
+   ],
+   "origin": "base_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "none",
+   "front_axis_blender": "none",
+   "collision": "Hull",
+   "glow": [
+    {
+     "pos": [
+      1.044,
+      4.805,
+      1.798
+     ],
+     "pos_gltf": [
+      -1.044,
+      4.805,
+      -1.798
+     ],
+     "color": "#FF9A1F",
+     "swatch": "lava_orange",
+     "area": 129.94
+    },
+    {
+     "pos": [
+      -0.818,
+      1.553,
+      -0.332
+     ],
+     "pos_gltf": [
+      0.818,
+      1.553,
+      0.332
+     ],
+     "color": "#FF9A1F",
+     "swatch": "lava_orange",
+     "area": 123.29
+    },
+    {
+     "pos": [
+      0.385,
+      4.461,
+      -1.999
+     ],
+     "pos_gltf": [
+      -0.385,
+      4.461,
+      1.999
+     ],
+     "color": "#FF9A1F",
+     "swatch": "lava_orange",
+     "area": 95.14
+    },
+    {
+     "pos": [
+      -2.664,
+      4.658,
+      0.266
+     ],
+     "pos_gltf": [
+      2.664,
+      4.658,
+      -0.266
+     ],
+     "color": "#FF9A1F",
+     "swatch": "lava_orange",
+     "area": 86.43
+    }
+   ],
+   "colours_requested": [
+    "basalt",
+    "basalt_dark",
+    "basalt_light",
+    "lava_yellow"
+   ],
+   "colours_present": [
+    {
+     "name": "lava_orange",
+     "hex": "#FF9A1F",
+     "area_pct": 47.0
+    },
+    {
+     "name": "lava_yellow",
+     "hex": "#FFE45C",
+     "area_pct": 20.0
+    },
+    {
+     "name": "basalt",
+     "hex": "#3A3438",
+     "area_pct": 15.0
+    },
+    {
+     "name": "basalt_dark",
+     "hex": "#252126",
+     "area_pct": 9.6
+    },
+    {
+     "name": "basalt_light",
+     "hex": "#57505A",
+     "area_pct": 8.4
+    }
+   ],
+   "colours_missing": [],
+   "notes": "",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  },
+  {
+   "name": "SkyBalloon",
+   "file": "assets/upload/SkyBalloon.glb",
+   "kind": "prop",
+   "tris": 610,
+   "tri_cap": 5000,
+   "tri_target": null,
+   "bounds_studs": [
+    10.0,
+    16.5,
+    10.0
+   ],
+   "target_studs": [
+    10,
+    16,
+    10
+   ],
+   "origin": "base_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "none (radial)",
+   "front_axis_blender": "none (radial)",
+   "collision": "CanCollide=false (sky decor)",
+   "glow": [
+    {
+     "pos": [
+      -0.0,
+      5.127,
+      0.0
+     ],
+     "pos_gltf": [
+      0.0,
+      5.127,
+      -0.0
+     ],
+     "color": "#FFE45C",
+     "swatch": "lava_yellow",
+     "area": 1.69
+    }
+   ],
+   "colours_requested": [
+    "charcoal",
+    "gold",
+    "lava_orange",
+    "lava_yellow",
+    "red",
+    "rope_dark",
+    "steel_dark",
+    "white",
+    "wood_dark",
+    "wood_light",
+    "yellow"
+   ],
+   "colours_present": [
+    {
+     "name": "white",
+     "hex": "#F4F4F0",
+     "area_pct": 37.1
+    },
+    {
+     "name": "red",
+     "hex": "#E83A3A",
+     "area_pct": 18.6
+    },
+    {
+     "name": "yellow",
+     "hex": "#FFD23A",
+     "area_pct": 18.6
+    },
+    {
+     "name": "gold",
+     "hex": "#E8B83A",
+     "area_pct": 7.9
+    },
+    {
+     "name": "wood_dark",
+     "hex": "#6E4424",
+     "area_pct": 7.8
+    },
+    {
+     "name": "wood_light",
+     "hex": "#C8915A",
+     "area_pct": 6.3
+    },
+    {
+     "name": "rope_dark",
+     "hex": "#A8854E",
+     "area_pct": 2.0
+    },
+    {
+     "name": "charcoal",
+     "hex": "#33363B",
+     "area_pct": 0.7
+    },
+    {
+     "name": "steel_dark",
+     "hex": "#5A5F66",
+     "area_pct": 0.6
+    },
+    {
+     "name": "lava_yellow",
+     "hex": "#FFE45C",
+     "area_pct": 0.3
+    },
+    {
+     "name": "lava_orange",
+     "hex": "#FF9A1F",
+     "area_pct": 0.2
+    }
+   ],
+   "colours_missing": [],
+   "notes": "",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  },
+  {
+   "name": "FloatingIsland_Meadow",
+   "file": "assets/upload/FloatingIsland_Meadow.glb",
+   "kind": "cliff",
+   "tris": 576,
+   "tri_cap": 1500,
+   "tri_target": 1500,
+   "bounds_studs": [
+    30.0,
+    18.0,
+    40.0
+   ],
+   "target_studs": [
+    30,
+    18,
+    40
+   ],
+   "origin": "top_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "none (top footprint 30 X by 40 Z)",
+   "front_axis_blender": "none (top footprint 30 X by 40 Y)",
+   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
+   "glow": [],
+   "colours_requested": [
+    "earth",
+    "earth_dark",
+    "grass",
+    "grass_dark",
+    "steel_dark"
+   ],
+   "colours_present": [
+    {
+     "name": "grass",
+     "hex": "#6CCB3C",
+     "area_pct": 43.2
+    },
+    {
+     "name": "earth_dark",
+     "hex": "#4E331F",
+     "area_pct": 22.9
+    },
+    {
+     "name": "earth",
+     "hex": "#7A5232",
+     "area_pct": 20.0
+    },
+    {
+     "name": "grass_dark",
+     "hex": "#357A22",
+     "area_pct": 8.0
+    },
+    {
+     "name": "steel_dark",
+     "hex": "#5A5F66",
+     "area_pct": 5.9
+    }
+   ],
+   "colours_missing": [],
+   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail.",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  },
+  {
+   "name": "FloatingIsland_Canyon",
+   "file": "assets/upload/FloatingIsland_Canyon.glb",
+   "kind": "cliff",
+   "tris": 576,
+   "tri_cap": 1500,
+   "tri_target": 1500,
+   "bounds_studs": [
+    30.0,
+    18.0,
+    40.0
+   ],
+   "target_studs": [
+    30,
+    18,
+    40
+   ],
+   "origin": "top_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "none (top footprint 30 X by 40 Z)",
+   "front_axis_blender": "none (top footprint 30 X by 40 Y)",
+   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
+   "glow": [],
+   "colours_requested": [
+    "canyon_tan",
+    "sandstone",
+    "sandstone_dark",
+    "sandstone_deep",
+    "sandstone_light"
+   ],
+   "colours_present": [
+    {
+     "name": "canyon_tan",
+     "hex": "#EBC08A",
+     "area_pct": 43.2
+    },
+    {
+     "name": "sandstone",
+     "hex": "#D67A45",
+     "area_pct": 24.2
+    },
+    {
+     "name": "sandstone_dark",
+     "hex": "#B85C33",
+     "area_pct": 16.6
+    },
+    {
+     "name": "sandstone_light",
+     "hex": "#E39A62",
+     "area_pct": 13.4
+    },
+    {
+     "name": "sandstone_deep",
+     "hex": "#8E4026",
+     "area_pct": 2.5
+    }
+   ],
+   "colours_missing": [],
+   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail.",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  },
+  {
+   "name": "FloatingIsland_Glacier",
+   "file": "assets/upload/FloatingIsland_Glacier.glb",
+   "kind": "cliff",
+   "tris": 576,
+   "tri_cap": 1500,
+   "tri_target": 1500,
+   "bounds_studs": [
+    30.0,
+    18.0,
+    40.0
+   ],
+   "target_studs": [
+    30,
+    18,
+    40
+   ],
+   "origin": "top_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "none (top footprint 30 X by 40 Z)",
+   "front_axis_blender": "none (top footprint 30 X by 40 Y)",
+   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
+   "glow": [],
+   "colours_requested": [
+    "ice_dark",
+    "ice_deep",
+    "ice_light",
+    "ice_mid",
+    "snow"
+   ],
+   "colours_present": [
+    {
+     "name": "snow",
+     "hex": "#FFFFFF",
+     "area_pct": 51.1
+    },
+    {
+     "name": "ice_mid",
+     "hex": "#7FCDF0",
+     "area_pct": 18.4
+    },
+    {
+     "name": "ice_light",
+     "hex": "#B4E6FA",
+     "area_pct": 14.6
+    },
+    {
+     "name": "ice_deep",
+     "hex": "#4AA6DC",
+     "area_pct": 10.1
+    },
+    {
+     "name": "ice_dark",
+     "hex": "#2C76B8",
+     "area_pct": 5.8
+    }
+   ],
+   "colours_missing": [],
+   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail.",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  },
+  {
+   "name": "FloatingIsland_Volcano",
+   "file": "assets/upload/FloatingIsland_Volcano.glb",
+   "kind": "cliff",
+   "tris": 864,
+   "tri_cap": 1500,
+   "tri_target": 1500,
+   "bounds_studs": [
+    30.0,
+    18.0,
+    40.0
+   ],
+   "target_studs": [
+    30,
+    18,
+    40
+   ],
+   "origin": "top_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "none (top footprint 30 X by 40 Z)",
+   "front_axis_blender": "none (top footprint 30 X by 40 Y)",
+   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
+   "glow": [
+    {
+     "pos": [
+      -10.656,
+      -4.972,
+      11.92
+     ],
+     "pos_gltf": [
+      10.656,
+      -4.972,
+      -11.92
+     ],
+     "color": "#FF9A1F",
+     "swatch": "lava_orange",
+     "area": 79.15
+    },
+    {
+     "pos": [
+      11.273,
+      -4.064,
+      -12.352
+     ],
+     "pos_gltf": [
+      -11.273,
+      -4.064,
+      12.352
+     ],
+     "color": "#FF9A1F",
+     "swatch": "lava_orange",
+     "area": 64.29
+    },
+    {
+     "pos": [
+      7.864,
+      -5.105,
+      14.841
+     ],
+     "pos_gltf": [
+      -7.864,
+      -5.105,
+      -14.841
+     ],
+     "color": "#FF9A1F",
+     "swatch": "lava_orange",
+     "area": 36.6
+    },
+    {
+     "pos": [
+      -5.41,
+      -5.142,
+      -15.293
+     ],
+     "pos_gltf": [
+      5.41,
+      -5.142,
+      15.293
+     ],
+     "color": "#FF9A1F",
+     "swatch": "lava_orange",
+     "area": 33.44
+    }
+   ],
+   "colours_requested": [
+    "ash",
+    "basalt",
+    "basalt_dark",
+    "basalt_light",
+    "lava_orange",
+    "lava_red",
+    "lava_yellow"
+   ],
+   "colours_present": [
+    {
+     "name": "basalt_light",
+     "hex": "#57505A",
+     "area_pct": 39.3
+    },
+    {
+     "name": "basalt_dark",
+     "hex": "#252126",
+     "area_pct": 33.6
+    },
+    {
+     "name": "basalt",
+     "hex": "#3A3438",
+     "area_pct": 14.6
+    },
+    {
+     "name": "lava_orange",
+     "hex": "#FF9A1F",
+     "area_pct": 6.3
+    },
+    {
+     "name": "ash",
+     "hex": "#7A7278",
+     "area_pct": 3.9
+    },
+    {
+     "name": "lava_red",
+     "hex": "#F2541B",
+     "area_pct": 1.3
+    },
+    {
+     "name": "lava_yellow",
+     "hex": "#FFE45C",
+     "area_pct": 0.9
+    }
+   ],
+   "colours_missing": [],
+   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail.",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  },
+  {
+   "name": "FloatingIsland_Sky",
+   "file": "assets/upload/FloatingIsland_Sky.glb",
+   "kind": "cliff",
+   "tris": 1056,
+   "tri_cap": 1500,
+   "tri_target": 1500,
+   "bounds_studs": [
+    30.0,
+    18.0,
+    40.0
+   ],
+   "target_studs": [
+    30,
+    18,
+    40
+   ],
+   "origin": "top_centre",
+   "origin_error_studs": 0.0,
+   "front_axis_roblox": "none (top footprint 30 X by 40 Z)",
+   "front_axis_blender": "none (top footprint 30 X by 40 Y)",
+   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
+   "glow": [],
+   "colours_requested": [
+    "cloud",
+    "gold",
+    "marble",
+    "marble_shade",
+    "sky_blue",
+    "white"
+   ],
+   "colours_present": [
+    {
+     "name": "marble",
+     "hex": "#FAF7F0",
+     "area_pct": 42.7
+    },
+    {
+     "name": "marble_shade",
+     "hex": "#DDD8CC",
+     "area_pct": 24.1
+    },
+    {
+     "name": "sky_blue",
+     "hex": "#7EC8F5",
+     "area_pct": 11.0
+    },
+    {
+     "name": "white",
+     "hex": "#F4F4F0",
+     "area_pct": 9.4
+    },
+    {
+     "name": "cloud",
+     "hex": "#EAF2FA",
+     "area_pct": 8.1
+    },
+    {
+     "name": "gold",
+     "hex": "#E8B83A",
+     "area_pct": 4.7
+    }
+   ],
+   "colours_missing": [],
+   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail. Four cloud puffs ring the body at y~-6; stretched 4x they become longer cloud banks, which still reads.",
+   "model_id": null,
+   "mesh_id": null,
+   "texture_image_id": null
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{"comment": "Cute restyle 2026-12-17 (design/art_direction.md). Decks keep collision but are hidden; the rounded cake-island meshes become the visible walking surface. Applied by roblox-map/scripts/restyle_rbxmx.py after bake_mesh_ids.py.",
+ "rules": [
+  {"match": "^LobbyIsland$", "set": {"Transparency": 1, "Material": "SmoothPlastic", "CastShadow": false}},
+  {"match": "^Platform\\d+$", "set": {"Transparency": 1, "Material": "SmoothPlastic", "CastShadow": false}},
+  {"match": "^FarSide$", "set": {"Transparency": 1, "Material": "SmoothPlastic", "CastShadow": false}},
+  {"match": "^DeckIsland\\d+$", "move": [0, 6, 0]},
+  {"match": "^LobbyIsland1$", "size": [124, 24, 64], "pos": [0, -12, 0]},
+  {"match": "^LobbyIsland[23]$", "delete": true},
+  {"match": "^FarSideIsland1$", "size": [84, 18, 42], "pos": [22873.6, -9, 0]},
+  {"match": "^FarSideIsland2$", "delete": true}
+ ]}

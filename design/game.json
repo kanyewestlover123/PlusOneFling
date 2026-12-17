@@ -1,474 +1,551 @@
 {
- "title": "+1 Fling Power",
- "slug": "PlusOneFling",
- "pitch": "Every second you gain +1 Fling Power; hold to hook a ring, release to fling, and see how far across the endless Sky Canyon one throw can carry you.",
- "core_loop": [
-  "Power ticks up +1 per second (x training pad, x rebirths, x passes), even while standing still in the lobby",
-  "Walk off the lobby edge and swing the course in side view: HOLD to hook the nearest ring ahead, RELEASE to fling; release speed is multiplied by Fling Power",
-  "Every zone gate you fly past pays Wins; each zone ends in a gap only enough fling speed clears, so more power physically reaches further zones",
-  "Fall into the canyon and you respawn in the lobby keeping all your power; spend Wins on rebirths (bigger +1 rate, new training pads) and on ropes/trails, then fling again further"
- ],
- "win_condition": "Reach the Far Side landing past Zone 20 (the long-term goal of a save); short-term, beat your best distance and cross a new zone gate",
- "lose_condition": "None permanent. Falling below the kill plane ends the run and respawns you in the lobby with all Fling Power and Wins kept",
- "players": {
-  "min": 1,
-  "max": 12
- },
- "session_minutes": 15,
- "out_of_scope": [
-  "pets and eggs (the +1 multiplier comes from training pads, rebirths and passes instead)",
-  "paid random items / crates of any kind (avoids PolicyService and published-odds work; every cosmetic is bought directly)",
-  "the 10-minute race event (V1.1 - needs a round system on top of the loop)",
-  "global / friends leaderboards (in-server leaderstats only in V1)",
-  "trading, gifting, parties",
-  "a second world (World 1 = 20 zones only)",
-  "daily rewards, spin wheels, offline earnings, codes",
-  "pumping/air-control mechanics beyond hold and release (one button is the whole point)"
- ],
- "stages": {
-  "map": {
-   "spec": "design/map.json",
-   "status": "todo"
-  },
-  "meshes": {
-   "spec": "design/meshes.json",
-   "status": "todo"
-  },
-  "ui": {
-   "spec": "design/ui.json",
-   "status": "todo"
-  },
-  "animation": {
-   "spec": "design/animations.json",
-   "status": "todo"
-  },
-  "vfx": {
-   "spec": "design/vfx.json",
-   "status": "todo"
-  },
-  "sfx": {
-   "spec": "design/sfx.json",
-   "status": "todo"
-  }
- },
- "systems": [
-  {
-   "name": "DataService",
-   "side": "server",
-   "owns": "each player's saved profile (power, wins, rebirths, best distance, furthest zone, owned/equipped cosmetics, purchase receipts); session-locked load, autosave, save on leave and BindToClose"
-  },
-  {
-   "name": "PowerService",
-   "side": "server",
-   "owns": "Fling Power and the per-second gain rate; ticks every second on the server from rebirth, training-pad, VIP and pass multipliers"
-  },
-  {
-   "name": "CourseService",
-   "side": "server",
-   "owns": "each player's run state (in lobby / swinging / airborne), current hooked ring, max X reached this run, zone gates crossed this run; pays Wins per gate, records best distance, respawns on fall; validates every hook and every gate crossing"
-  },
-  {
-   "name": "RebirthService",
-   "side": "server",
-   "owns": "rebirth count and its cost; a rebirth spends Wins, resets Fling Power to 0 and raises the permanent power-gain multiplier and training-pad tier"
-  },
-  {
-   "name": "TrainingService",
-   "side": "server",
-   "owns": "which training pad each player stands on and whether their rebirth tier unlocks it (pad multiplier applies only while standing on it)"
-  },
-  {
-   "name": "ShopService",
-   "side": "server",
-   "owns": "the rope and trail catalogue, Wins purchases, and the equipped rope/trail replicated to everyone"
-  },
-  {
-   "name": "MonetizationService",
-   "side": "server",
-   "owns": "game-pass ownership (2x Power, 4x Power, 2x Wins, VIP, Auto-Swing, Rainbow Rope) and developer-product receipts (Power Boost, Zone Skip), with idempotent ProcessReceipt"
-  },
-  {
-   "name": "SwingController",
-   "side": "client",
-   "owns": "the one-button input (Input Action System: touch/mouse/Space/ButtonA), side-plane lock, the pendulum swing on the local character, release velocity from Fling Power, and Auto-Swing timing when owned"
-  },
-  {
-   "name": "CameraController",
-   "side": "client",
-   "owns": "the side-view scriptable camera that follows the character along the course and zooms out with speed"
-  },
-  {
-   "name": "HUDController",
-   "side": "client",
-   "owns": "every on-screen value: Fling Power and rate, Wins, distance and the Zone N to N+1 progress bar, zone-cross toast, hold hint, and the Shop / Rebirth / Store screens"
-  },
-  {
-   "name": "FlingMath",
-   "side": "shared",
-   "owns": "pure rules with headless specs: launch multiplier (power law), assisted swing step, hook/canHook, release velocity, simulated reach and gap widths, course layout, zone thresholds, Wins per gate, rebirth cost, compounding power-gain rate, number formatting"
-  }
- ],
- "config": {
-  "PowerPerSecondBase": 1,
-  "FlingMultiplierBase": 1,
-  "MaxLaunchSpeed": 1500,
-  "Gravity": 140,
-  "HookRangeStuds": 45,
-  "MinRopeLength": 8,
-  "SidePlaneZ": 0,
-  "KillPlaneY": -120,
-  "ZoneCount": 20,
-  "ZonePowerThresholdBase": 10,
-  "ZonePowerThresholdGrowth": 2.6,
-  "ZoneWinsBase": 5,
-  "ZoneWinsGrowth": 1.55,
-  "RebirthCostBase": 500,
-  "RebirthCostGrowth": 2.4,
-  "RebirthPowerGainBonus": 0.5,
-  "TrainingPadMultipliers": [
-   2,
-   5,
-   20,
-   100
+  "title": "+1 Fling Power",
+  "slug": "PlusOneFling",
+  "pitch": "Every second you gain +1 Fling Power; hold to hook a ring, release to fling, and see how far across the endless Sky Canyon one throw can carry you.",
+  "core_loop": [
+    "Power ticks up +1 per second (x training pad, x rebirths, x passes), even while standing still in the lobby",
+    "Walk off the lobby edge and swing the course in side view: HOLD to hook the nearest ring ahead, RELEASE to fling; release speed is multiplied by Fling Power",
+    "Every zone gate you fly past pays Wins; each zone ends in a gap only enough fling speed clears, so more power physically reaches further zones",
+    "Fall into the canyon and you respawn in the lobby keeping all your power; spend Wins on rebirths (bigger +1 rate, new training pads) and on ropes/trails, then fling again further"
   ],
-  "TrainingPadRebirthsRequired": [
-   0,
-   1,
-   3,
-   6
+  "win_condition": "Reach the Far Side landing past Zone 20 (the long-term goal of a save); short-term, beat your best distance and cross a new zone gate",
+  "lose_condition": "None permanent. Falling below the kill plane ends the run and respawns you in the lobby with all Fling Power and Wins kept",
+  "players": {
+    "min": 1,
+    "max": 12
+  },
+  "session_minutes": 15,
+  "out_of_scope": [
+    "pets and eggs (the +1 multiplier comes from training pads, rebirths and passes instead)",
+    "paid random items / crates of any kind (avoids PolicyService and published-odds work; every cosmetic is bought directly)",
+    "the 10-minute race event (V1.1 - needs a round system on top of the loop)",
+    "global / friends leaderboards (in-server leaderstats only in V1)",
+    "trading, gifting, parties",
+    "a second world (World 1 = 20 zones only)",
+    "daily rewards, spin wheels, offline earnings, codes",
+    "pumping/air-control mechanics beyond hold and release (one button is the whole point)"
   ],
-  "VipPadMultiplier": 10,
-  "VipPowerBonus": 0.5,
-  "PowerBoostMinutes": 15,
-  "PowerBoostMultiplier": 3,
-  "AutosaveSeconds": 60,
-  "HookRemoteRateLimitPerSecond": 10,
-  "PositionToleranceStuds": 12,
-  "MaxPlayers": 12,
-  "MultExponent": 0.1168,
-  "MultPowerRef": 1,
-  "SwingSpeedCap": 72,
-  "SwingAccel": 110,
-  "SwingMinSpeed": 18,
-  "SwingMaxThetaDeg": 88,
-  "GapFill": 0.9,
-  "RebirthBonusCompounds": true,
-  "_source": "src/shared/Config/GameConfig.luau is authoritative; these were set by lune/sim.luau in section 2"
- },
- "plan": {
-  "overview": "+1 Fling Power. Incremental (+1 stat) side-view swing platformer, World 1 = Sky Canyon with 20 zones. Roblox, mobile-first (one button) and PC/console. Ages 9+. 12 players per server.",
-  "pitch_and_usp": "Gain +1 Fling Power every second and fling yourself across a bottomless canyon with one button. USP vs Swing Tower / Rope Swing Obby: one-tap side-view controls instead of the 3D double-jump grapple players call hard to get used to. USP vs +1 Tongue Swing / +1 Spider Arm: the stat is launch power you see in every throw, and zones are gated physically by gaps only enough power clears.",
-  "core_concept": "0 min: spawn on the lobby island, a HOLD hint points at the first ring; first swing and first gate (Zone 1) inside 30 seconds. 5 min: a few hundred power, flinging through Zones 2-3, buying the first rope with Wins, standing on the x2 pad between runs. 30 min: first rebirth, x5 pad unlocked, a single throw now clears Zones 1-4 at once; chasing Zone 7-8. Tomorrow: rebirth ladder toward the x20 and x100 pads, Glacier and Volcano biomes, the Far Side.",
-  "player_experience": "Snappy and floaty at once: hooking clicks on instantly, the swing has weight, the release is a burst with a whoosh and speed lines, and big throws zoom the camera out so you feel the distance. The first win lands inside 30 seconds (Zone 1 gate + Wins pop). The power counter climbing every second is the steady drip; a throw that sails past several gates is the spike.",
-  "audience": "Casual and mid-core Roblox players 9-15 who play +1 / incremental and obby games, mostly on phones and tablets. AFK-tolerant (power grows while idle), with a leaderboard for the competitive ones.",
-  "market": "Looked at live on 2026-12-14 (design/research.md): Swing Tower 1,335 CCU / 173.7M visits (good: rope skins, tower fall-back tension; bad: 74% likes, 4 cheap passes). +1 Tongue Swing 1,167 CCU (good: deep multiplier-pass ladder 2X-256X, trails; bad: 75% likes). +1 Spider Arm 976 CCU, 98% likes (good: grip-drain tension, 13 stages; 20 passes). Grapple Cart Obby 1,059 / Webbed! 941 (co-op). Plain grapple obbies (Grappling Hook Obby 7 CCU / 46%, Grappler Swing 109 / 55%) decayed. Nobody ships one-tap side-view swinging.",
-  "mechanics": "Movement: normal walking in the lobby; on the course the character is locked to the side plane (Z = 0). One button: HOLD hooks the nearest ring ahead within range (rope length = distance at hook), the character swings as a pendulum under gravity; RELEASE launches at swing velocity x FlingMultiplier(power). Airborne you can re-hook any ring in range. Landing platforms at each zone gate let you stop. Fall below the kill plane = respawn in lobby. Economy: Fling Power (ticks +rate/s), Wins (paid per gate crossed). Rebirth spends Wins. Training pads multiply the rate while stood on. No combat.",
-  "progression": "Short: next zone gate, next best distance, next rope/trail. Medium: next rebirth (cost 250 x 2.5^n Wins), each one +50% permanent power gain and unlocking the next training pad (x2 free, x5 at R1, x20 at R3, x100 at R6). Long: biome by biome to Zone 20 and the Far Side.",
-  "content": "1 lobby island (spawn, 4 training pads + VIP pad, rebirth altar, shop stall, store sign). 20 zones in 5 biomes of 4 zones: Meadow (1-4), Canyon (5-8), Glacier (9-12), Volcano (13-16), Stratosphere (17-20); each zone = a run of hook rings, a zone gate arch with its number, a landing platform, then a gap. Far Side landing after Zone 20. Hook rings (one mesh, biome tint). Collectibles: none besides Wins. Cosmetics: 4 ropes and 4 trails for Wins, plus a pass-only Rainbow Rope. NPCs/enemies: none.",
-  "world": "Lobby island: hub, safe, all systems; always unlocked. Meadow Z1-4: teach the swing, rings close and low, small gaps. Canyon Z5-8: red rock arches, rings spaced wider, first gaps that need a real fling. Glacier Z9-12: ice crystals, longer chains, higher rings. Volcano Z13-16: dark rock and lava glow below, big gaps. Stratosphere Z17-20: clouds and balloons, huge gaps, the Far Side beyond. Each zone is unlocked physically: its gap needs the zone's power threshold (10 x 3^(n-1)) worth of launch speed.",
-  "story": "Kept tiny: the Sky Canyon has no bottom and nobody has reached the Far Side. Train your fling, cross it. Told by the lobby sign and the zone gate names only.",
-  "ui_ux": "HUD (always): top-centre Zone N > N+1 progress bar and distance; left Fling Power with +rate/s and multiplier, Wins below; right column buttons Shop, Rebirth, Store. Hold hint (first runs only). Zone-cross toast (+Wins). Shop screen (Ropes / Trails tabs, buy/equip). Rebirth screen (cost, current and next multiplier, confirm). Store screen (passes and products). The common action (swing) is zero clicks: hold anywhere not on a button. Opening any screen is one tap; buying is two (select, confirm).",
-  "tutorial": "Beat 1 (0-10 s): spawn facing the course, arrow + 'Walk to the edge'. Beat 2: at the edge a pulsing 'HOLD' hint over the first ring; holding hooks it. Beat 3: 'RELEASE to fling' appears at the bottom of the arc. Beat 4: crossing the Zone 1 gate pops +Wins and the toast explains Wins. Beat 5: after the first fall, the respawn shows 'Your power is growing every second - stand on a training pad' with an arrow to the x2 pad. Beat 6 (~3 min): first affordable rope highlights the Shop button. Hints never repeat once done (saved flag).",
-  "art_direction": "Bright stylised toy look, low-poly with flat painted colour and soft gradients, readable from a side camera at phone size. Sky is the dominant read: a vertical gradient per biome. Every interactive thing has a rim of saturated colour against the sky: hook rings glow, gates carry big numbers. Props are real meshes (roblox-3d-model, made in Blender), never primitive stacks; platforms and terrain from the map stage. Rope is a Beam with the equipped rope texture. Must not resemble the reference mobile game: no mascot, not its colour scheme, not its UI frames.",
-  "audio": "Music: lobby = light upbeat loop; course = faster loop. SFX roles: hook_attach, rope_creak (loop while hooked), release_whoosh, wind_air (loop, volume by speed), land_thud, zone_cross, wins_gain, rebirth, ui_click, purchase, fall_whoosh, power_tick (subtle, throttled).",
-  "technical_architecture": "Rojo + Wally + Knit scaffold (roblox-code skill), --!strict Luau, pure rules in Shared/Core with lune specs. Roblox services: DataStoreService (profile, UserId keys), MarketplaceService (passes, ProcessReceipt), Players leaderstats, CollectionService (rings, gates, pads tagged), Input Action System for the one button, PreferredInput for prompts, TweenService for UI. Own systems: listed in systems[]. Character physics: client owns its character (default network ownership), swing applied with constraints/velocity on the HumanoidRootPart; Humanoid kept for the avatar and lobby walking. Check get_best_practices at the start of section 2.",
-  "data_saving": "Persist per UserId key: power, wins, rebirths, bestDistance, furthestZone, owned ropes/trails, equipped, tutorial flags, processed receipt ids. Session-locked load with retries and backoff; autosave every 60 s, on leave and in BindToClose. If the load fails after retries the player is kicked with a 'try again' message rather than given a blank profile that would overwrite the real one. Schema version field for migrations.",
-  "security": "Server owns power, wins, rebirths, cosmetics and receipts; the client only sends intents (hook ring id, release, buy item, rebirth). Hook: ring must exist and be within HookRange + tolerance of the server-side HRP position, rate-limited. Gate crossing: credited by the server from HRP position samples, never by a client call; a crossing is rejected if the X jump between samples exceeds what MaxLaunchSpeed x multiplier allows (teleport check). Purchases validated by price and ownership server-side. Remotes typed and rate-limited.",
-  "multiplayer": "12 per server, all on the same course; player-player collisions off (CollisionGroup) so nobody blocks a swing; other players' ropes and trails replicate. Leaving: profile saved, rope/trail cleaned up, leaderstats row removed. Joining mid-run needs nothing: runs are per player.",
-  "monetisation": "Game passes (prices from the competitor ladder): 2x Power 49, 4x Power 129 (stacks with 2x), 2x Wins 99, VIP 199 (+50% power gain, VIP chat tag, VIP training pad x10), Auto-Swing 149 (hooks and releases at the optimal angle for you), Rainbow Rope 79. Developer products: Power Boost (3x for 15 min) 29, Zone Skip (respawn at your furthest zone gate once) 49. No paid random items.",
-  "economy": "Fling Power: enters at rate/s = PowerPerSecondBase x (1 + 0.5 x rebirths) x pad x passes x boost; leaves only by rebirth (reset to 0). Wins: enter per zone gate crossed per run (5 x 1.6^(n-1)), x2 with the pass; leave by rebirths (250 x 2.5^n) and Win-priced ropes/trails. Robux: passes and products only.",
-  "retention": "The rebirth ladder (each rebirth visibly multiplies throw distance and unlocks a better training pad), a long road to Zone 20 across five biomes, best-distance leaderboard in server, cosmetics to collect. Power growing while idle makes sessions AFK-friendly, which +1 players expect.",
-  "social": "In-server leaderstats: Fling Power, Wins, Best Distance. Everyone flings on the same course, so big throws are seen by others. Friends, trading and global boards declined for V1 (see out_of_scope)."
- },
- "asset_plan": [
-  {
-   "entity": "Player (own avatar)",
-   "needs": [
-    {
-     "stage": "animation",
-     "name": "Hang",
-     "why": "while hooked the arms must reach up to the rope, not hang at the sides"
+  "stages": {
+    "map": {
+      "spec": "design/map.json",
+      "status": "done",
+      "artifacts": [
+        "work/map/report.json",
+        "assets/map/World_baked.rbxmx",
+        "src/server/World/WorldBuilder.luau"
+      ],
+      "note": "Prover PASS (work/map/report.json). 20 zones, 5 biomes, Far Side; 480 dressing MeshParts baked into assets/map/World_baked.rbxmx; WorldBuilder builds lobby pads, stations, 20 gates, 80 hook rings from mesh templates; deck check 0 mismatches in play."
     },
-    {
-     "stage": "animation",
-     "name": "FlingTumble",
-     "why": "the airborne flight after release needs a tucked spin so a big throw reads as a launch"
+    "meshes": {
+      "spec": "design/meshes.json",
+      "status": "done",
+      "artifacts": [
+        "assets/meshes/manifest.json",
+        "assets/meshes/mesh_ids.json",
+        "assets/meshes/Props.rbxmx"
+      ],
+      "note": "15 meshes uploaded through Studio Import 3D (no API key); ids in mesh_ids.json, one painted palette texture; sizes match the manifest 1:1; used by World_baked.rbxmx and ServerStorage.Props."
     },
-    {
-     "stage": "animation",
-     "name": "Land",
-     "why": "touching down on a zone platform needs a crouch-absorb or the stop is a jolt"
+    "ui": {
+      "spec": "design/ui.json",
+      "status": "done",
+      "artifacts": [
+        "assets/ui/mockup.png",
+        "src/gui",
+        "design/ui_contract.json",
+        "src/shared/Config/UiIcons.luau"
+      ],
+      "note": "6 ScreenGuis (HUD, HoldHint, ZoneToast, Shop, Rebirth, Store); 25 icons uploaded via Import 3D; verify_ui 12/0, verify_labels 21/21, icon wiring all; every screen opened and driven in play."
     },
-    {
-     "stage": "animation",
-     "name": "ZoneCheer",
-     "why": "upper-body fist pump when a gate is crossed sells the reward"
+    "animation": {
+      "spec": "design/animations.json",
+      "status": "done",
+      "artifacts": [
+        "design/anim",
+        "src/shared/Anim/Clips.luau",
+        "src/shared/Anim/AnimBuild.luau",
+        "src/shared/Config/AnimIds.luau",
+        "src/client/Controllers/FeedbackController.luau"
+      ],
+      "note": "5 R15 clips (Hang, FlingTumble, Land, ZoneCheer, TrainIdle) authored as JSON and built in-engine by AnimBuild; r15_clip.py verifier 17/17 PASS; pose strip read side-on; every clip seen playing on the live character in play. Ids are session-local (RegisterKeyframeSequence) until the section 6 upload fills AnimIds."
     },
-    {
-     "stage": "animation",
-     "name": "TrainIdle",
-     "why": "standing on a training pad needs a visible workout (upper body only, Action priority) so the pad reads as doing something"
+    "vfx": {
+      "spec": "design/vfx.json",
+      "status": "done",
+      "artifacts": [
+        "src/shared/Vfx.luau",
+        "src/shared/Config/VfxTex.luau",
+        "assets/vfx/tex",
+        "work/import/fling_vfx.glb"
+      ],
+      "note": "Shared.Vfx: hookSpark, releaseBurst, landDust, confetti, rebirthNova, ringGlow, speedLines, aura, trail, ropeStyle, biomes - every one seen firing at the right place in play. 21 custom textures generated and packed; upload via Import 3D blocked (screen grant unanswered), so VfxTex falls back to built-in textures; external debt."
     },
-    {
-     "stage": "vfx",
-     "name": "ReleaseBurst",
-     "why": "the release is the core verb and needs a burst at the hand"
-    },
-    {
-     "stage": "vfx",
-     "name": "SpeedLines",
-     "why": "fast flight must read as fast from a side camera"
-    },
-    {
-     "stage": "sfx",
-     "name": "release_whoosh",
-     "why": "the release needs a sound"
-    },
-    {
-     "stage": "sfx",
-     "name": "wind_air",
-     "why": "airborne loop that rises with speed"
-    },
-    {
-     "stage": "sfx",
-     "name": "land_thud",
-     "why": "landing needs weight"
-    },
-    {
-     "stage": "sfx",
-     "name": "fall_whoosh",
-     "why": "falling into the canyon is the run ending and must be heard"
+    "sfx": {
+      "spec": "design/sfx.json",
+      "status": "done",
+      "artifacts": [
+        "design/sfx.json",
+        "src/shared/Config/SoundBank.luau",
+        "src/shared/Sfx.luau",
+        "work/sfx/report.txt"
+      ],
+      "note": "14/14 roles picked from the Creator Store and measured in Studio (IsLoaded + TimeLength); every role seen playing at its trigger in play (not heard - nothing here can hear).",
+      "muted": "2026-12-16, user decision mid-section 5: 'remove sound from the game for now'. GameConfig.SoundEnabled = false; the bank and ids stay. Set it back to true and drop this field to restore sound."
     }
-   ]
   },
-  {
-   "entity": "Rope",
-   "needs": [
+  "systems": [
     {
-     "stage": "ui",
-     "name": "RopeIcons",
-     "why": "each of the 4 Win ropes and the Rainbow Rope needs a shop icon"
+      "name": "DataService",
+      "side": "server",
+      "owns": "each player's saved profile (power, wins, rebirths, best distance, furthest zone, owned/equipped cosmetics, purchase receipts); session-locked load, autosave, save on leave and BindToClose"
     },
     {
-     "stage": "sfx",
-     "name": "rope_creak",
-     "why": "loop while hooked so the swing has tension"
+      "name": "PowerService",
+      "side": "server",
+      "owns": "Fling Power and the per-second gain rate; ticks every second on the server from rebirth, training-pad, VIP and pass multipliers"
     },
     {
-     "stage": "vfx",
-     "name": "RopeTextures",
-     "why": "the rope is a Beam; each rope skin is a texture on it"
+      "name": "CourseService",
+      "side": "server",
+      "owns": "each player's run state (in lobby / swinging / airborne), current hooked ring, max X reached this run, zone gates crossed this run; pays Wins per gate, records best distance, respawns on fall; validates every hook and every gate crossing"
+    },
+    {
+      "name": "RebirthService",
+      "side": "server",
+      "owns": "rebirth count and its cost; a rebirth spends Wins, resets Fling Power to 0 and raises the permanent power-gain multiplier and training-pad tier"
+    },
+    {
+      "name": "TrainingService",
+      "side": "server",
+      "owns": "which training pad each player stands on and whether their rebirth tier unlocks it (pad multiplier applies only while standing on it)"
+    },
+    {
+      "name": "ShopService",
+      "side": "server",
+      "owns": "the rope and trail catalogue, Wins purchases, and the equipped rope/trail replicated to everyone"
+    },
+    {
+      "name": "MonetizationService",
+      "side": "server",
+      "owns": "game-pass ownership (2x Power, 4x Power, 2x Wins, VIP, Auto-Swing, Rainbow Rope) and developer-product receipts (Power Boost, Zone Skip), with idempotent ProcessReceipt"
+    },
+    {
+      "name": "SwingController",
+      "side": "client",
+      "owns": "the one-button input (Input Action System: touch/mouse/Space/ButtonA), side-plane lock, the pendulum swing on the local character, release velocity from Fling Power, and Auto-Swing timing when owned"
+    },
+    {
+      "name": "CameraController",
+      "side": "client",
+      "owns": "the side-view scriptable camera that follows the character along the course and zooms out with speed"
+    },
+    {
+      "name": "HUDController",
+      "side": "client",
+      "owns": "every on-screen value: Fling Power and rate, Wins, distance and the Zone N to N+1 progress bar, zone-cross toast, hold hint, and the Shop / Rebirth / Store screens"
+    },
+    {
+      "name": "FlingMath",
+      "side": "shared",
+      "owns": "pure rules with headless specs: launch multiplier (power law), assisted swing step, hook/canHook, release velocity, simulated reach and gap widths, course layout, zone thresholds, Wins per gate, rebirth cost, compounding power-gain rate, number formatting"
     }
-   ]
+  ],
+  "config": {
+    "PowerPerSecondBase": 1,
+    "FlingMultiplierBase": 1,
+    "MaxLaunchSpeed": 1500,
+    "Gravity": 140,
+    "HookRangeStuds": 45,
+    "MinRopeLength": 8,
+    "SidePlaneZ": 0,
+    "KillPlaneY": -120,
+    "ZoneCount": 20,
+    "ZonePowerThresholdBase": 10,
+    "ZonePowerThresholdGrowth": 2.6,
+    "ZoneWinsBase": 5,
+    "ZoneWinsGrowth": 1.55,
+    "RebirthCostBase": 500,
+    "RebirthCostGrowth": 2.4,
+    "RebirthPowerGainBonus": 0.5,
+    "TrainingPadMultipliers": [
+      2,
+      5,
+      20,
+      100
+    ],
+    "TrainingPadRebirthsRequired": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "VipPadMultiplier": 10,
+    "VipPowerBonus": 0.5,
+    "PowerBoostMinutes": 15,
+    "PowerBoostMultiplier": 3,
+    "AutosaveSeconds": 60,
+    "HookRemoteRateLimitPerSecond": 10,
+    "PositionToleranceStuds": 12,
+    "MaxPlayers": 12,
+    "MultExponent": 0.1168,
+    "MultPowerRef": 1,
+    "SwingSpeedCap": 72,
+    "SwingAccel": 110,
+    "SwingMinSpeed": 18,
+    "SwingMaxThetaDeg": 88,
+    "GapFill": 0.9,
+    "RebirthBonusCompounds": true,
+    "_source": "src/shared/Config/GameConfig.luau is authoritative; these were set by lune/sim.luau in section 2"
   },
-  {
-   "entity": "Trail",
-   "needs": [
-    {
-     "stage": "vfx",
-     "name": "TrailSet",
-     "why": "4 Win trails behind the flying character are the main cosmetic"
-    },
-    {
-     "stage": "ui",
-     "name": "TrailIcons",
-     "why": "each trail needs a shop icon"
-    }
-   ]
+  "plan": {
+    "overview": "+1 Fling Power. Incremental (+1 stat) side-view swing platformer, World 1 = Sky Canyon with 20 zones. Roblox, mobile-first (one button) and PC/console. Ages 9+. 12 players per server.",
+    "pitch_and_usp": "Gain +1 Fling Power every second and fling yourself across a bottomless canyon with one button. USP vs Swing Tower / Rope Swing Obby: one-tap side-view controls instead of the 3D double-jump grapple players call hard to get used to. USP vs +1 Tongue Swing / +1 Spider Arm: the stat is launch power you see in every throw, and zones are gated physically by gaps only enough power clears.",
+    "core_concept": "0 min: spawn on the lobby island, a HOLD hint points at the first ring; first swing and first gate (Zone 1) inside 30 seconds. 5 min: a few hundred power, flinging through Zones 2-3, buying the first rope with Wins, standing on the x2 pad between runs. 30 min: first rebirth, x5 pad unlocked, a single throw now clears Zones 1-4 at once; chasing Zone 7-8. Tomorrow: rebirth ladder toward the x20 and x100 pads, Glacier and Volcano biomes, the Far Side.",
+    "player_experience": "Snappy and floaty at once: hooking clicks on instantly, the swing has weight, the release is a burst with a whoosh and speed lines, and big throws zoom the camera out so you feel the distance. The first win lands inside 30 seconds (Zone 1 gate + Wins pop). The power counter climbing every second is the steady drip; a throw that sails past several gates is the spike.",
+    "audience": "Casual and mid-core Roblox players 9-15 who play +1 / incremental and obby games, mostly on phones and tablets. AFK-tolerant (power grows while idle), with a leaderboard for the competitive ones.",
+    "market": "Looked at live on 2026-12-14 (design/research.md): Swing Tower 1,335 CCU / 173.7M visits (good: rope skins, tower fall-back tension; bad: 74% likes, 4 cheap passes). +1 Tongue Swing 1,167 CCU (good: deep multiplier-pass ladder 2X-256X, trails; bad: 75% likes). +1 Spider Arm 976 CCU, 98% likes (good: grip-drain tension, 13 stages; 20 passes). Grapple Cart Obby 1,059 / Webbed! 941 (co-op). Plain grapple obbies (Grappling Hook Obby 7 CCU / 46%, Grappler Swing 109 / 55%) decayed. Nobody ships one-tap side-view swinging.",
+    "mechanics": "Movement: normal walking in the lobby; on the course the character is locked to the side plane (Z = 0). One button: HOLD hooks the nearest ring ahead within range (rope length = distance at hook), the character swings as a pendulum under gravity; RELEASE launches at swing velocity x FlingMultiplier(power). Airborne you can re-hook any ring in range. Landing platforms at each zone gate let you stop. Fall below the kill plane = respawn in lobby. Economy: Fling Power (ticks +rate/s), Wins (paid per gate crossed). Rebirth spends Wins. Training pads multiply the rate while stood on. No combat.",
+    "progression": "Short: next zone gate, next best distance, next rope/trail. Medium: next rebirth (cost 250 x 2.5^n Wins), each one +50% permanent power gain and unlocking the next training pad (x2 free, x5 at R1, x20 at R3, x100 at R6). Long: biome by biome to Zone 20 and the Far Side.",
+    "content": "1 lobby island (spawn, 4 training pads + VIP pad, rebirth altar, shop stall, store sign). 20 zones in 5 biomes of 4 zones: Meadow (1-4), Canyon (5-8), Glacier (9-12), Volcano (13-16), Stratosphere (17-20); each zone = a run of hook rings, a zone gate arch with its number, a landing platform, then a gap. Far Side landing after Zone 20. Hook rings (one mesh, biome tint). Collectibles: none besides Wins. Cosmetics: 4 ropes and 4 trails for Wins, plus a pass-only Rainbow Rope. NPCs/enemies: none.",
+    "world": "Lobby island: hub, safe, all systems; always unlocked. Meadow Z1-4: teach the swing, rings close and low, small gaps. Canyon Z5-8: red rock arches, rings spaced wider, first gaps that need a real fling. Glacier Z9-12: ice crystals, longer chains, higher rings. Volcano Z13-16: dark rock and lava glow below, big gaps. Stratosphere Z17-20: clouds and balloons, huge gaps, the Far Side beyond. Each zone is unlocked physically: its gap needs the zone's power threshold (10 x 3^(n-1)) worth of launch speed.",
+    "story": "Kept tiny: the Sky Canyon has no bottom and nobody has reached the Far Side. Train your fling, cross it. Told by the lobby sign and the zone gate names only.",
+    "ui_ux": "HUD (always): top-centre Zone N > N+1 progress bar and distance; left Fling Power with +rate/s and multiplier, Wins below; right column buttons Shop, Rebirth, Store. Hold hint (first runs only). Zone-cross toast (+Wins). Shop screen (Ropes / Trails tabs, buy/equip). Rebirth screen (cost, current and next multiplier, confirm). Store screen (passes and products). The common action (swing) is zero clicks: hold anywhere not on a button. Opening any screen is one tap; buying is two (select, confirm).",
+    "tutorial": "Beat 1 (0-10 s): spawn facing the course, arrow + 'Walk to the edge'. Beat 2: at the edge a pulsing 'HOLD' hint over the first ring; holding hooks it. Beat 3: 'RELEASE to fling' appears at the bottom of the arc. Beat 4: crossing the Zone 1 gate pops +Wins and the toast explains Wins. Beat 5: after the first fall, the respawn shows 'Your power is growing every second - stand on a training pad' with an arrow to the x2 pad. Beat 6 (~3 min): first affordable rope highlights the Shop button. Hints never repeat once done (saved flag).",
+    "art_direction": "Bright stylised toy look, low-poly with flat painted colour and soft gradients, readable from a side camera at phone size. Sky is the dominant read: a vertical gradient per biome. Every interactive thing has a rim of saturated colour against the sky: hook rings glow, gates carry big numbers. Props are real meshes (roblox-3d-model, made in Blender), never primitive stacks; platforms and terrain from the map stage. Rope is a Beam with the equipped rope texture. Must not resemble the reference mobile game: no mascot, not its colour scheme, not its UI frames.",
+    "audio": "Music: lobby = light upbeat loop; course = faster loop. SFX roles: hook_attach, rope_creak (loop while hooked), release_whoosh, wind_air (loop, volume by speed), land_thud, zone_cross, wins_gain, rebirth, ui_click, purchase, fall_whoosh, power_tick (subtle, throttled).",
+    "technical_architecture": "Rojo + Wally + Knit scaffold (roblox-code skill), --!strict Luau, pure rules in Shared/Core with lune specs. Roblox services: DataStoreService (profile, UserId keys), MarketplaceService (passes, ProcessReceipt), Players leaderstats, CollectionService (rings, gates, pads tagged), Input Action System for the one button, PreferredInput for prompts, TweenService for UI. Own systems: listed in systems[]. Character physics: client owns its character (default network ownership), swing applied with constraints/velocity on the HumanoidRootPart; Humanoid kept for the avatar and lobby walking. Check get_best_practices at the start of section 2.",
+    "data_saving": "Persist per UserId key: power, wins, rebirths, bestDistance, furthestZone, owned ropes/trails, equipped, tutorial flags, processed receipt ids. Session-locked load with retries and backoff; autosave every 60 s, on leave and in BindToClose. If the load fails after retries the player is kicked with a 'try again' message rather than given a blank profile that would overwrite the real one. Schema version field for migrations.",
+    "security": "Server owns power, wins, rebirths, cosmetics and receipts; the client only sends intents (hook ring id, release, buy item, rebirth). Hook: ring must exist and be within HookRange + tolerance of the server-side HRP position, rate-limited. Gate crossing: credited by the server from HRP position samples, never by a client call; a crossing is rejected if the X jump between samples exceeds what MaxLaunchSpeed x multiplier allows (teleport check). Purchases validated by price and ownership server-side. Remotes typed and rate-limited.",
+    "multiplayer": "12 per server, all on the same course; player-player collisions off (CollisionGroup) so nobody blocks a swing; other players' ropes and trails replicate. Leaving: profile saved, rope/trail cleaned up, leaderstats row removed. Joining mid-run needs nothing: runs are per player.",
+    "monetisation": "Game passes (prices from the competitor ladder): 2x Power 49, 4x Power 129 (stacks with 2x), 2x Wins 99, VIP 199 (+50% power gain, VIP chat tag, VIP training pad x10), Auto-Swing 149 (hooks and releases at the optimal angle for you), Rainbow Rope 79. Developer products: Power Boost (3x for 15 min) 29, Zone Skip (respawn at your furthest zone gate once) 49. No paid random items.",
+    "economy": "Fling Power: enters at rate/s = PowerPerSecondBase x (1 + 0.5 x rebirths) x pad x passes x boost; leaves only by rebirth (reset to 0). Wins: enter per zone gate crossed per run (5 x 1.6^(n-1)), x2 with the pass; leave by rebirths (250 x 2.5^n) and Win-priced ropes/trails. Robux: passes and products only.",
+    "retention": "The rebirth ladder (each rebirth visibly multiplies throw distance and unlocks a better training pad), a long road to Zone 20 across five biomes, best-distance leaderboard in server, cosmetics to collect. Power growing while idle makes sessions AFK-friendly, which +1 players expect.",
+    "social": "In-server leaderstats: Fling Power, Wins, Best Distance. Everyone flings on the same course, so big throws are seen by others. Friends, trading and global boards declined for V1 (see out_of_scope)."
   },
-  {
-   "entity": "Hook ring",
-   "needs": [
+  "asset_plan": [
     {
-     "stage": "meshes",
-     "name": "HookRing",
-     "why": "the thing you grab, on screen every second; must read instantly against the sky"
+      "entity": "Player (own avatar)",
+      "needs": [
+        {
+          "stage": "animation",
+          "name": "Hang",
+          "why": "while hooked the arms must reach up to the rope, not hang at the sides"
+        },
+        {
+          "stage": "animation",
+          "name": "FlingTumble",
+          "why": "the airborne flight after release needs a tucked spin so a big throw reads as a launch"
+        },
+        {
+          "stage": "animation",
+          "name": "Land",
+          "why": "touching down on a zone platform needs a crouch-absorb or the stop is a jolt"
+        },
+        {
+          "stage": "animation",
+          "name": "ZoneCheer",
+          "why": "upper-body fist pump when a gate is crossed sells the reward"
+        },
+        {
+          "stage": "animation",
+          "name": "TrainIdle",
+          "why": "standing on a training pad needs a visible workout (upper body only, Action priority) so the pad reads as doing something"
+        },
+        {
+          "stage": "vfx",
+          "name": "ReleaseBurst",
+          "why": "the release is the core verb and needs a burst at the hand"
+        },
+        {
+          "stage": "vfx",
+          "name": "SpeedLines",
+          "why": "fast flight must read as fast from a side camera"
+        },
+        {
+          "stage": "sfx",
+          "name": "release_whoosh",
+          "why": "the release needs a sound"
+        },
+        {
+          "stage": "sfx",
+          "name": "wind_air",
+          "why": "airborne loop that rises with speed"
+        },
+        {
+          "stage": "sfx",
+          "name": "land_thud",
+          "why": "landing needs weight"
+        },
+        {
+          "stage": "sfx",
+          "name": "fall_whoosh",
+          "why": "falling into the canyon is the run ending and must be heard"
+        }
+      ]
     },
     {
-     "stage": "vfx",
-     "name": "HookSpark",
-     "why": "a spark on the ring the instant it is hooked confirms the input"
+      "entity": "Rope",
+      "needs": [
+        {
+          "stage": "ui",
+          "name": "icon_RopeIcon_basic",
+          "why": "shop icon for the basic rope"
+        },
+        {
+          "stage": "ui",
+          "name": "icon_RopeIcon_jungle",
+          "why": "shop icon for the jungle rope"
+        },
+        {
+          "stage": "ui",
+          "name": "icon_RopeIcon_gold",
+          "why": "shop icon for the gold rope"
+        },
+        {
+          "stage": "ui",
+          "name": "icon_RopeIcon_neon",
+          "why": "shop icon for the neon rope"
+        },
+        {
+          "stage": "ui",
+          "name": "icon_RopeIcon_rainbow",
+          "why": "shop icon for the rainbow rope"
+        },
+        {
+          "stage": "sfx",
+          "name": "rope_creak",
+          "why": "loop while hooked so the swing has tension"
+        },
+        {
+          "stage": "vfx",
+          "name": "RopeTextures",
+          "why": "the rope is a Beam; each rope skin is a texture on it"
+        }
+      ]
     },
     {
-     "stage": "vfx",
-     "name": "RingGlow",
-     "why": "the in-range ring must glow so the player knows what HOLD will grab"
+      "entity": "Trail",
+      "needs": [
+        {
+          "stage": "vfx",
+          "name": "TrailSet",
+          "why": "4 Win trails behind the flying character are the main cosmetic"
+        },
+        {
+          "stage": "ui",
+          "name": "icon_TrailIcon_none",
+          "why": "shop icon for the none trail"
+        },
+        {
+          "stage": "ui",
+          "name": "icon_TrailIcon_cloud",
+          "why": "shop icon for the cloud trail"
+        },
+        {
+          "stage": "ui",
+          "name": "icon_TrailIcon_flame",
+          "why": "shop icon for the flame trail"
+        },
+        {
+          "stage": "ui",
+          "name": "icon_TrailIcon_star",
+          "why": "shop icon for the star trail"
+        }
+      ]
     },
     {
-     "stage": "sfx",
-     "name": "hook_attach",
-     "why": "hooking needs a click/clink"
+      "entity": "Hook ring",
+      "needs": [
+        {
+          "stage": "meshes",
+          "name": "HookRing",
+          "why": "the thing you grab, on screen every second; must read instantly against the sky"
+        },
+        {
+          "stage": "vfx",
+          "name": "HookSpark",
+          "why": "a spark on the ring the instant it is hooked confirms the input"
+        },
+        {
+          "stage": "vfx",
+          "name": "RingGlow",
+          "why": "the in-range ring must glow so the player knows what HOLD will grab"
+        },
+        {
+          "stage": "sfx",
+          "name": "hook_attach",
+          "why": "hooking needs a click/clink"
+        }
+      ]
+    },
+    {
+      "entity": "Zone gate",
+      "needs": [
+        {
+          "stage": "meshes",
+          "name": "ZoneGate",
+          "why": "the arch with the zone number marks each checkpoint and its reward"
+        },
+        {
+          "stage": "vfx",
+          "name": "ZoneCrossConfetti",
+          "why": "crossing a gate is the reward moment"
+        },
+        {
+          "stage": "sfx",
+          "name": "zone_cross",
+          "why": "the reward moment needs a ding"
+        },
+        {
+          "stage": "sfx",
+          "name": "wins_gain",
+          "why": "Wins arriving need a coin sound"
+        }
+      ]
+    },
+    {
+      "entity": "Sky Canyon course (20 zones, 5 biomes)",
+      "needs": [
+        {
+          "stage": "map",
+          "name": "SkyCanyonCourse",
+          "why": "the lobby island, 20 zone platforms, ring positions and gaps along the side plane, proven reachable at each zone's power threshold"
+        },
+        {
+          "stage": "meshes",
+          "name": "MeadowTree",
+          "why": "Meadow biome dressing (Z1-4)"
+        },
+        {
+          "stage": "meshes",
+          "name": "CanyonRockArch",
+          "why": "Canyon biome dressing (Z5-8)"
+        },
+        {
+          "stage": "meshes",
+          "name": "GlacierCrystal",
+          "why": "Glacier biome dressing (Z9-12)"
+        },
+        {
+          "stage": "meshes",
+          "name": "VolcanoBoulder",
+          "why": "Volcano biome dressing (Z13-16)"
+        },
+        {
+          "stage": "meshes",
+          "name": "SkyBalloon",
+          "why": "Stratosphere biome dressing (Z17-20)"
+        },
+        {
+          "stage": "vfx",
+          "name": "LavaGlow",
+          "why": "Volcano biome needs glow and embers below the course"
+        },
+        {
+          "stage": "vfx",
+          "name": "CloudDrift",
+          "why": "Stratosphere biome needs drifting clouds"
+        },
+        {
+          "stage": "sfx",
+          "name": "music_course",
+          "why": "the course needs its own faster loop"
+        }
+      ]
+    },
+    {
+      "entity": "Lobby island",
+      "needs": [
+        {
+          "stage": "meshes",
+          "name": "TrainingPad",
+          "why": "4 pads (x2/x5/x20/x100, plus VIP x10) are the AFK engine of a +1 game"
+        },
+        {
+          "stage": "meshes",
+          "name": "RebirthAltar",
+          "why": "rebirth needs a place in the world, not just a button"
+        },
+        {
+          "stage": "meshes",
+          "name": "ShopStall",
+          "why": "the shop needs a physical stall players walk to"
+        },
+        {
+          "stage": "vfx",
+          "name": "TrainingAura",
+          "why": "a player on a pad needs a visible aura matching the pad tier"
+        },
+        {
+          "stage": "vfx",
+          "name": "RebirthNova",
+          "why": "a rebirth is the biggest moment in the game"
+        },
+        {
+          "stage": "sfx",
+          "name": "rebirth",
+          "why": "the biggest moment needs the biggest sound"
+        },
+        {
+          "stage": "sfx",
+          "name": "music_lobby",
+          "why": "the lobby needs a calmer loop"
+        },
+        {
+          "stage": "sfx",
+          "name": "power_tick",
+          "why": "a subtle throttled tick sells the +1 every second"
+        }
+      ]
+    },
+    {
+      "entity": "Interface",
+      "needs": [
+        {
+          "stage": "ui",
+          "name": "HUD",
+          "why": "power, rate, Wins, distance and zone progress are the whole feedback loop"
+        },
+        {
+          "stage": "ui",
+          "name": "ShopScreen",
+          "why": "ropes and trails for Wins"
+        },
+        {
+          "stage": "ui",
+          "name": "RebirthScreen",
+          "why": "cost, current vs next multiplier, confirm"
+        },
+        {
+          "stage": "ui",
+          "name": "StoreScreen",
+          "why": "passes and products"
+        },
+        {
+          "stage": "ui",
+          "name": "ZoneToast",
+          "why": "zone crossed + Wins earned"
+        },
+        {
+          "stage": "ui",
+          "name": "HoldHint",
+          "why": "the tutorial's HOLD / RELEASE prompts"
+        },
+        {
+          "stage": "sfx",
+          "name": "ui_click",
+          "why": "every button press"
+        },
+        {
+          "stage": "sfx",
+          "name": "purchase",
+          "why": "buying something needs confirmation by ear"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "entity": "Zone gate",
-   "needs": [
-    {
-     "stage": "meshes",
-     "name": "ZoneGate",
-     "why": "the arch with the zone number marks each checkpoint and its reward"
-    },
-    {
-     "stage": "vfx",
-     "name": "ZoneCrossConfetti",
-     "why": "crossing a gate is the reward moment"
-    },
-    {
-     "stage": "sfx",
-     "name": "zone_cross",
-     "why": "the reward moment needs a ding"
-    },
-    {
-     "stage": "sfx",
-     "name": "wins_gain",
-     "why": "Wins arriving need a coin sound"
-    }
-   ]
-  },
-  {
-   "entity": "Sky Canyon course (20 zones, 5 biomes)",
-   "needs": [
-    {
-     "stage": "map",
-     "name": "SkyCanyonCourse",
-     "why": "the lobby island, 20 zone platforms, ring positions and gaps along the side plane, proven reachable at each zone's power threshold"
-    },
-    {
-     "stage": "meshes",
-     "name": "MeadowTree",
-     "why": "Meadow biome dressing (Z1-4)"
-    },
-    {
-     "stage": "meshes",
-     "name": "CanyonRockArch",
-     "why": "Canyon biome dressing (Z5-8)"
-    },
-    {
-     "stage": "meshes",
-     "name": "GlacierCrystal",
-     "why": "Glacier biome dressing (Z9-12)"
-    },
-    {
-     "stage": "meshes",
-     "name": "VolcanoBoulder",
-     "why": "Volcano biome dressing (Z13-16)"
-    },
-    {
-     "stage": "meshes",
-     "name": "SkyBalloon",
-     "why": "Stratosphere biome dressing (Z17-20)"
-    },
-    {
-     "stage": "vfx",
-     "name": "LavaGlow",
-     "why": "Volcano biome needs glow and embers below the course"
-    },
-    {
-     "stage": "vfx",
-     "name": "CloudDrift",
-     "why": "Stratosphere biome needs drifting clouds"
-    },
-    {
-     "stage": "sfx",
-     "name": "music_course",
-     "why": "the course needs its own faster loop"
-    }
-   ]
-  },
-  {
-   "entity": "Lobby island",
-   "needs": [
-    {
-     "stage": "meshes",
-     "name": "TrainingPad",
-     "why": "4 pads (x2/x5/x20/x100, plus VIP x10) are the AFK engine of a +1 game"
-    },
-    {
-     "stage": "meshes",
-     "name": "RebirthAltar",
-     "why": "rebirth needs a place in the world, not just a button"
-    },
-    {
-     "stage": "meshes",
-     "name": "ShopStall",
-     "why": "the shop needs a physical stall players walk to"
-    },
-    {
-     "stage": "vfx",
-     "name": "TrainingAura",
-     "why": "a player on a pad needs a visible aura matching the pad tier"
-    },
-    {
-     "stage": "vfx",
-     "name": "RebirthNova",
-     "why": "a rebirth is the biggest moment in the game"
-    },
-    {
-     "stage": "sfx",
-     "name": "rebirth",
-     "why": "the biggest moment needs the biggest sound"
-    },
-    {
-     "stage": "sfx",
-     "name": "music_lobby",
-     "why": "the lobby needs a calmer loop"
-    },
-    {
-     "stage": "sfx",
-     "name": "power_tick",
-     "why": "a subtle throttled tick sells the +1 every second"
-    }
-   ]
-  },
-  {
-   "entity": "Interface",
-   "needs": [
-    {
-     "stage": "ui",
-     "name": "HUD",
-     "why": "power, rate, Wins, distance and zone progress are the whole feedback loop"
-    },
-    {
-     "stage": "ui",
-     "name": "ShopScreen",
-     "why": "ropes and trails for Wins"
-    },
-    {
-     "stage": "ui",
-     "name": "RebirthScreen",
-     "why": "cost, current vs next multiplier, confirm"
-    },
-    {
-     "stage": "ui",
-     "name": "StoreScreen",
-     "why": "passes and products"
-    },
-    {
-     "stage": "ui",
-     "name": "ZoneToast",
-     "why": "zone crossed + Wins earned"
-    },
-    {
-     "stage": "ui",
-     "name": "HoldHint",
-     "why": "the tutorial's HOLD / RELEASE prompts"
-    },
-    {
-     "stage": "sfx",
-     "name": "ui_click",
-     "why": "every button press"
-    },
-    {
-     "stage": "sfx",
-     "name": "purchase",
-     "why": "buying something needs confirmation by ear"
-    }
-   ]
+  ],
+  "publish": {
+    "universe_id": null,
+    "place_id": null
   }
- ],
- "publish": {
-  "universe_id": null,
-  "place_id": null
- }
 }

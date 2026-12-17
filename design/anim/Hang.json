@@ -1,0 +1,187 @@
+{
+ "name": "Hang",
+ "fps": 30,
+ "duration": 2.0,
+ "loop": true,
+ "priority": "Action",
+ "_intent": "gymnast hanging from a rope: both arms straight up gripping overhead, body long, legs together with pointed toes trailing; a slow sway at the hips",
+ "keyframes": [
+  {
+   "t": 0,
+   "ease": "smooth",
+   "joints": {
+    "RightShoulder": {
+     "swing": 172,
+     "spread": 8
+    },
+    "LeftShoulder": {
+     "swing": 172,
+     "spread": 8
+    },
+    "RightElbow": {
+     "swing": 8
+    },
+    "LeftElbow": {
+     "swing": 8
+    },
+    "RightWrist": {
+     "swing": -10
+    },
+    "LeftWrist": {
+     "swing": -10
+    },
+    "Waist": {
+     "pitch": -4
+    },
+    "Neck": {
+     "pitch": -12
+    },
+    "RightHip": {
+     "swing": 6,
+     "spread": -2
+    },
+    "LeftHip": {
+     "swing": 6,
+     "spread": -2
+    },
+    "RightKnee": {
+     "swing": -8
+    },
+    "LeftKnee": {
+     "swing": -8
+    },
+    "RightAnkle": {
+     "swing": -25
+    },
+    "LeftAnkle": {
+     "swing": -25
+    }
+   }
+  },
+  {
+   "t": 1.0,
+   "ease": "smooth",
+   "joints": {
+    "RightShoulder": {
+     "swing": 172,
+     "spread": 8
+    },
+    "LeftShoulder": {
+     "swing": 172,
+     "spread": 8
+    },
+    "RightElbow": {
+     "swing": 8
+    },
+    "LeftElbow": {
+     "swing": 8
+    },
+    "RightWrist": {
+     "swing": -10
+    },
+    "LeftWrist": {
+     "swing": -10
+    },
+    "Waist": {
+     "pitch": 4
+    },
+    "Neck": {
+     "pitch": -12
+    },
+    "RightHip": {
+     "swing": -6,
+     "spread": -2
+    },
+    "LeftHip": {
+     "swing": -6,
+     "spread": -2
+    },
+    "RightKnee": {
+     "swing": -8
+    },
+    "LeftKnee": {
+     "swing": -8
+    },
+    "RightAnkle": {
+     "swing": -25
+    },
+    "LeftAnkle": {
+     "swing": -25
+    }
+   }
+  },
+  {
+   "t": 2.0,
+   "ease": "smooth",
+   "joints": {
+    "RightShoulder": {
+     "swing": 172,
+     "spread": 8
+    },
+    "LeftShoulder": {
+     "swing": 172,
+     "spread": 8
+    },
+    "RightElbow": {
+     "swing": 8
+    },
+    "LeftElbow": {
+     "swing": 8
+    },
+    "RightWrist": {
+     "swing": -10
+    },
+    "LeftWrist": {
+     "swing": -10
+    },
+    "Waist": {
+     "pitch": -4
+    },
+    "Neck": {
+     "pitch": -12
+    },
+    "RightHip": {
+     "swing": 6,
+     "spread": -2
+    },
+    "LeftHip": {
+     "swing": 6,
+     "spread": -2
+    },
+    "RightKnee": {
+     "swing": -8
+    },
+    "LeftKnee": {
+     "swing": -8
+    },
+    "RightAnkle": {
+     "swing": -25
+    },
+    "LeftAnkle": {
+     "swing": -25
+    }
+   }
+  }
+ ],
+ "checks": [
+  {
+   "t": 0.5,
+   "a": "RightHand",
+   "b": "Head",
+   "axis": "y",
+   "min": 0.8
+  },
+  {
+   "t": 0.5,
+   "a": "LeftHand",
+   "b": "Head",
+   "axis": "y",
+   "min": 0.8
+  },
+  {
+   "t": 1.0,
+   "up": "UpperTorso",
+   "min": 0.95
+  }
+ ]
+}

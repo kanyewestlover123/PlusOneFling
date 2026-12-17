@@ -1,220 +1,216 @@
 {
- "comment": "Prop definitions for procedural_props.py (roblox-3d-model skill). Blender units = studs, Z up. Regenerate: see HANDOFF / manifest.generator.",
+ "comment": "Cute 'Candy Sky' prop definitions for procedural_props.py (roblox-3d-model). Blender units = studs, Z up. Regenerate: python design/mesh_build_src.py design/mesh_build.json",
  "palette": {
   "file": "FlingPalette.png",
   "swatch_px": 32,
   "grid": 8,
   "colors": [
    {
+    "name": "ink",
+    "hex": "#1E2A4A"
+   },
+   {
+    "name": "eye",
+    "hex": "#16131F"
+   },
+   {
     "name": "white",
-    "hex": "#F4F4F0"
-   },
-   {
-    "name": "steel_light",
-    "hex": "#C8CCD2"
-   },
-   {
-    "name": "steel",
-    "hex": "#969BA0"
-   },
-   {
-    "name": "steel_dark",
-    "hex": "#5A5F66"
-   },
-   {
-    "name": "charcoal",
-    "hex": "#33363B"
-   },
-   {
-    "name": "near_black",
-    "hex": "#1E1F24"
-   },
-   {
-    "name": "gold",
-    "hex": "#E8B83A"
-   },
-   {
-    "name": "gold_dark",
-    "hex": "#B08020"
-   },
-   {
-    "name": "wood_light",
-    "hex": "#C8915A"
-   },
-   {
-    "name": "wood_mid",
-    "hex": "#A06A3A"
-   },
-   {
-    "name": "wood_dark",
-    "hex": "#6E4424"
-   },
-   {
-    "name": "rope",
-    "hex": "#D9B77A"
-   },
-   {
-    "name": "rope_dark",
-    "hex": "#A8854E"
-   },
-   {
-    "name": "earth",
-    "hex": "#7A5232"
-   },
-   {
-    "name": "earth_dark",
-    "hex": "#4E331F"
-   },
-   {
-    "name": "sand",
-    "hex": "#E6CF94"
-   },
-   {
-    "name": "grass",
-    "hex": "#6CCB3C"
-   },
-   {
-    "name": "grass_mid",
-    "hex": "#4FA82E"
-   },
-   {
-    "name": "grass_dark",
-    "hex": "#357A22"
-   },
-   {
-    "name": "leaf_light",
-    "hex": "#8EDB52"
-   },
-   {
-    "name": "leaf_mid",
-    "hex": "#5DB33A"
-   },
-   {
-    "name": "leaf_dark",
-    "hex": "#3E8A2A"
-   },
-   {
-    "name": "moss",
-    "hex": "#7A9A3A"
-   },
-   {
-    "name": "mint",
-    "hex": "#A6E8B0"
-   },
-   {
-    "name": "sandstone_light",
-    "hex": "#E39A62"
-   },
-   {
-    "name": "sandstone",
-    "hex": "#D67A45"
-   },
-   {
-    "name": "sandstone_dark",
-    "hex": "#B85C33"
-   },
-   {
-    "name": "sandstone_deep",
-    "hex": "#8E4026"
-   },
-   {
-    "name": "canyon_shadow",
-    "hex": "#6A2E1C"
-   },
-   {
-    "name": "canyon_tan",
-    "hex": "#EBC08A"
-   },
-   {
-    "name": "rust",
-    "hex": "#C2552F"
-   },
-   {
-    "name": "clay",
-    "hex": "#F0B48A"
-   },
-   {
-    "name": "snow",
     "hex": "#FFFFFF"
    },
    {
-    "name": "ice_pale",
-    "hex": "#DFF4FF"
+    "name": "cream",
+    "hex": "#FFF8EC"
+   },
+   {
+    "name": "paper",
+    "hex": "#F3EAD8"
+   },
+   {
+    "name": "cloud_shade",
+    "hex": "#DCEBFA"
+   },
+   {
+    "name": "sky_pastel",
+    "hex": "#BFE6FF"
+   },
+   {
+    "name": "sky",
+    "hex": "#4FB6FF"
+   },
+   {
+    "name": "sky_deep",
+    "hex": "#2C7FD8"
+   },
+   {
+    "name": "lagoon",
+    "hex": "#27C4B4"
+   },
+   {
+    "name": "mint",
+    "hex": "#A8EBC0"
+   },
+   {
+    "name": "mint_deep",
+    "hex": "#5FD3B0"
+   },
+   {
+    "name": "grass",
+    "hex": "#8ED16B"
+   },
+   {
+    "name": "grass_mid",
+    "hex": "#6DBE5A"
+   },
+   {
+    "name": "grass_dark",
+    "hex": "#4FA64A"
+   },
+   {
+    "name": "leaf_light",
+    "hex": "#B4E68A"
+   },
+   {
+    "name": "bubblegum",
+    "hex": "#FF9EC7"
+   },
+   {
+    "name": "pink_light",
+    "hex": "#FFD1E6"
+   },
+   {
+    "name": "berry",
+    "hex": "#FF5D7D"
+   },
+   {
+    "name": "berry_dark",
+    "hex": "#E0436A"
+   },
+   {
+    "name": "blush",
+    "hex": "#FF8FB0"
+   },
+   {
+    "name": "lilac",
+    "hex": "#C9A8FF"
+   },
+   {
+    "name": "lilac_light",
+    "hex": "#E6D9FF"
+   },
+   {
+    "name": "lilac_deep",
+    "hex": "#9A74F0"
+   },
+   {
+    "name": "honey",
+    "hex": "#FFC53D"
+   },
+   {
+    "name": "honey_dark",
+    "hex": "#E8A21E"
+   },
+   {
+    "name": "butter",
+    "hex": "#FFE680"
+   },
+   {
+    "name": "lemon",
+    "hex": "#FFF3B0"
+   },
+   {
+    "name": "sunset",
+    "hex": "#FF8A5B"
+   },
+   {
+    "name": "apricot",
+    "hex": "#FFB38A"
+   },
+   {
+    "name": "apricot_dark",
+    "hex": "#F29470"
+   },
+   {
+    "name": "peach_deep",
+    "hex": "#E0705A"
+   },
+   {
+    "name": "cookie",
+    "hex": "#E0A96D"
+   },
+   {
+    "name": "cookie_dark",
+    "hex": "#B87A45"
+   },
+   {
+    "name": "caramel",
+    "hex": "#C98A50"
+   },
+   {
+    "name": "choco",
+    "hex": "#8A5634"
+   },
+   {
+    "name": "choco_dark",
+    "hex": "#6A3E24"
+   },
+   {
+    "name": "sand",
+    "hex": "#FFE0B0"
+   },
+   {
+    "name": "coral",
+    "hex": "#F07B5B"
+   },
+   {
+    "name": "teal",
+    "hex": "#3BB5A6"
+   },
+   {
+    "name": "ice",
+    "hex": "#E4F7FF"
    },
    {
     "name": "ice_light",
-    "hex": "#B4E6FA"
+    "hex": "#BDEBFF"
    },
    {
     "name": "ice_mid",
-    "hex": "#7FCDF0"
+    "hex": "#8FD8FA"
    },
    {
     "name": "ice_deep",
-    "hex": "#4AA6DC"
+    "hex": "#5FBDEE"
    },
    {
-    "name": "ice_dark",
-    "hex": "#2C76B8"
+    "name": "snow",
+    "hex": "#FAFDFF"
    },
    {
-    "name": "glacier_rock",
-    "hex": "#8796A8"
+    "name": "plum",
+    "hex": "#7A5C8E"
    },
    {
-    "name": "glacier_rock_dark",
-    "hex": "#5C6A7E"
+    "name": "plum_dark",
+    "hex": "#574170"
    },
    {
-    "name": "basalt",
-    "hex": "#3A3438"
+    "name": "plum_light",
+    "hex": "#A68BBE"
    },
    {
-    "name": "basalt_dark",
-    "hex": "#252126"
-   },
-   {
-    "name": "basalt_light",
-    "hex": "#57505A"
+    "name": "tangerine",
+    "hex": "#FF9F43",
+    "glow": true
    },
    {
     "name": "lava_yellow",
-    "hex": "#FFE45C",
+    "hex": "#FFD85C",
     "glow": true
    },
    {
-    "name": "lava_orange",
-    "hex": "#FF9A1F",
+    "name": "lava_pink",
+    "hex": "#FF6F91",
     "glow": true
-   },
-   {
-    "name": "lava_red",
-    "hex": "#F2541B",
-    "glow": true
-   },
-   {
-    "name": "ember",
-    "hex": "#A8301A"
-   },
-   {
-    "name": "ash",
-    "hex": "#7A7278"
-   },
-   {
-    "name": "marble",
-    "hex": "#FAF7F0"
-   },
-   {
-    "name": "marble_shade",
-    "hex": "#DDD8CC"
-   },
-   {
-    "name": "cloud",
-    "hex": "#EAF2FA"
-   },
-   {
-    "name": "sky_blue",
-    "hex": "#7EC8F5"
    },
    {
     "name": "amber_glow",
@@ -223,12 +219,12 @@
    },
    {
     "name": "amber_core",
-    "hex": "#FFD970",
+    "hex": "#FFE08A",
     "glow": true
    },
    {
     "name": "glow_cyan",
-    "hex": "#6FF2FF",
+    "hex": "#7FF6FF",
     "glow": true
    },
    {
@@ -237,37 +233,41 @@
     "glow": true
    },
    {
-    "name": "red",
-    "hex": "#E83A3A"
-   },
-   {
-    "name": "red_dark",
-    "hex": "#B02525"
-   },
-   {
-    "name": "blue",
-    "hex": "#3A7BE8"
-   },
-   {
-    "name": "blue_dark",
-    "hex": "#2452A8"
-   },
-   {
-    "name": "yellow",
-    "hex": "#FFD23A"
-   },
-   {
-    "name": "purple",
-    "hex": "#A060E8"
-   },
-   {
-    "name": "purple_light",
-    "hex": "#D0A8FF",
+    "name": "glow_pink",
+    "hex": "#FF9ED8",
     "glow": true
    },
    {
-    "name": "pink",
-    "hex": "#FF7EB8"
+    "name": "gold",
+    "hex": "#FFCF4A"
+   },
+   {
+    "name": "gold_dark",
+    "hex": "#E6A93A"
+   },
+   {
+    "name": "red_candy",
+    "hex": "#FF6B6B"
+   },
+   {
+    "name": "red_dark",
+    "hex": "#E04B5A"
+   },
+   {
+    "name": "blue_candy",
+    "hex": "#6FA8FF"
+   },
+   {
+    "name": "purple",
+    "hex": "#A97CFF"
+   },
+   {
+    "name": "cream_shade",
+    "hex": "#EADFC8"
+   },
+   {
+    "name": "grey_soft",
+    "hex": "#C9CEDB"
    }
   ]
  },
@@ -276,134 +276,71 @@
    "name": "HookRing",
    "kind": "hook_ring",
    "origin": "ring_centre",
-   "tri_cap": 2500,
+   "tri_cap": 4000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
     6,
     6,
-    1.2
+    1.3
    ],
    "front": {
-    "blender": "-Y (hole axis = Blender Y)",
+    "blender": "hole axis = Blender Y",
     "roblox": "hole axis along Z, symmetric"
    },
-   "collision": "CanCollide=false recommended (rope anchor; a colliding ring snags the flung player)",
+   "collision": "CanCollide=false (rope anchor)",
    "glow_radius": 1.5,
    "glow_max": 1,
    "parts": [
     {
      "prim": "torus",
-     "R": 2.4,
-     "r": 0.6,
-     "seg": 28,
-     "seg2": 8,
+     "R": 2.35,
+     "r": 0.65,
+     "seg": 40,
+     "seg2": 14,
      "rot": [
       90,
       0,
       0
      ],
-     "color": "steel",
+     "color": "bubblegum",
      "rules": [
       {
-       "type": "stripes",
-       "count": 28,
-       "colors": [
-        "steel",
-        "steel",
-        "steel",
-        "steel_dark"
-       ]
+       "type": "random",
+       "frac": 0.05,
+       "seed": 3,
+       "color": "lemon"
       },
       {
-       "type": "normal",
-       "min_nz": 0.75,
-       "color": "steel_light"
+       "type": "random",
+       "frac": 0.05,
+       "seed": 7,
+       "color": "sky"
+      },
+      {
+       "type": "random",
+       "frac": 0.05,
+       "seed": 11,
+       "color": "mint"
+      },
+      {
+       "type": "random",
+       "frac": 0.04,
+       "seed": 13,
+       "color": "white"
       }
      ]
     },
     {
      "prim": "ico",
-     "r": 1.1,
-     "subdiv": 1,
-     "scale": [
-      1,
-      0.52,
-      1
-     ],
-     "color": "amber_core",
-     "rules": [
-      {
-       "type": "normal",
-       "max_nz": -0.3,
-       "color": "amber_glow"
-      }
-     ]
-    },
-    {
-     "prim": "lathe",
-     "profile": [
-      [
-       0,
-       -0.2
-      ],
-      [
-       0.8,
-       -0.2
-      ],
-      [
-       0.8,
-       0.2
-      ],
-      [
-       0,
-       0.2
-      ]
-     ],
-     "seg": 8,
-     "phase": 22.5,
-     "rot": [
-      90,
-      0,
-      0
-     ],
-     "color": "steel_dark"
-    },
-    {
-     "prim": "lathe",
-     "profile": [
-      [
-       0,
-       0
-      ],
-      [
-       0.22,
-       0
-      ],
-      [
-       0.22,
-       1.25
-      ],
-      [
-       0,
-       1.25
-      ]
-     ],
-     "seg": 6,
-     "rot": [
-      0,
-      90,
-      0
-     ],
+     "r": 0.72,
+     "subdiv": 3,
      "pos": [
-      0.9,
+      0,
       0,
       0
      ],
-     "radial": {
-      "count": 4,
-      "axis": "y",
-      "offset": 45
-     },
-     "color": "steel_dark"
+     "color": "amber_core"
     }
    ]
   },
@@ -411,246 +348,326 @@
    "name": "ZoneGate",
    "kind": "landmark",
    "origin": "base_centre",
-   "tri_cap": 6000,
-   "tri_target": "3000-8000",
+   "tri_cap": 9000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
-    5,
-    34,
-    36
+    5.6,
+    34.4,
+    37.6
    ],
    "front": {
-    "blender": "symmetric; sign plate blank on both faces (normal +/-Y)",
+    "blender": "sign plate on both faces (normal +/-Y)",
     "roblox": "sign normal +/-Z; player runs through along +X"
    },
-   "collision": "PreciseConvexDecomposition (Box or Hull fill the opening and block the run), or CanCollide=false plus two invisible pillar boxes",
+   "collision": "CanCollide=false (gates are non-colliding; crossing is credited by position)",
    "parts": [
     {
-     "prim": "box",
-     "size": [
-      5.4,
-      5.4,
-      2.0
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       2.5,
+       0
+      ],
+      [
+       2.8,
+       0.3
+      ],
+      [
+       2.8,
+       1.1
+      ],
+      [
+       2.5,
+       1.5
+      ],
+      [
+       0,
+       1.5
+      ]
      ],
-     "bevel": 0.3,
+     "seg": 32,
      "at": [
       [
        0,
        -16,
-       1.0
+       0
       ],
       [
        0,
        16,
-       1.0
+       0
       ]
      ],
-     "color": "steel_dark",
-     "rules": [
-      {
-       "type": "normal",
-       "min_nz": 0.7,
-       "color": "steel"
-      }
-     ]
-    },
-    {
-     "prim": "box",
-     "size": [
-      4.2,
-      4.2,
-      6.0
-     ],
-     "bevel": 0.35,
-     "at": [
-      [
-       0,
-       -16,
-       5.0
-      ],
-      [
-       0,
-       16,
-       5.0
-      ]
-     ],
-     "rot": [
-      0,
-      0,
-      4
-     ],
-     "color": "steel_light"
-    },
-    {
-     "prim": "box",
-     "size": [
-      4.2,
-      4.2,
-      6.0
-     ],
-     "bevel": 0.35,
-     "at": [
-      [
-       0,
-       -16,
-       11.0
-      ],
-      [
-       0,
-       16,
-       11.0
-      ]
-     ],
-     "rot": [
-      0,
-      0,
-      -5
-     ],
-     "color": "steel"
-    },
-    {
-     "prim": "box",
-     "size": [
-      4.2,
-      4.2,
-      6.0
-     ],
-     "bevel": 0.35,
-     "at": [
-      [
-       0,
-       -16,
-       17.0
-      ],
-      [
-       0,
-       16,
-       17.0
-      ]
-     ],
-     "rot": [
-      0,
-      0,
-      3
-     ],
-     "color": "steel_light"
-    },
-    {
-     "prim": "box",
-     "size": [
-      5.4,
-      5.4,
-      1.6
-     ],
-     "bevel": 0.3,
-     "at": [
-      [
-       0,
-       -16,
-       20.8
-      ],
-      [
-       0,
-       16,
-       20.8
-      ]
-     ],
-     "color": "steel_dark"
-    },
-    {
-     "prim": "box",
-     "size": [
-      3.4,
-      36.0,
-      2.8
-     ],
-     "bevel": 0.25,
-     "pos": [
-      0,
-      0,
-      23.0
-     ],
-     "color": "wood_mid",
-     "rules": [
-      {
-       "type": "normal",
-       "min_nz": 0.7,
-       "color": "wood_light"
-      }
-     ]
-    },
-    {
-     "prim": "box",
-     "size": [
-      2.2,
-      28.4,
-      1.2
-     ],
-     "bevel": 0.15,
-     "pos": [
-      0,
-      0,
-      19.0
-     ],
-     "color": "wood_dark"
-    },
-    {
-     "prim": "box",
-     "size": [
-      3.7,
-      0.7,
-      3.1
-     ],
-     "bevel": 0.1,
-     "at": [
-      [
-       0,
-       -10,
-       23.0
-      ],
-      [
-       0,
-       10,
-       23.0
-      ]
-     ],
-     "color": "steel_dark"
-    },
-    {
-     "prim": "box",
-     "size": [
-      2.0,
-      1.6,
-      1.6
-     ],
-     "bevel": 0.15,
-     "pos": [
-      0,
-      0,
-      25.0
-     ],
-     "color": "wood_dark"
+     "color": "berry"
     },
     {
      "prim": "lathe",
      "profile": [
       [
        0,
-       -0.4
+       1.4
       ],
       [
-       4.4,
-       -0.4
+       1.6,
+       1.4
       ],
       [
-       4.4,
-       0.4
+       1.6,
+       2.5
+      ],
+      [
+       1.6,
+       3.6
+      ],
+      [
+       1.6,
+       4.7
+      ],
+      [
+       1.6,
+       5.8
+      ],
+      [
+       1.6,
+       6.9
+      ],
+      [
+       1.6,
+       8.0
+      ],
+      [
+       1.6,
+       9.1
+      ],
+      [
+       1.6,
+       10.2
+      ],
+      [
+       1.6,
+       11.3
+      ],
+      [
+       1.6,
+       12.4
+      ],
+      [
+       1.6,
+       13.5
+      ],
+      [
+       1.6,
+       14.6
+      ],
+      [
+       1.6,
+       15.7
+      ],
+      [
+       1.6,
+       16.8
+      ],
+      [
+       1.6,
+       17.9
+      ],
+      [
+       1.6,
+       19.0
+      ],
+      [
+       1.6,
+       20.1
+      ],
+      [
+       1.6,
+       20.0
       ],
       [
        0,
-       0.4
+       20.0
       ]
      ],
      "seg": 24,
+     "at": [
+      [
+       0,
+       -16,
+       0
+      ],
+      [
+       0,
+       16,
+       0
+      ]
+     ],
+     "color": "white",
+     "rules": [
+      {
+       "type": "strata",
+       "step": 2.2,
+       "colors": [
+        "white",
+        "red_candy"
+       ]
+      }
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 2.2,
+     "subdiv": 3,
+     "pos": [
+      0,
+      -16,
+      21.3
+     ],
+     "color": "bubblegum"
+    },
+    {
+     "prim": "ico",
+     "r": 2.2,
+     "subdiv": 3,
+     "pos": [
+      0,
+      16,
+      21.3
+     ],
+     "color": "bubblegum"
+    },
+    {
+     "prim": "ico",
+     "r": 2.9,
+     "subdiv": 3,
+     "pos": [
+      0,
+      -14,
+      23.4
+     ],
+     "color": "white"
+    },
+    {
+     "prim": "ico",
+     "r": 2.4,
+     "subdiv": 3,
+     "pos": [
+      0,
+      -10.5,
+      23.7
+     ],
+     "color": "white"
+    },
+    {
+     "prim": "ico",
+     "r": 2.9,
+     "subdiv": 3,
+     "pos": [
+      0,
+      -7,
+      23.4
+     ],
+     "color": "white"
+    },
+    {
+     "prim": "ico",
+     "r": 2.4,
+     "subdiv": 3,
+     "pos": [
+      0,
+      -3.5,
+      23.7
+     ],
+     "color": "white"
+    },
+    {
+     "prim": "ico",
+     "r": 2.9,
+     "subdiv": 3,
+     "pos": [
+      0,
+      0,
+      23.4
+     ],
+     "color": "white"
+    },
+    {
+     "prim": "ico",
+     "r": 2.4,
+     "subdiv": 3,
+     "pos": [
+      0,
+      3.5,
+      23.7
+     ],
+     "color": "white"
+    },
+    {
+     "prim": "ico",
+     "r": 2.9,
+     "subdiv": 3,
+     "pos": [
+      0,
+      7,
+      23.4
+     ],
+     "color": "white"
+    },
+    {
+     "prim": "ico",
+     "r": 2.4,
+     "subdiv": 3,
+     "pos": [
+      0,
+      10.5,
+      23.7
+     ],
+     "color": "white"
+    },
+    {
+     "prim": "ico",
+     "r": 2.9,
+     "subdiv": 3,
+     "pos": [
+      0,
+      14,
+      23.4
+     ],
+     "color": "white"
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -0.45
+      ],
+      [
+       4.3,
+       -0.45
+      ],
+      [
+       4.6,
+       -0.15
+      ],
+      [
+       4.6,
+       0.15
+      ],
+      [
+       4.3,
+       0.45
+      ],
+      [
+       0,
+       0.45
+      ]
+     ],
+     "seg": 40,
      "rot": [
       90,
       0,
@@ -661,36 +678,29 @@
       0,
       29.8
      ],
-     "color": "gold",
-     "rules": [
-      {
-       "type": "normal",
-       "max_nz": -0.5,
-       "color": "gold_dark"
-      }
-     ]
+     "color": "gold"
     },
     {
      "prim": "lathe",
      "profile": [
       [
        0,
-       -0.5
+       -0.55
       ],
       [
        3.9,
-       -0.5
+       -0.55
       ],
       [
        3.9,
-       0.5
+       0.55
       ],
       [
        0,
-       0.5
+       0.55
       ]
      ],
-     "seg": 24,
+     "seg": 40,
      "rot": [
       90,
       0,
@@ -701,7 +711,7 @@
       0,
       29.8
      ],
-     "color": "marble",
+     "color": "cream",
      "tag": "sign"
     }
    ]
@@ -710,20 +720,21 @@
    "name": "TrainingPad",
    "kind": "prop",
    "origin": "base_centre",
-   "tri_cap": 4000,
+   "tri_cap": 5000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
     10,
-    1.2,
+    2.2,
     10
    ],
    "front": {
     "blender": "round; dumbbell along X",
-    "roblox": "round; dumbbell along X (course axis)"
+    "roblox": "round; dumbbell along X"
    },
-   "collision": "Box is fine (it is a step-on pad)",
+   "collision": "Box (step-on pad)",
    "glow_radius": 6.0,
    "glow_max": 1,
-   "notes": "base disc is 1.05 tall to the glowing top; the raised dumbbell emblem adds ~1 stud, so measured height is the emblem top",
    "parts": [
     {
      "prim": "lathe",
@@ -733,64 +744,56 @@
        0
       ],
       [
-       5.0,
+       4.55,
        0
       ],
       [
-       5.0,
-       0.65
+       4.9,
+       0.15
       ],
       [
-       4.75,
-       0.9
+       5.0,
+       0.45
+      ],
+      [
+       4.9,
+       0.75
+      ],
+      [
+       4.6,
+       0.92
       ],
       [
        0,
-       0.9
+       0.92
       ]
      ],
-     "seg": 24,
-     "color": "blue_dark",
+     "seg": 48,
+     "color": "blue_candy",
      "rules": [
       {
-       "type": "normal",
-       "min_nz": 0.9,
-       "color": "steel_light"
-      },
-      {
        "type": "bands",
-       "zmin": 0.66,
+       "zmin": 0.86,
        "stops": [
         [
-         0.66,
-         "blue"
+         0.86,
+         "cream"
         ]
        ]
       }
      ]
     },
     {
-     "prim": "lathe",
-     "profile": [
-      [
-       4.5,
-       0.85
-      ],
-      [
-       4.5,
-       1.1
-      ],
-      [
-       3.9,
-       1.1
-      ],
-      [
-       3.9,
-       0.85
-      ]
+     "prim": "torus",
+     "R": 4.15,
+     "r": 0.2,
+     "seg": 48,
+     "seg2": 8,
+     "pos": [
+      0,
+      0,
+      0.95
      ],
-     "closed": true,
-     "seg": 24,
      "color": "glow_cyan"
     },
     {
@@ -798,130 +801,71 @@
      "profile": [
       [
        0,
-       0.85
+       0.9
       ],
       [
-       3.6,
-       0.85
+       3.55,
+       0.9
       ],
       [
-       3.6,
-       1.05
+       3.55,
+       1.0
       ],
       [
        0,
-       1.05
+       1.0
       ]
      ],
-     "seg": 24,
+     "seg": 48,
      "color": "amber_glow",
      "rules": [
       {
        "type": "stripes",
-       "count": 8,
+       "count": 12,
        "colors": [
         "amber_glow",
         "amber_core"
-       ],
-       "offset": 0
+       ]
       }
      ]
     },
     {
      "prim": "rod",
      "a": [
-      -2.3,
+      -1.9,
       0,
-      1.35
+      1.55
      ],
      "b": [
-      2.3,
+      1.9,
       0,
-      1.35
+      1.55
      ],
-     "r": 0.24,
-     "seg": 8,
-     "color": "steel_light"
+     "r": 0.26,
+     "seg": 12,
+     "color": "cream"
     },
     {
-     "prim": "lathe",
-     "profile": [
-      [
-       0,
-       -0.25
-      ],
-      [
-       0.75,
-       -0.25
-      ],
-      [
-       0.75,
-       0.25
-      ],
-      [
-       0,
-       0.25
-      ]
-     ],
-     "seg": 10,
-     "rot": [
+     "prim": "ico",
+     "r": 0.75,
+     "subdiv": 3,
+     "pos": [
+      -2.0,
       0,
-      90,
-      0
+      1.55
      ],
-     "at": [
-      [
-       -1.55,
-       0,
-       1.35
-      ],
-      [
-       1.55,
-       0,
-       1.35
-      ]
-     ],
-     "color": "charcoal"
+     "color": "berry"
     },
     {
-     "prim": "lathe",
-     "profile": [
-      [
-       0,
-       -0.17
-      ],
-      [
-       0.55,
-       -0.17
-      ],
-      [
-       0.55,
-       0.17
-      ],
-      [
-       0,
-       0.17
-      ]
-     ],
-     "seg": 10,
-     "rot": [
+     "prim": "ico",
+     "r": 0.75,
+     "subdiv": 3,
+     "pos": [
+      2.0,
       0,
-      90,
-      0
+      1.55
      ],
-     "at": [
-      [
-       -2.0,
-       0,
-       1.35
-      ],
-      [
-       2.0,
-       0,
-       1.35
-      ]
-     ],
-     "color": "steel_dark"
+     "color": "berry"
     }
    ]
   },
@@ -929,17 +873,19 @@
    "name": "RebirthAltar",
    "kind": "landmark",
    "origin": "base_centre",
-   "tri_cap": 6000,
+   "tri_cap": 9000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
-    8,
-    10,
-    8
+    8.6,
+    11,
+    8.6
    ],
    "front": {
-    "blender": "octagonal, star faces +/-Y",
-    "roblox": "star faces +/-Z (camera)"
+    "blender": "round; star faces +Y",
+    "roblox": "star faces +Z (camera)"
    },
-   "collision": "Hull (the floating star is a disconnected island; Box would make a solid 10-tall block)",
+   "collision": "Hull",
    "glow_radius": 2.0,
    "glow_max": 3,
    "parts": [
@@ -951,39 +897,142 @@
        0
       ],
       [
-       4.3,
+       4.0,
        0
       ],
       [
        4.3,
-       0.9
+       0.25
       ],
       [
-       3.5,
-       0.9
+       4.3,
+       1.15
       ],
       [
-       3.5,
-       1.8
+       4.0,
+       1.4
+      ],
+      [
+       0,
+       1.4
+      ]
+     ],
+     "seg": 48,
+     "color": "lilac",
+     "rules": [
+      {
+       "type": "bands",
+       "zmin": 1.0,
+       "stops": [
+        [
+         1.0,
+         "cream"
+        ]
+       ]
+      },
+      {
+       "type": "stripes",
+       "count": 16,
+       "colors": [
+        "cream",
+        null
+       ],
+       "zmin": 0.55,
+       "zmax": 1.05
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       1.4
+      ],
+      [
+       2.9,
+       1.4
+      ],
+      [
+       3.1,
+       1.6
+      ],
+      [
+       3.1,
+       2.5
+      ],
+      [
+       2.9,
+       2.7
+      ],
+      [
+       0,
+       2.7
+      ]
+     ],
+     "seg": 48,
+     "color": "bubblegum",
+     "rules": [
+      {
+       "type": "bands",
+       "zmin": 2.35,
+       "stops": [
+        [
+         2.35,
+         "cream"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       2.7
+      ],
+      [
+       1.25,
+       2.7
+      ],
+      [
+       1.0,
+       3.4
+      ],
+      [
+       0.95,
+       4.2
+      ],
+      [
+       1.3,
+       4.5
+      ],
+      [
+       0,
+       4.5
+      ]
+     ],
+     "seg": 24,
+     "color": "lilac_light"
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       4.4
       ],
       [
        2.0,
-       1.8
+       4.5
       ],
       [
-       1.7,
-       2.4
+       2.5,
+       4.85
       ],
       [
-       1.5,
-       4.0
-      ],
-      [
-       2.6,
-       4.7
-      ],
-      [
-       2.8,
+       2.4,
        5.2
       ],
       [
@@ -991,38 +1040,8 @@
        5.2
       ]
      ],
-     "seg": 8,
-     "phase": 22.5,
-     "color": "marble",
-     "rules": [
-      {
-       "type": "bands",
-       "stops": [
-        [
-         2.3,
-         "marble_shade"
-        ]
-       ],
-       "zmin": 2.3,
-       "zmax": 4.4
-      },
-      {
-       "type": "normal",
-       "min_nz": 0.9,
-       "zmax": 2.0,
-       "color": "gold"
-      },
-      {
-       "type": "bands",
-       "zmin": 4.4,
-       "stops": [
-        [
-         4.4,
-         "purple"
-        ]
-       ]
-      }
-     ]
+     "seg": 32,
+     "color": "gold"
     },
     {
      "prim": "lathe",
@@ -1032,12 +1051,12 @@
        4.9
       ],
       [
-       1.0,
-       5.8
+       1.1,
+       5.7
       ],
       [
-       0.9,
-       7.7
+       1.0,
+       7.6
       ],
       [
        0,
@@ -1045,90 +1064,24 @@
       ]
      ],
      "seg": 6,
-     "color": "purple_light",
+     "color": "lilac",
      "rules": [
       {
        "type": "stripes",
        "count": 6,
        "colors": [
-        "purple_light",
-        "pink"
+        "lilac",
+        "pink_light"
        ]
       }
      ]
     },
     {
-     "prim": "lathe",
-     "profile": [
-      [
-       0,
-       0
-      ],
-      [
-       0.45,
-       0.4
-      ],
-      [
-       0.4,
-       1.2
-      ],
-      [
-       0,
-       1.7
-      ]
-     ],
-     "seg": 6,
-     "pos": [
-      1.3,
-      0.3,
-      4.8
-     ],
-     "rot": [
-      0,
-      28,
-      0
-     ],
-     "color": "purple_light"
-    },
-    {
-     "prim": "lathe",
-     "profile": [
-      [
-       0,
-       0
-      ],
-      [
-       0.45,
-       0.4
-      ],
-      [
-       0.4,
-       1.2
-      ],
-      [
-       0,
-       1.7
-      ]
-     ],
-     "seg": 6,
-     "pos": [
-      -1.3,
-      -0.3,
-      4.8
-     ],
-     "rot": [
-      0,
-      -28,
-      0
-     ],
-     "color": "purple_light"
-    },
-    {
      "prim": "star",
      "points": 5,
-     "r_out": 1.4,
-     "r_in": 0.6,
-     "depth": 0.7,
+     "r_out": 1.6,
+     "r_in": 0.8,
+     "depth": 1.1,
      "rot": [
       90,
       0,
@@ -1139,14 +1092,102 @@
       0,
       9.75
      ],
-     "color": "yellow",
-     "rules": [
-      {
-       "type": "normal",
-       "min_nz": -2,
-       "max_nz": 2,
-       "color": "yellow"
-      }
+     "color": "amber_glow"
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -0.3,
+      0.42,
+      9.95
+     ],
+     "color": "eye",
+     "scale": [
+      0.15,
+      0.08,
+      0.24
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      0.3,
+      0.42,
+      9.95
+     ],
+     "color": "eye",
+     "scale": [
+      0.15,
+      0.08,
+      0.24
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -0.34,
+      0.5,
+      10.05
+     ],
+     "color": "white",
+     "scale": [
+      0.06,
+      0.04,
+      0.07
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      0.26,
+      0.5,
+      10.05
+     ],
+     "color": "white",
+     "scale": [
+      0.06,
+      0.04,
+      0.07
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -0.62,
+      0.3,
+      9.6
+     ],
+     "color": "blush",
+     "scale": [
+      0.16,
+      0.05,
+      0.1
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      0.62,
+      0.3,
+      9.6
+     ],
+     "color": "blush",
+     "scale": [
+      0.16,
+      0.05,
+      0.1
      ]
     }
    ]
@@ -1155,15 +1196,17 @@
    "name": "ShopStall",
    "kind": "prop",
    "origin": "base_centre",
-   "tri_cap": 6000,
+   "tri_cap": 9000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
+    10.2,
     10,
-    10,
-    8
+    9.3
    ],
    "front": {
-    "blender": "-Y (counter front modelled facing Blender -Y)",
-    "roblox": "-Z under the measured importer convention (Roblox = (-x, z, y) of Blender). If Studio shows the counter at +Z, yaw the part 180 degrees"
+    "blender": "-Y (counter front)",
+    "roblox": "-Z under the importer convention; yaw 180 if Studio shows it at +Z"
    },
    "collision": "Box",
    "parts": [
@@ -1174,52 +1217,56 @@
       1.8,
       3.4
      ],
-     "bevel": 0.12,
+     "bevel": 0.4,
+     "bevel_segments": 3,
      "pos": [
       0,
       -2.9,
       1.7
      ],
-     "color": "wood_mid"
+     "color": "pink_light"
     },
     {
      "prim": "box",
      "size": [
       9.6,
       2.4,
-      0.35
+      0.45
      ],
-     "bevel": 0.08,
+     "bevel": 0.2,
+     "bevel_segments": 3,
      "pos": [
       0,
       -2.9,
       3.55
      ],
-     "color": "wood_light"
+     "color": "cookie"
     },
     {
      "prim": "box",
      "size": [
       9.0,
-      0.5,
+      0.6,
       7.6
      ],
-     "bevel": 0.1,
+     "bevel": 0.25,
+     "bevel_segments": 3,
      "pos": [
       0,
       3.4,
       3.8
      ],
-     "color": "wood_dark"
+     "color": "mint"
     },
     {
      "prim": "box",
      "size": [
-      0.4,
+      0.5,
       6.4,
       3.4
      ],
-     "bevel": 0.08,
+     "bevel": 0.2,
+     "bevel_segments": 2,
      "at": [
       [
        -4.4,
@@ -1232,7 +1279,7 @@
        1.7
       ]
      ],
-     "color": "wood_mid"
+     "color": "pink_light"
     },
     {
      "prim": "lathe",
@@ -1242,11 +1289,83 @@
        0
       ],
       [
-       0.3,
-       0
+       0.34,
+       0.0
       ],
       [
-       0.3,
+       0.34,
+       0.4
+      ],
+      [
+       0.34,
+       0.8
+      ],
+      [
+       0.34,
+       1.2
+      ],
+      [
+       0.34,
+       1.6
+      ],
+      [
+       0.34,
+       2.0
+      ],
+      [
+       0.34,
+       2.4
+      ],
+      [
+       0.34,
+       2.8
+      ],
+      [
+       0.34,
+       3.2
+      ],
+      [
+       0.34,
+       3.6
+      ],
+      [
+       0.34,
+       4.0
+      ],
+      [
+       0.34,
+       4.4
+      ],
+      [
+       0.34,
+       4.8
+      ],
+      [
+       0.34,
+       5.2
+      ],
+      [
+       0.34,
+       5.6
+      ],
+      [
+       0.34,
+       6.0
+      ],
+      [
+       0.34,
+       6.4
+      ],
+      [
+       0.34,
+       6.8
+      ],
+      [
+       0.34,
+       7.2
+      ],
+      [
+       0.34,
        7.6
       ],
       [
@@ -1254,7 +1373,7 @@
        7.6
       ]
      ],
-     "seg": 6,
+     "seg": 12,
      "at": [
       [
        -4.6,
@@ -1267,7 +1386,17 @@
        0
       ]
      ],
-     "color": "wood_dark"
+     "color": "cream",
+     "rules": [
+      {
+       "type": "strata",
+       "step": 0.8,
+       "colors": [
+        "cream",
+        "bubblegum"
+       ]
+      }
+     ]
     },
     {
      "prim": "lathe",
@@ -1277,19 +1406,111 @@
        0
       ],
       [
-       0.3,
-       0
+       0.34,
+       0.0
       ],
       [
-       0.3,
-       9.7
+       0.34,
+       0.4
+      ],
+      [
+       0.34,
+       0.8
+      ],
+      [
+       0.34,
+       1.2
+      ],
+      [
+       0.34,
+       1.6
+      ],
+      [
+       0.34,
+       2.0
+      ],
+      [
+       0.34,
+       2.4
+      ],
+      [
+       0.34,
+       2.8
+      ],
+      [
+       0.34,
+       3.2
+      ],
+      [
+       0.34,
+       3.6
+      ],
+      [
+       0.34,
+       4.0
+      ],
+      [
+       0.34,
+       4.4
+      ],
+      [
+       0.34,
+       4.8
+      ],
+      [
+       0.34,
+       5.2
+      ],
+      [
+       0.34,
+       5.6
+      ],
+      [
+       0.34,
+       6.0
+      ],
+      [
+       0.34,
+       6.4
+      ],
+      [
+       0.34,
+       6.8
+      ],
+      [
+       0.34,
+       7.2
+      ],
+      [
+       0.34,
+       7.6
+      ],
+      [
+       0.34,
+       8.0
+      ],
+      [
+       0.34,
+       8.4
+      ],
+      [
+       0.34,
+       8.8
+      ],
+      [
+       0.34,
+       9.2
+      ],
+      [
+       0.34,
+       9.6
       ],
       [
        0,
        9.7
       ]
      ],
-     "seg": 6,
+     "seg": 12,
      "at": [
       [
        -4.6,
@@ -1302,15 +1523,27 @@
        0
       ]
      ],
-     "color": "wood_dark"
+     "color": "cream",
+     "rules": [
+      {
+       "type": "strata",
+       "step": 0.8,
+       "colors": [
+        "cream",
+        "bubblegum"
+       ]
+      }
+     ]
     },
     {
      "prim": "box",
      "size": [
-      1.25,
+      1.27,
       8.83,
-      0.3
+      0.32
      ],
+     "bevel": 0.1,
+     "bevel_segments": 2,
      "rot": [
       15.8,
       0,
@@ -1338,15 +1571,17 @@
        8.6
       ]
      ],
-     "color": "red"
+     "color": "berry"
     },
     {
      "prim": "box",
      "size": [
-      1.25,
+      1.27,
       8.83,
-      0.3
+      0.32
      ],
+     "bevel": 0.1,
+     "bevel_segments": 2,
      "rot": [
       15.8,
       0,
@@ -1377,269 +1612,375 @@
      "color": "white"
     },
     {
-     "prim": "box",
-     "size": [
-      10.0,
-      0.2,
-      0.7
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -0.1
+      ],
+      [
+       0.62,
+       -0.1
+      ],
+      [
+       0.62,
+       0.1
+      ],
+      [
+       0,
+       0.1
+      ]
+     ],
+     "seg": 16,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      [
+       -4.375,
+       -4.62,
+       6.75
+      ],
+      [
+       -1.875,
+       -4.62,
+       6.75
+      ],
+      [
+       0.625,
+       -4.62,
+       6.75
+      ],
+      [
+       3.125,
+       -4.62,
+       6.75
+      ]
+     ],
+     "color": "berry"
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -0.1
+      ],
+      [
+       0.62,
+       -0.1
+      ],
+      [
+       0.62,
+       0.1
+      ],
+      [
+       0,
+       0.1
+      ]
+     ],
+     "seg": 16,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "at": [
+      [
+       -3.125,
+       -4.62,
+       6.75
+      ],
+      [
+       -0.625,
+       -4.62,
+       6.75
+      ],
+      [
+       1.875,
+       -4.62,
+       6.75
+      ],
+      [
+       4.375,
+       -4.62,
+       6.75
+      ]
+     ],
+     "color": "white"
+    },
+    {
+     "prim": "ico",
+     "r": 0.5,
+     "subdiv": 2,
+     "pos": [
+      -4.6,
+      -3.9,
+      7.9
+     ],
+     "color": "honey"
+    },
+    {
+     "prim": "ico",
+     "r": 0.5,
+     "subdiv": 2,
+     "pos": [
+      4.6,
+      -3.9,
+      7.9
+     ],
+     "color": "honey"
+    },
+    {
+     "prim": "rod",
+     "a": [
+      -3.0,
+      -2.9,
+      3.75
+     ],
+     "b": [
+      -3.0,
+      -2.9,
+      5.4
+     ],
+     "r": 0.1,
+     "seg": 8,
+     "color": "white"
+    },
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       -0.22
+      ],
+      [
+       0.8,
+       -0.22
+      ],
+      [
+       0.92,
+       0
+      ],
+      [
+       0.8,
+       0.22
+      ],
+      [
+       0,
+       0.22
+      ]
+     ],
+     "seg": 24,
+     "rot": [
+      90,
+      0,
+      0
      ],
      "pos": [
-      0,
-      -4.62,
-      7.05
+      -3.0,
+      -2.9,
+      6.0
      ],
-     "color": "red_dark"
+     "color": "berry",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 8,
+       "colors": [
+        "berry",
+        "white"
+       ]
+      }
+     ]
     },
     {
-     "prim": "lathe",
-     "profile": [
-      [
-       0,
-       -0.09
-      ],
-      [
-       0.62,
-       -0.09
-      ],
-      [
-       0.62,
-       0.09
-      ],
-      [
-       0,
-       0.09
-      ]
+     "prim": "rod",
+     "a": [
+      -1.0,
+      -2.9,
+      3.75
      ],
-     "seg": 10,
-     "rot": [
-      90,
-      0,
-      0
+     "b": [
+      -1.0,
+      -2.9,
+      5.4
      ],
-     "at": [
-      [
-       -4.375,
-       -4.62,
-       6.75
-      ],
-      [
-       -1.875,
-       -4.62,
-       6.75
-      ],
-      [
-       0.625,
-       -4.62,
-       6.75
-      ],
-      [
-       3.125,
-       -4.62,
-       6.75
-      ]
-     ],
-     "color": "red"
-    },
-    {
-     "prim": "lathe",
-     "profile": [
-      [
-       0,
-       -0.09
-      ],
-      [
-       0.62,
-       -0.09
-      ],
-      [
-       0.62,
-       0.09
-      ],
-      [
-       0,
-       0.09
-      ]
-     ],
-     "seg": 10,
-     "rot": [
-      90,
-      0,
-      0
-     ],
-     "at": [
-      [
-       -3.125,
-       -4.62,
-       6.75
-      ],
-      [
-       -0.625,
-       -4.62,
-       6.75
-      ],
-      [
-       1.875,
-       -4.62,
-       6.75
-      ],
-      [
-       4.375,
-       -4.62,
-       6.75
-      ]
-     ],
+     "r": 0.1,
+     "seg": 8,
      "color": "white"
     },
     {
-     "prim": "rod",
-     "a": [
-      -4.6,
-      -3.4,
-      6.5
-     ],
-     "b": [
-      4.6,
-      -3.4,
-      6.5
-     ],
-     "r": 0.12,
-     "seg": 6,
-     "color": "wood_dark"
-    },
-    {
-     "prim": "rod",
-     "a": [
-      0,
-      0,
-      0
-     ],
-     "b": [
-      0,
-      0,
-      0.55
-     ],
-     "r": 0.07,
-     "seg": 4,
-     "at": [
+     "prim": "lathe",
+     "profile": [
       [
-       -2.6,
-       -3.4,
-       5.95
+       0,
+       -0.22
+      ],
+      [
+       0.8,
+       -0.22
+      ],
+      [
+       0.92,
+       0
+      ],
+      [
+       0.8,
+       0.22
       ],
       [
        0,
-       -3.4,
-       5.95
-      ],
-      [
-       2.6,
-       -3.4,
-       5.95
+       0.22
       ]
      ],
-     "color": "rope_dark"
-    },
-    {
-     "prim": "torus",
-     "R": 0.6,
-     "r": 0.19,
-     "seg": 12,
-     "seg2": 6,
+     "seg": 24,
      "rot": [
       90,
       0,
       0
      ],
-     "at": [
+     "pos": [
+      -1.0,
+      -2.9,
+      6.0
+     ],
+     "color": "sky",
+     "rules": [
+      {
+       "type": "stripes",
+       "count": 8,
+       "colors": [
+        "sky",
+        "white"
+       ]
+      }
+     ]
+    },
+    {
+     "prim": "rod",
+     "a": [
+      1.0,
+      -2.9,
+      3.75
+     ],
+     "b": [
+      1.0,
+      -2.9,
+      5.4
+     ],
+     "r": 0.1,
+     "seg": 8,
+     "color": "white"
+    },
+    {
+     "prim": "lathe",
+     "profile": [
       [
-       -2.6,
-       -3.4,
-       5.35
+       0,
+       -0.22
+      ],
+      [
+       0.8,
+       -0.22
+      ],
+      [
+       0.92,
+       0
+      ],
+      [
+       0.8,
+       0.22
       ],
       [
        0,
-       -3.4,
-       5.35
-      ],
-      [
-       2.6,
-       -3.4,
-       5.35
+       0.22
       ]
      ],
-     "color": "rope",
-     "rules": [
-      {
-       "type": "stripes",
-       "count": 12,
-       "colors": [
-        "rope",
-        "rope_dark"
-       ]
-      }
-     ]
-    },
-    {
-     "prim": "torus",
-     "R": 0.6,
-     "r": 0.19,
-     "seg": 12,
-     "seg2": 6,
+     "seg": 24,
      "rot": [
-      0,
       90,
+      0,
       0
      ],
-     "at": [
-      [
-       -4.95,
-       -3.9,
-       5.0
-      ],
-      [
-       4.95,
-       -3.9,
-       5.0
-      ]
+     "pos": [
+      1.0,
+      -2.9,
+      6.0
      ],
-     "color": "rope",
+     "color": "honey",
      "rules": [
       {
        "type": "stripes",
-       "count": 12,
+       "count": 8,
        "colors": [
-        "rope",
-        "rope_dark"
+        "honey",
+        "white"
        ]
       }
      ]
     },
     {
-     "prim": "torus",
-     "R": 0.65,
-     "r": 0.2,
-     "seg": 12,
-     "seg2": 6,
-     "at": [
+     "prim": "rod",
+     "a": [
+      3.0,
+      -2.9,
+      3.75
+     ],
+     "b": [
+      3.0,
+      -2.9,
+      5.4
+     ],
+     "r": 0.1,
+     "seg": 8,
+     "color": "white"
+    },
+    {
+     "prim": "lathe",
+     "profile": [
       [
-       3.0,
-       -2.9,
-       3.92
+       0,
+       -0.22
       ],
       [
-       3.0,
-       -2.9,
-       4.3
+       0.8,
+       -0.22
+      ],
+      [
+       0.92,
+       0
+      ],
+      [
+       0.8,
+       0.22
+      ],
+      [
+       0,
+       0.22
       ]
      ],
-     "color": "rope",
+     "seg": 24,
+     "rot": [
+      90,
+      0,
+      0
+     ],
+     "pos": [
+      3.0,
+      -2.9,
+      6.0
+     ],
+     "color": "mint_deep",
      "rules": [
       {
        "type": "stripes",
-       "count": 12,
+       "count": 8,
        "colors": [
-        "rope",
-        "rope_dark"
+        "mint_deep",
+        "white"
        ]
       }
      ]
@@ -1650,18 +1991,19 @@
    "name": "MeadowTree",
    "kind": "tree",
    "origin": "base_centre",
-   "tri_cap": 4000,
-   "tri_target": 2500,
+   "tri_cap": 6000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
     11,
-    14,
+    14.3,
     11
    ],
    "front": {
-    "blender": "none (radial)",
-    "roblox": "none (radial)"
+    "blender": "face +Y",
+    "roblox": "face +Z (camera)"
    },
-   "collision": "Box is acceptable; a trunk-sized invisible box is kinder",
+   "collision": "Box is acceptable",
    "parts": [
     {
      "prim": "lathe",
@@ -1671,206 +2013,269 @@
        0
       ],
       [
-       1.35,
+       1.4,
        0
       ],
       [
-       0.95,
-       0.6
+       1.1,
+       0.4
       ],
       [
-       0.75,
-       3.5
+       0.8,
+       1.2
       ],
       [
        0.7,
-       6.5
+       4.0
+      ],
+      [
+       0.68,
+       6.6
       ],
       [
        0,
-       6.6
+       6.7
       ]
      ],
-     "seg": 7,
-     "color": "wood_mid",
-     "rules": [
-      {
-       "type": "stripes",
-       "count": 7,
-       "colors": [
-        "wood_mid",
-        "wood_dark"
-       ]
-      }
-     ]
+     "seg": 16,
+     "color": "caramel"
     },
     {
      "prim": "ico",
-     "r": 4.0,
+     "r": 4.2,
      "subdiv": 3,
      "pos": [
       0,
       0,
       9.0
      ],
-     "color": "leaf_mid",
-     "noise": {
-      "amp": 0.36,
-      "scale": 1.6,
-      "seed": 1
-     },
-     "rules": [
-      {
-       "type": "normal",
-       "min_nz": 0.45,
-       "color": "leaf_light"
-      },
-      {
-       "type": "normal",
-       "max_nz": -0.35,
-       "color": "leaf_dark"
-      }
-     ]
+     "color": "grass"
     },
     {
      "prim": "ico",
      "r": 2.7,
-     "subdiv": 3,
+     "subdiv": 2,
      "pos": [
-      2.9,
-      0.5,
+      3.0,
+      -0.6,
       7.9
      ],
-     "color": "leaf_mid",
-     "noise": {
-      "amp": 0.243,
-      "scale": 1.6,
-      "seed": 2
-     },
-     "rules": [
-      {
-       "type": "normal",
-       "min_nz": 0.45,
-       "color": "leaf_light"
-      },
-      {
-       "type": "normal",
-       "max_nz": -0.35,
-       "color": "leaf_dark"
-      }
-     ]
+     "color": "grass"
     },
     {
      "prim": "ico",
      "r": 2.8,
-     "subdiv": 3,
+     "subdiv": 2,
      "pos": [
-      -2.8,
-      -0.4,
+      -3.0,
+      -0.6,
       8.1
      ],
-     "color": "leaf_mid",
-     "noise": {
-      "amp": 0.252,
-      "scale": 1.6,
-      "seed": 3
-     },
-     "rules": [
-      {
-       "type": "normal",
-       "min_nz": 0.45,
-       "color": "leaf_light"
-      },
-      {
-       "type": "normal",
-       "max_nz": -0.35,
-       "color": "leaf_dark"
-      }
-     ]
+     "color": "grass"
     },
     {
      "prim": "ico",
-     "r": 2.6,
-     "subdiv": 3,
+     "r": 2.8,
+     "subdiv": 2,
      "pos": [
-      0.4,
-      -2.6,
-      8.4
-     ],
-     "color": "leaf_mid",
-     "noise": {
-      "amp": 0.23399999999999999,
-      "scale": 1.6,
-      "seed": 4
-     },
-     "rules": [
-      {
-       "type": "normal",
-       "min_nz": 0.45,
-       "color": "leaf_light"
-      },
-      {
-       "type": "normal",
-       "max_nz": -0.35,
-       "color": "leaf_dark"
-      }
-     ]
-    },
-    {
-     "prim": "ico",
-     "r": 2.7,
-     "subdiv": 3,
-     "pos": [
-      -0.3,
-      2.7,
+      0.3,
+      -2.8,
       8.6
      ],
-     "color": "leaf_mid",
-     "noise": {
-      "amp": 0.243,
-      "scale": 1.6,
-      "seed": 5
-     },
-     "rules": [
-      {
-       "type": "normal",
-       "min_nz": 0.45,
-       "color": "leaf_light"
-      },
-      {
-       "type": "normal",
-       "max_nz": -0.35,
-       "color": "leaf_dark"
-      }
-     ]
+     "color": "grass"
     },
     {
      "prim": "ico",
      "r": 2.6,
-     "subdiv": 3,
+     "subdiv": 2,
      "pos": [
       0.2,
-      0.3,
-      11.4
+      -0.4,
+      11.7
      ],
-     "color": "leaf_mid",
-     "noise": {
-      "amp": 0.23399999999999999,
-      "scale": 1.6,
-      "seed": 6
-     },
-     "rules": [
-      {
-       "type": "normal",
-       "min_nz": 0.45,
-       "color": "leaf_light"
-      },
-      {
-       "type": "normal",
-       "max_nz": -0.35,
-       "color": "leaf_dark"
-      }
+     "color": "grass"
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -1.26,
+      3.9455790300537643,
+      8.916
+     ],
+     "color": "eye",
+     "scale": [
+      0.504,
+      0.35280000000000006,
+      0.7812
      ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -1.4112,
+      4.247979030053765,
+      9.193200000000001
+     ],
+     "color": "white",
+     "scale": [
+      0.2016,
+      0.1512,
+      0.2268
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -2.1,
+      3.5222947869819183,
+      8.244
+     ],
+     "color": "blush",
+     "scale": [
+      0.504,
+      0.17640000000000003,
+      0.3024
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      1.26,
+      3.9455790300537643,
+      8.916
+     ],
+     "color": "eye",
+     "scale": [
+      0.504,
+      0.35280000000000006,
+      0.7812
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      1.1088,
+      4.247979030053765,
+      9.193200000000001
+     ],
+     "color": "white",
+     "scale": [
+      0.2016,
+      0.1512,
+      0.2268
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      2.1,
+      3.5222947869819183,
+      8.244
+     ],
+     "color": "blush",
+     "scale": [
+      0.504,
+      0.17640000000000003,
+      0.3024
+     ]
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -0.504,
+       0.252
+      ],
+      [
+       -0.336,
+       0.112
+      ],
+      [
+       -0.168,
+       0.028
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.168,
+       0.028
+      ],
+      [
+       0.336,
+       0.112
+      ],
+      [
+       0.504,
+       0.252
+      ]
+     ],
+     "sides": 6,
+     "rx": 0.11087999999999999,
+     "ry": 0.1512,
+     "pos": [
+      0.0,
+      4.0884650618255245,
+      8.286
+     ],
+     "color": "eye"
+    },
+    {
+     "prim": "ico",
+     "r": 0.42,
+     "subdiv": 2,
+     "pos": [
+      2.3,
+      2.918277654557314,
+      10.8
+     ],
+     "color": "red_candy"
+    },
+    {
+     "prim": "ico",
+     "r": 0.42,
+     "subdiv": 2,
+     "pos": [
+      -2.5,
+      2.6184554438136374,
+      11.0
+     ],
+     "color": "red_candy"
+    },
+    {
+     "prim": "ico",
+     "r": 0.42,
+     "subdiv": 2,
+     "pos": [
+      3.2,
+      2.4999999999999996,
+      8.2
+     ],
+     "color": "red_candy"
+    },
+    {
+     "prim": "ico",
+     "r": 0.42,
+     "subdiv": 2,
+     "pos": [
+      -3.4,
+      2.29165214862028,
+      8.4
+     ],
+     "color": "red_candy"
     }
    ]
   },
@@ -1878,321 +2283,1238 @@
    "name": "CanyonRockArch",
    "kind": "landmark",
    "origin": "base_centre",
-   "tri_cap": 5000,
-   "tri_target": "3000-8000",
+   "tri_cap": 9000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
-    30,
-    22,
+    31,
+    21,
     10
    ],
    "front": {
-    "blender": "arch opening faces +/-Y",
-    "roblox": "opening faces +/-Z (camera sees through it)"
+    "blender": "opening faces +/-Y; cloud faces +Y",
+    "roblox": "opening faces +/-Z"
    },
-   "collision": "PreciseConvexDecomposition if anything passes under the span; Box fills the opening",
+   "collision": "PreciseConvexDecomposition if anything passes under the span",
    "clip_below": 0.0,
    "parts": [
     {
      "prim": "sweep",
      "path": [
       [
-       -10.4,
+       -14.0,
        -0.8
       ],
       [
-       -10.343,
-       1.563
+       -13.933,
+       1.16
       ],
       [
-       -10.173,
-       3.891
+       -13.731,
+       3.102
       ],
       [
-       -9.889,
-       6.15
+       -13.397,
+       5.006
       ],
       [
-       -9.493,
-       8.309
+       -12.934,
+       6.854
       ],
       [
-       -8.986,
-       10.334
+       -12.347,
+       8.628
       ],
       [
-       -8.369,
-       12.197
+       -11.641,
+       10.311
       ],
       [
-       -7.642,
-       13.871
+       -10.822,
+       11.888
       ],
       [
-       -6.805,
-       15.33
+       -9.899,
+       13.342
       ],
       [
-       -5.854,
-       16.555
+       -8.882,
+       14.66
       ],
       [
-       -4.779,
-       17.526
+       -7.778,
+       15.829
       ],
       [
-       -3.558,
-       18.23
+       -6.6,
+       16.838
       ],
       [
-       -2.128,
-       18.657
+       -5.358,
+       17.678
+      ],
+      [
+       -4.064,
+       18.339
+      ],
+      [
+       -2.731,
+       18.816
+      ],
+      [
+       -1.372,
+       19.104
       ],
       [
        0.0,
-       18.8
+       19.2
       ],
       [
-       2.128,
-       18.657
+       1.372,
+       19.104
       ],
       [
-       3.558,
-       18.23
+       2.731,
+       18.816
       ],
       [
-       4.779,
-       17.526
+       4.064,
+       18.339
       ],
       [
-       5.854,
-       16.555
+       5.358,
+       17.678
       ],
       [
-       6.805,
-       15.33
+       6.6,
+       16.838
       ],
       [
-       7.642,
-       13.871
+       7.778,
+       15.829
       ],
       [
-       8.369,
-       12.197
+       8.882,
+       14.66
       ],
       [
-       8.986,
-       10.334
+       9.899,
+       13.342
       ],
       [
-       9.493,
-       8.309
+       10.822,
+       11.888
       ],
       [
-       9.889,
-       6.15
+       11.641,
+       10.311
       ],
       [
-       10.173,
-       3.891
+       12.347,
+       8.628
       ],
       [
-       10.343,
-       1.563
+       12.934,
+       6.854
       ],
       [
-       10.4,
+       13.397,
+       5.006
+      ],
+      [
+       13.731,
+       3.102
+      ],
+      [
+       13.933,
+       1.16
+      ],
+      [
+       14.0,
        -0.8
       ]
      ],
-     "sides": 9,
-     "rx": [
-      4.7,
-      3.5,
-      2.9,
-      3.5,
-      4.7
+     "sides": 12,
+     "rx": 0.98,
+     "ry": 3.4,
+     "color": "berry"
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -12.3,
+       -0.8
+      ],
+      [
+       -12.241,
+       0.994
+      ],
+      [
+       -12.064,
+       2.77
+      ],
+      [
+       -11.77,
+       4.512
+      ],
+      [
+       -11.364,
+       6.203
+      ],
+      [
+       -10.848,
+       7.827
+      ],
+      [
+       -10.227,
+       9.367
+      ],
+      [
+       -9.508,
+       10.809
+      ],
+      [
+       -8.697,
+       12.14
+      ],
+      [
+       -7.803,
+       13.346
+      ],
+      [
+       -6.834,
+       14.416
+      ],
+      [
+       -5.798,
+       15.339
+      ],
+      [
+       -4.707,
+       16.107
+      ],
+      [
+       -3.571,
+       16.712
+      ],
+      [
+       -2.4,
+       17.148
+      ],
+      [
+       -1.206,
+       17.412
+      ],
+      [
+       0.0,
+       17.5
+      ],
+      [
+       1.206,
+       17.412
+      ],
+      [
+       2.4,
+       17.148
+      ],
+      [
+       3.571,
+       16.712
+      ],
+      [
+       4.707,
+       16.107
+      ],
+      [
+       5.798,
+       15.339
+      ],
+      [
+       6.834,
+       14.416
+      ],
+      [
+       7.803,
+       13.346
+      ],
+      [
+       8.697,
+       12.14
+      ],
+      [
+       9.508,
+       10.809
+      ],
+      [
+       10.227,
+       9.367
+      ],
+      [
+       10.848,
+       7.827
+      ],
+      [
+       11.364,
+       6.203
+      ],
+      [
+       11.77,
+       4.512
+      ],
+      [
+       12.064,
+       2.77
+      ],
+      [
+       12.241,
+       0.994
+      ],
+      [
+       12.3,
+       -0.8
+      ]
      ],
-     "ry": [
-      4.9,
-      4.4,
-      3.9,
-      4.4,
-      4.9
+     "sides": 12,
+     "rx": 0.98,
+     "ry": 3.4,
+     "color": "sunset"
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -10.6,
+       -0.8
+      ],
+      [
+       -10.549,
+       0.827
+      ],
+      [
+       -10.396,
+       2.438
+      ],
+      [
+       -10.144,
+       4.019
+      ],
+      [
+       -9.793,
+       5.553
+      ],
+      [
+       -9.348,
+       7.025
+      ],
+      [
+       -8.814,
+       8.422
+      ],
+      [
+       -8.194,
+       9.731
+      ],
+      [
+       -7.495,
+       10.938
+      ],
+      [
+       -6.725,
+       12.032
+      ],
+      [
+       -5.889,
+       13.002
+      ],
+      [
+       -4.997,
+       13.84
+      ],
+      [
+       -4.056,
+       14.536
+      ],
+      [
+       -3.077,
+       15.085
+      ],
+      [
+       -2.068,
+       15.481
+      ],
+      [
+       -1.039,
+       15.72
+      ],
+      [
+       0.0,
+       15.8
+      ],
+      [
+       1.039,
+       15.72
+      ],
+      [
+       2.068,
+       15.481
+      ],
+      [
+       3.077,
+       15.085
+      ],
+      [
+       4.056,
+       14.536
+      ],
+      [
+       4.997,
+       13.84
+      ],
+      [
+       5.889,
+       13.002
+      ],
+      [
+       6.725,
+       12.032
+      ],
+      [
+       7.495,
+       10.938
+      ],
+      [
+       8.194,
+       9.731
+      ],
+      [
+       8.814,
+       8.422
+      ],
+      [
+       9.348,
+       7.025
+      ],
+      [
+       9.793,
+       5.553
+      ],
+      [
+       10.144,
+       4.019
+      ],
+      [
+       10.396,
+       2.438
+      ],
+      [
+       10.549,
+       0.827
+      ],
+      [
+       10.6,
+       -0.8
+      ]
      ],
-     "color": "sandstone",
-     "noise": {
-      "amp": 0.75,
-      "scale": 0.22,
-      "seed": 7
-     },
-     "cap_color": "sandstone_dark",
-     "rules": [
-      {
-       "type": "strata",
-       "step": 2.3,
-       "colors": [
-        "sandstone",
-        "sandstone_light",
-        "sandstone",
-        "sandstone_dark"
-       ]
-      },
-      {
-       "type": "normal",
-       "min_nz": 0.75,
-       "color": "canyon_tan"
-      },
-      {
-       "type": "normal",
-       "max_nz": -0.6,
-       "color": "sandstone_deep"
-      }
+     "sides": 12,
+     "rx": 0.98,
+     "ry": 3.4,
+     "color": "butter"
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -8.9,
+       -0.8
+      ],
+      [
+       -8.857,
+       0.66
+      ],
+      [
+       -8.729,
+       2.107
+      ],
+      [
+       -8.517,
+       3.525
+      ],
+      [
+       -8.223,
+       4.902
+      ],
+      [
+       -7.849,
+       6.224
+      ],
+      [
+       -7.4,
+       7.478
+      ],
+      [
+       -6.88,
+       8.652
+      ],
+      [
+       -6.293,
+       9.736
+      ],
+      [
+       -5.646,
+       10.718
+      ],
+      [
+       -4.945,
+       11.589
+      ],
+      [
+       -4.195,
+       12.341
+      ],
+      [
+       -3.406,
+       12.966
+      ],
+      [
+       -2.584,
+       13.458
+      ],
+      [
+       -1.736,
+       13.814
+      ],
+      [
+       -0.872,
+       14.028
+      ],
+      [
+       0.0,
+       14.1
+      ],
+      [
+       0.872,
+       14.028
+      ],
+      [
+       1.736,
+       13.814
+      ],
+      [
+       2.584,
+       13.458
+      ],
+      [
+       3.406,
+       12.966
+      ],
+      [
+       4.195,
+       12.341
+      ],
+      [
+       4.945,
+       11.589
+      ],
+      [
+       5.646,
+       10.718
+      ],
+      [
+       6.293,
+       9.736
+      ],
+      [
+       6.88,
+       8.652
+      ],
+      [
+       7.4,
+       7.478
+      ],
+      [
+       7.849,
+       6.224
+      ],
+      [
+       8.223,
+       4.902
+      ],
+      [
+       8.517,
+       3.525
+      ],
+      [
+       8.729,
+       2.107
+      ],
+      [
+       8.857,
+       0.66
+      ],
+      [
+       8.9,
+       -0.8
+      ]
+     ],
+     "sides": 12,
+     "rx": 0.98,
+     "ry": 3.4,
+     "color": "grass"
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -7.2,
+       -0.8
+      ],
+      [
+       -7.165,
+       0.494
+      ],
+      [
+       -7.062,
+       1.775
+      ],
+      [
+       -6.89,
+       3.032
+      ],
+      [
+       -6.652,
+       4.251
+      ],
+      [
+       -6.35,
+       5.422
+      ],
+      [
+       -5.987,
+       6.534
+      ],
+      [
+       -5.566,
+       7.574
+      ],
+      [
+       -5.091,
+       8.534
+      ],
+      [
+       -4.568,
+       9.404
+      ],
+      [
+       -4.0,
+       10.175
+      ],
+      [
+       -3.394,
+       10.841
+      ],
+      [
+       -2.755,
+       11.395
+      ],
+      [
+       -2.09,
+       11.832
+      ],
+      [
+       -1.405,
+       12.146
+      ],
+      [
+       -0.706,
+       12.336
+      ],
+      [
+       0.0,
+       12.4
+      ],
+      [
+       0.706,
+       12.336
+      ],
+      [
+       1.405,
+       12.146
+      ],
+      [
+       2.09,
+       11.832
+      ],
+      [
+       2.755,
+       11.395
+      ],
+      [
+       3.394,
+       10.841
+      ],
+      [
+       4.0,
+       10.175
+      ],
+      [
+       4.568,
+       9.404
+      ],
+      [
+       5.091,
+       8.534
+      ],
+      [
+       5.566,
+       7.574
+      ],
+      [
+       5.987,
+       6.534
+      ],
+      [
+       6.35,
+       5.422
+      ],
+      [
+       6.652,
+       4.251
+      ],
+      [
+       6.89,
+       3.032
+      ],
+      [
+       7.062,
+       1.775
+      ],
+      [
+       7.165,
+       0.494
+      ],
+      [
+       7.2,
+       -0.8
+      ]
+     ],
+     "sides": 12,
+     "rx": 0.98,
+     "ry": 3.4,
+     "color": "sky"
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -5.5,
+       -0.8
+      ],
+      [
+       -5.474,
+       0.327
+      ],
+      [
+       -5.394,
+       1.444
+      ],
+      [
+       -5.263,
+       2.538
+      ],
+      [
+       -5.081,
+       3.601
+      ],
+      [
+       -4.851,
+       4.621
+      ],
+      [
+       -4.573,
+       5.589
+      ],
+      [
+       -4.252,
+       6.496
+      ],
+      [
+       -3.889,
+       7.332
+      ],
+      [
+       -3.489,
+       8.09
+      ],
+      [
+       -3.056,
+       8.762
+      ],
+      [
+       -2.593,
+       9.342
+      ],
+      [
+       -2.105,
+       9.825
+      ],
+      [
+       -1.597,
+       10.205
+      ],
+      [
+       -1.073,
+       10.479
+      ],
+      [
+       -0.539,
+       10.645
+      ],
+      [
+       0.0,
+       10.7
+      ],
+      [
+       0.539,
+       10.645
+      ],
+      [
+       1.073,
+       10.479
+      ],
+      [
+       1.597,
+       10.205
+      ],
+      [
+       2.105,
+       9.825
+      ],
+      [
+       2.593,
+       9.342
+      ],
+      [
+       3.056,
+       8.762
+      ],
+      [
+       3.489,
+       8.09
+      ],
+      [
+       3.889,
+       7.332
+      ],
+      [
+       4.252,
+       6.496
+      ],
+      [
+       4.573,
+       5.589
+      ],
+      [
+       4.851,
+       4.621
+      ],
+      [
+       5.081,
+       3.601
+      ],
+      [
+       5.263,
+       2.538
+      ],
+      [
+       5.394,
+       1.444
+      ],
+      [
+       5.474,
+       0.327
+      ],
+      [
+       5.5,
+       -0.8
+      ]
+     ],
+     "sides": 12,
+     "rx": 0.98,
+     "ry": 3.4,
+     "color": "lilac"
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -9.8,
+      0.4,
+      0.6
+     ],
+     "color": "white",
+     "scale": [
+      5.2,
+      4.4,
+      3.4
      ]
     },
     {
-     "prim": "lathe",
-     "profile": [
-      [
-       0,
-       0
-      ],
-      [
-       5.4,
-       0
-      ],
-      [
-       5.2,
-       1.3
-      ],
-      [
-       4.2,
-       2.6
-      ],
-      [
-       2.0,
-       3.3
-      ],
-      [
-       0,
-       3.4
-      ]
-     ],
-     "seg": 9,
-     "scale": [
-      1,
-      0.92,
-      1
-     ],
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
      "pos": [
-      -10.2,
-      0,
-      -0.3
+      -13.2,
+      -0.6,
+      0.2
      ],
-     "noise": {
-      "amp": 0.16,
-      "scale": 0.45,
-      "seed": 3,
-      "mode": "radial"
-     },
-     "color": "sandstone",
-     "cap_color": "sandstone_dark",
-     "rules": [
-      {
-       "type": "strata",
-       "step": 2.3,
-       "colors": [
-        "sandstone",
-        "sandstone_light",
-        "sandstone",
-        "sandstone_dark"
-       ]
-      },
-      {
-       "type": "normal",
-       "min_nz": 0.75,
-       "color": "canyon_tan"
-      },
-      {
-       "type": "normal",
-       "max_nz": -0.6,
-       "color": "sandstone_deep"
-      }
+     "color": "white",
+     "scale": [
+      3.4,
+      3.6,
+      2.6
      ]
     },
     {
-     "prim": "lathe",
-     "profile": [
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -6.8,
+      -0.4,
+      0.2
+     ],
+     "color": "white",
+     "scale": [
+      3.0,
+      3.4,
+      2.4
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -11.360000000000001,
+      4.4229232965096426,
+      1.3479999999999999
+     ],
+     "color": "eye",
+     "scale": [
+      0.272,
+      0.19040000000000004,
+      0.42160000000000003
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -11.441600000000001,
+      4.586123296509642,
+      1.4975999999999998
+     ],
+     "color": "white",
+     "scale": [
+      0.10880000000000001,
+      0.0816,
+      0.12240000000000001
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -12.4,
+      4.16334199221915,
+      0.8039999999999999
+     ],
+     "color": "blush",
+     "scale": [
+      0.272,
+      0.09520000000000002,
+      0.1632
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -8.24,
+      4.4229232965096426,
+      1.3479999999999999
+     ],
+     "color": "eye",
+     "scale": [
+      0.272,
+      0.19040000000000004,
+      0.42160000000000003
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -8.3216,
+      4.586123296509642,
+      1.4975999999999998
+     ],
+     "color": "white",
+     "scale": [
+      0.10880000000000001,
+      0.0816,
+      0.12240000000000001
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -7.200000000000001,
+      4.16334199221915,
+      0.8039999999999999
+     ],
+     "color": "blush",
+     "scale": [
+      0.272,
+      0.09520000000000002,
+      0.1632
+     ]
+    },
+    {
+     "prim": "sweep",
+     "path": [
       [
-       0,
-       0
+       -0.272,
+       0.136
       ],
       [
-       5.4,
-       0
+       -0.1813,
+       0.0604
       ],
       [
-       5.2,
-       1.3
+       -0.0907,
+       0.0151
       ],
       [
-       4.2,
-       2.6
+       0.0,
+       0.0
       ],
       [
-       2.0,
-       3.3
+       0.0907,
+       0.0151
       ],
       [
-       0,
-       3.4
+       0.1813,
+       0.0604
+      ],
+      [
+       0.272,
+       0.136
       ]
      ],
-     "seg": 9,
-     "scale": [
-      1,
-      0.92,
-      1
-     ],
+     "sides": 6,
+     "rx": 0.05984,
+     "ry": 0.0816,
      "pos": [
-      10.2,
-      0,
-      -0.3
+      -9.8,
+      4.762006762047102,
+      0.838
      ],
-     "rot": [
-      0,
-      0,
-      20
+     "color": "eye"
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      9.8,
+      0.4,
+      0.6
      ],
-     "noise": {
-      "amp": 0.16,
-      "scale": 0.45,
-      "seed": 5,
-      "mode": "radial"
-     },
-     "color": "sandstone",
-     "cap_color": "sandstone_dark",
-     "rules": [
-      {
-       "type": "strata",
-       "step": 2.3,
-       "colors": [
-        "sandstone",
-        "sandstone_light",
-        "sandstone",
-        "sandstone_dark"
-       ]
-      },
-      {
-       "type": "normal",
-       "min_nz": 0.75,
-       "color": "canyon_tan"
-      },
-      {
-       "type": "normal",
-       "max_nz": -0.6,
-       "color": "sandstone_deep"
-      }
+     "color": "white",
+     "scale": [
+      5.2,
+      4.4,
+      3.4
      ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      13.2,
+      -0.6,
+      0.2
+     ],
+     "color": "white",
+     "scale": [
+      3.4,
+      3.6,
+      2.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      6.8,
+      -0.4,
+      0.2
+     ],
+     "color": "white",
+     "scale": [
+      3.0,
+      3.4,
+      2.4
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      8.24,
+      4.4229232965096426,
+      1.3479999999999999
+     ],
+     "color": "eye",
+     "scale": [
+      0.272,
+      0.19040000000000004,
+      0.42160000000000003
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      8.1584,
+      4.586123296509642,
+      1.4975999999999998
+     ],
+     "color": "white",
+     "scale": [
+      0.10880000000000001,
+      0.0816,
+      0.12240000000000001
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      7.200000000000001,
+      4.16334199221915,
+      0.8039999999999999
+     ],
+     "color": "blush",
+     "scale": [
+      0.272,
+      0.09520000000000002,
+      0.1632
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      11.360000000000001,
+      4.4229232965096426,
+      1.3479999999999999
+     ],
+     "color": "eye",
+     "scale": [
+      0.272,
+      0.19040000000000004,
+      0.42160000000000003
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      11.278400000000001,
+      4.586123296509642,
+      1.4975999999999998
+     ],
+     "color": "white",
+     "scale": [
+      0.10880000000000001,
+      0.0816,
+      0.12240000000000001
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      12.4,
+      4.16334199221915,
+      0.8039999999999999
+     ],
+     "color": "blush",
+     "scale": [
+      0.272,
+      0.09520000000000002,
+      0.1632
+     ]
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -0.272,
+       0.136
+      ],
+      [
+       -0.1813,
+       0.0604
+      ],
+      [
+       -0.0907,
+       0.0151
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.0907,
+       0.0151
+      ],
+      [
+       0.1813,
+       0.0604
+      ],
+      [
+       0.272,
+       0.136
+      ]
+     ],
+     "sides": 6,
+     "rx": 0.05984,
+     "ry": 0.0816,
+     "pos": [
+      9.8,
+      4.762006762047102,
+      0.838
+     ],
+     "color": "eye"
     }
    ]
   },
@@ -2200,16 +3522,17 @@
    "name": "GlacierCrystal",
    "kind": "rock",
    "origin": "base_centre",
-   "tri_cap": 4000,
-   "tri_target": 600,
+   "tri_cap": 6000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
     7,
     10,
-    7
+    6
    ],
    "front": {
-    "blender": "none",
-    "roblox": "none"
+    "blender": "face +Y",
+    "roblox": "face +Z"
    },
    "collision": "Hull",
    "clip_below": 0.0,
@@ -2217,35 +3540,17 @@
     {
      "prim": "ico",
      "r": 1.0,
-     "subdiv": 1,
-     "scale": [
-      3.3,
-      2.8,
-      1.5
-     ],
+     "subdiv": 3,
      "pos": [
       0,
       0,
       0.3
      ],
-     "color": "glacier_rock",
-     "cap_color": "glacier_rock_dark",
-     "noise": {
-      "amp": 0.12,
-      "scale": 1.2,
-      "seed": 2
-     },
-     "rules": [
-      {
-       "type": "normal",
-       "min_nz": 0.55,
-       "color": "snow"
-      },
-      {
-       "type": "normal",
-       "max_nz": 0.0,
-       "color": "glacier_rock_dark"
-      }
+     "color": "snow",
+     "scale": [
+      3.3,
+      2.8,
+      1.8
      ]
     },
     {
@@ -2261,17 +3566,17 @@
       ],
       [
        1.3,
-       7.4
+       7.0
       ],
       [
        0,
-       9.600000000000001
+       9.2
       ]
      ],
      "seg": 6,
      "pos": [
       0,
-      0,
+      -0.4,
       0
      ],
      "rot": [
@@ -2288,13 +3593,13 @@
        "colors": [
         "ice_light",
         "ice_mid",
-        "ice_pale"
+        "lilac_light"
        ]
       },
       {
        "type": "normal",
        "min_nz": 0.55,
-       "color": "ice_pale"
+       "color": "ice"
       }
      ]
     },
@@ -2311,17 +3616,17 @@
       ],
       [
        0.9,
-       4.4
+       4.2
       ],
       [
        0,
-       5.9
+       5.7
       ]
      ],
      "seg": 6,
      "pos": [
       1.9,
-      0.6,
+      -0.2,
       0
      ],
      "rot": [
@@ -2338,13 +3643,13 @@
        "colors": [
         "ice_light",
         "ice_mid",
-        "ice_pale"
+        "lilac_light"
        ]
       },
       {
        "type": "normal",
        "min_nz": 0.55,
-       "color": "ice_pale"
+       "color": "ice"
       }
      ]
     },
@@ -2361,17 +3666,17 @@
       ],
       [
        0.95,
-       4.8
+       4.6
       ],
       [
        0,
-       6.3
+       6.1
       ]
      ],
      "seg": 6,
      "pos": [
       -1.8,
-      -0.3,
+      -0.5,
       0
      ],
      "rot": [
@@ -2388,13 +3693,13 @@
        "colors": [
         "ice_light",
         "ice_mid",
-        "ice_pale"
+        "lilac_light"
        ]
       },
       {
        "type": "normal",
        "min_nz": 0.55,
-       "color": "ice_pale"
+       "color": "ice"
       }
      ]
     },
@@ -2438,13 +3743,13 @@
        "colors": [
         "ice_light",
         "ice_mid",
-        "ice_pale"
+        "lilac_light"
        ]
       },
       {
        "type": "normal",
        "min_nz": 0.55,
-       "color": "ice_pale"
+       "color": "ice"
       }
      ]
     },
@@ -2470,12 +3775,12 @@
      ],
      "seg": 6,
      "pos": [
-      -0.7,
-      1.9,
+      -0.9,
+      -1.6,
       0
      ],
      "rot": [
-      -30,
+      30,
       -6,
       0
      ],
@@ -2488,13 +3793,13 @@
        "colors": [
         "ice_light",
         "ice_mid",
-        "ice_pale"
+        "lilac_light"
        ]
       },
       {
        "type": "normal",
        "min_nz": 0.55,
-       "color": "ice_pale"
+       "color": "ice"
       }
      ]
     },
@@ -2538,15 +3843,153 @@
        "colors": [
         "ice_light",
         "ice_mid",
-        "ice_pale"
+        "lilac_light"
        ]
       },
       {
        "type": "normal",
        "min_nz": 0.55,
-       "color": "ice_pale"
+       "color": "ice"
       }
      ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -0.9899999999999999,
+      2.6100648877757813,
+      0.516
+     ],
+     "color": "eye",
+     "scale": [
+      0.18000000000000002,
+      0.12600000000000003,
+      0.279
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -1.0439999999999998,
+      2.7180648877757814,
+      0.615
+     ],
+     "color": "white",
+     "scale": [
+      0.07200000000000001,
+      0.054,
+      0.081
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -1.65,
+      2.3980603882304545,
+      0.22799999999999998
+     ],
+     "color": "blush",
+     "scale": [
+      0.18000000000000002,
+      0.06300000000000001,
+      0.108
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      0.9899999999999999,
+      2.6100648877757813,
+      0.516
+     ],
+     "color": "eye",
+     "scale": [
+      0.18000000000000002,
+      0.12600000000000003,
+      0.279
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      0.9359999999999998,
+      2.7180648877757814,
+      0.615
+     ],
+     "color": "white",
+     "scale": [
+      0.07200000000000001,
+      0.054,
+      0.081
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      1.65,
+      2.3980603882304545,
+      0.22799999999999998
+     ],
+     "color": "blush",
+     "scale": [
+      0.18000000000000002,
+      0.06300000000000001,
+      0.108
+     ]
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -0.18,
+       0.09
+      ],
+      [
+       -0.12,
+       0.04
+      ],
+      [
+       -0.06,
+       0.01
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.06,
+       0.01
+      ],
+      [
+       0.12,
+       0.04
+      ],
+      [
+       0.18,
+       0.09
+      ]
+     ],
+     "sides": 6,
+     "rx": 0.039599999999999996,
+     "ry": 0.054,
+     "pos": [
+      0.0,
+      2.780739716372353,
+      0.246
+     ],
+     "color": "eye"
     }
    ]
   },
@@ -2554,16 +3997,17 @@
    "name": "VolcanoBoulder",
    "kind": "rock",
    "origin": "base_centre",
-   "tri_cap": 4000,
-   "tri_target": 600,
+   "tri_cap": 7000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
-    9,
+    9.6,
     8,
-    8
+    8.4
    ],
    "front": {
-    "blender": "none",
-    "roblox": "none"
+    "blender": "face +Y",
+    "roblox": "face +Z"
    },
    "collision": "Hull",
    "clip_below": 0.0,
@@ -2572,42 +4016,36 @@
    "parts": [
     {
      "prim": "ico",
-     "r": 0.86,
-     "subdiv": 1,
-     "scale": [
-      4.8,
-      4.2,
-      4.6
-     ],
+     "r": 0.88,
+     "subdiv": 2,
      "pos": [
       0,
       0,
-      3.4
+      3.6
      ],
      "color": "lava_yellow",
-     "cap_color": "lava_orange"
+     "scale": [
+      4.8,
+      4.2,
+      4.4
+     ]
     },
     {
      "prim": "ico",
      "r": 1.0,
-     "subdiv": 2,
+     "subdiv": 3,
      "scale": [
       4.8,
       4.2,
-      4.6
+      4.4
      ],
      "pos": [
       0,
       0,
-      3.4
+      3.6
      ],
-     "color": "basalt",
-     "cap_color": "basalt_dark",
-     "noise": {
-      "amp": 0.14,
-      "scale": 1.3,
-      "seed": 11
-     },
+     "color": "plum_light",
+     "cap_color": "tangerine",
      "shatter": {
       "planes": [
        [
@@ -2617,33 +4055,153 @@
         0.12
        ],
        [
-        0.15,
-        1,
-        -0.35,
-        -0.08
-       ],
-       [
         0.25,
         -0.3,
         1,
         0.22
        ]
       ],
-      "gap": 0.1,
-      "cut_color": "lava_orange"
-     },
-     "rules": [
-      {
-       "type": "normal",
-       "min_nz": 0.6,
-       "color": "basalt_light"
-      },
-      {
-       "type": "normal",
-       "max_nz": -0.3,
-       "color": "basalt_dark"
-      }
+      "gap": 0.12,
+      "cut_color": "tangerine"
+     }
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -1.44,
+      3.9410218050018453,
+      3.8200000000000003
+     ],
+     "color": "eye",
+     "scale": [
+      0.418,
+      0.2926,
+      0.6478999999999999
      ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -1.5654,
+      4.191821805001846,
+      4.0499
+     ],
+     "color": "white",
+     "scale": [
+      0.1672,
+      0.12539999999999998,
+      0.1881
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -2.4,
+      3.5717679845701062,
+      3.116
+     ],
+     "color": "blush",
+     "scale": [
+      0.418,
+      0.1463,
+      0.25079999999999997
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      1.44,
+      3.9410218050018453,
+      3.8200000000000003
+     ],
+     "color": "eye",
+     "scale": [
+      0.418,
+      0.2926,
+      0.6478999999999999
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      1.3146,
+      4.191821805001846,
+      4.0499
+     ],
+     "color": "white",
+     "scale": [
+      0.1672,
+      0.12539999999999998,
+      0.1881
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      2.4,
+      3.5717679845701062,
+      3.116
+     ],
+     "color": "blush",
+     "scale": [
+      0.418,
+      0.1463,
+      0.25079999999999997
+     ]
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -0.418,
+       0.209
+      ],
+      [
+       -0.2787,
+       0.0929
+      ],
+      [
+       -0.1393,
+       0.0232
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.1393,
+       0.0232
+      ],
+      [
+       0.2787,
+       0.0929
+      ],
+      [
+       0.418,
+       0.209
+      ]
+     ],
+     "sides": 6,
+     "rx": 0.09195999999999999,
+     "ry": 0.12539999999999998,
+     "pos": [
+      0.0,
+      4.137147235847804,
+      3.16
+     ],
+     "color": "eye"
     }
    ]
   },
@@ -2651,15 +4209,17 @@
    "name": "SkyBalloon",
    "kind": "prop",
    "origin": "base_centre",
-   "tri_cap": 5000,
+   "tri_cap": 7000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
     10,
-    16,
+    16.5,
     10
    ],
    "front": {
-    "blender": "none (radial)",
-    "roblox": "none (radial)"
+    "blender": "face +Y",
+    "roblox": "face +Z"
    },
    "collision": "CanCollide=false (sky decor)",
    "glow_radius": 1.5,
@@ -2709,76 +4269,37 @@
        16.5
       ]
      ],
-     "seg": 16,
-     "color": "red",
+     "seg": 32,
+     "color": "bubblegum",
      "rules": [
       {
        "type": "stripes",
        "count": 16,
        "colors": [
-        "red",
-        "white",
-        "yellow",
-        "white"
+        "bubblegum",
+        "cream",
+        "sky_pastel",
+        "cream",
+        "butter",
+        "cream",
+        "lilac_light",
+        "cream"
        ]
-      },
-      {
-       "type": "bands",
-       "zmin": 16.0,
-       "stops": [
-        [
-         16.0,
-         "gold"
-        ]
-       ]
-      },
-      {
-       "type": "normal",
-       "max_nz": -0.95,
-       "color": "charcoal"
       }
      ]
     },
     {
      "prim": "torus",
      "R": 0.95,
-     "r": 0.16,
-     "seg": 12,
-     "seg2": 4,
+     "r": 0.18,
+     "seg": 16,
+     "seg2": 8,
      "pos": [
       0,
       0,
       6.6
      ],
-     "color": "wood_dark"
-    },
-    {
-     "prim": "lathe",
-     "profile": [
-      [
-       0,
-       -0.2
-      ],
-      [
-       0.4,
-       -0.2
-      ],
-      [
-       0.4,
-       0.2
-      ],
-      [
-       0,
-       0.2
-      ]
-     ],
-     "seg": 8,
-     "pos": [
-      0,
-      0,
-      4.4
-     ],
-     "color": "steel_dark"
+     "color": "cookie_dark"
     },
     {
      "prim": "lathe",
@@ -2796,20 +4317,13 @@
        1.3
       ]
      ],
-     "seg": 6,
+     "seg": 10,
      "pos": [
       0,
       0,
       4.6
      ],
-     "color": "lava_orange",
-     "rules": [
-      {
-       "type": "normal",
-       "min_nz": 0.2,
-       "color": "lava_yellow"
-      }
-     ]
+     "color": "tangerine"
     },
     {
      "prim": "box",
@@ -2818,35 +4332,30 @@
       2.4,
       2.0
      ],
-     "bevel": 0.12,
+     "bevel": 0.35,
+     "bevel_segments": 3,
      "pos": [
       0,
       0,
       1.0
      ],
-     "color": "wood_light",
-     "rules": [
-      {
-       "type": "normal",
-       "max_nz": -0.5,
-       "color": "wood_dark"
-      }
-     ]
+     "color": "cookie"
     },
     {
      "prim": "box",
      "size": [
-      2.65,
-      2.65,
-      0.35
+      2.7,
+      2.7,
+      0.4
      ],
-     "bevel": 0.08,
+     "bevel": 0.18,
+     "bevel_segments": 2,
      "pos": [
       0,
       0,
       2.05
      ],
-     "color": "wood_dark"
+     "color": "cookie_dark"
     },
     {
      "prim": "rod",
@@ -2861,8 +4370,8 @@
       6.6
      ],
      "r": 0.07,
-     "seg": 4,
-     "color": "rope_dark"
+     "seg": 6,
+     "color": "cookie_dark"
     },
     {
      "prim": "rod",
@@ -2877,8 +4386,8 @@
       6.6
      ],
      "r": 0.07,
-     "seg": 4,
-     "color": "rope_dark"
+     "seg": 6,
+     "color": "cookie_dark"
     },
     {
      "prim": "rod",
@@ -2893,8 +4402,8 @@
       6.6
      ],
      "r": 0.07,
-     "seg": 4,
-     "color": "rope_dark"
+     "seg": 6,
+     "color": "cookie_dark"
     },
     {
      "prim": "rod",
@@ -2909,40 +4418,146 @@
       6.6
      ],
      "r": 0.07,
-     "seg": 4,
-     "color": "rope_dark"
+     "seg": 6,
+     "color": "cookie_dark"
     },
     {
-     "prim": "rod",
-     "a": [
-      1.0,
-      0,
-      4.4
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -1.5,
+      4.660830156742466,
+      12.856
      ],
-     "b": [
-      0.4,
-      0,
-      4.4
-     ],
-     "r": 0.06,
-     "seg": 4,
-     "color": "steel_dark"
+     "color": "eye",
+     "scale": [
+      0.38,
+      0.266,
+      0.589
+     ]
     },
     {
-     "prim": "rod",
-     "a": [
-      -1.0,
-      0,
-      4.4
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -1.6139999999999999,
+      4.888830156742466,
+      13.065
      ],
-     "b": [
-      -0.4,
-      0,
-      4.4
+     "color": "white",
+     "scale": [
+      0.152,
+      0.11399999999999999,
+      0.17099999999999999
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -2.5,
+      4.2822506932686695,
+      12.248000000000001
      ],
-     "r": 0.06,
-     "seg": 4,
-     "color": "steel_dark"
+     "color": "blush",
+     "scale": [
+      0.38,
+      0.133,
+      0.22799999999999998
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      1.5,
+      4.660830156742466,
+      12.856
+     ],
+     "color": "eye",
+     "scale": [
+      0.38,
+      0.266,
+      0.589
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      1.3860000000000001,
+      4.888830156742466,
+      13.065
+     ],
+     "color": "white",
+     "scale": [
+      0.152,
+      0.11399999999999999,
+      0.17099999999999999
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      2.5,
+      4.2822506932686695,
+      12.248000000000001
+     ],
+     "color": "blush",
+     "scale": [
+      0.38,
+      0.133,
+      0.22799999999999998
+     ]
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -0.38,
+       0.19
+      ],
+      [
+       -0.2533,
+       0.0844
+      ],
+      [
+       -0.1267,
+       0.0211
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.1267,
+       0.0211
+      ],
+      [
+       0.2533,
+       0.0844
+      ],
+      [
+       0.38,
+       0.19
+      ]
+     ],
+     "sides": 6,
+     "rx": 0.0836,
+     "ry": 0.11399999999999999,
+     "pos": [
+      0.0,
+      4.959749493522059,
+      12.286
+     ],
+     "color": "eye"
     }
    ]
   },
@@ -2950,19 +4565,20 @@
    "name": "FloatingIsland_Meadow",
    "kind": "cliff",
    "origin": "top_centre",
-   "tri_cap": 1500,
-   "tri_target": 1500,
+   "tri_cap": 20000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
     30,
     18,
     40
    ],
    "front": {
-    "blender": "none (top footprint 30 X by 40 Y)",
-    "roblox": "none (top footprint 30 X by 40 Z)"
+    "blender": "top 30 X by 40 Y; cloud face +Y",
+    "roblox": "top 30 X by 40 Z; cloud face +Z (camera)"
    },
-   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
-   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail.",
+   "collision": "CanCollide=false (the deck part above carries collision)",
+   "notes": "cake body (frosting top, drip blobs, layers) on a ring of cloud puffs, one smiling puff toward the camera. Stretch-safe.",
    "parts": [
     {
      "prim": "lathe",
@@ -2972,106 +4588,77 @@
        0
       ],
       [
-       1.0,
+       0.97,
        0
       ],
       [
        1.0,
-       -0.9
+       -0.35
       ],
       [
-       0.98,
-       -1.9
+       0.99,
+       -1.0
+      ],
+      [
+       0.95,
+       -1.25
       ],
       [
        0.93,
-       -2.9
+       -1.5
+      ],
+      [
+       0.93,
+       -5.5
+      ],
+      [
+       0.915,
+       -6.4
       ],
       [
        0.86,
-       -4.4
+       -7.5
       ],
       [
-       0.78,
-       -6.1
+       0.74,
+       -9.1
       ],
       [
-       0.69,
-       -7.7
+       0.55,
+       -10.5
       ],
       [
-       0.58,
-       -9.6
-      ],
-      [
-       0.47,
-       -11.4
-      ],
-      [
-       0.36,
-       -13.2
-      ],
-      [
-       0.24,
-       -15.0
-      ],
-      [
-       0.12,
-       -16.7
+       0.32,
+       -11.5
       ],
       [
        0,
-       -18.0
+       -11.9
       ]
      ],
-     "seg": 24,
+     "seg": 56,
      "superellipse": 5,
      "scale": [
       15,
       20,
       1
      ],
-     "color": "earth",
-     "noise": {
-      "amp": 0.13,
-      "scale": 3.1,
-      "scale_z": 0.45,
-      "seed": 1,
-      "mode": "radial",
-      "lock_above": -1.0,
-      "one_sided": "in"
-     },
+     "color": "cookie",
      "rules": [
       {
-       "type": "strata",
-       "step": 3.0,
-       "colors": [
-        "earth",
-        "earth_dark"
-       ]
-      },
-      {
        "type": "bands",
-       "zmin": -14.0,
-       "zmax": 99,
        "stops": [
         [
-         -1.0,
+         -1.3,
          "grass"
         ],
         [
-         -2.0,
-         "grass_dark"
-        ]
-       ]
-      },
-      {
-       "type": "bands",
-       "zmax": -13.0,
-       "stops": [
+         -6.0,
+         "cookie"
+        ],
         [
          -99,
-         "steel_dark"
+         "cookie_dark"
         ]
        ]
       },
@@ -3081,6 +4668,656 @@
        "color": "grass"
       }
      ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.1,
+      2.732,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.045,
+      8.643,
+      -2.6
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      13.022,
+      15.205,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      8.875,
+      18.609,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      4.138,
+      18.992,
+      -2.6
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      0.0,
+      19.0,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -4.138,
+      18.992,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -8.875,
+      18.609,
+      -2.6
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -13.022,
+      15.205,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.045,
+      8.643,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.1,
+      2.732,
+      -2.6
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.1,
+      -2.732,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.045,
+      -8.643,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -13.022,
+      -15.205,
+      -2.6
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -8.875,
+      -18.609,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -4.138,
+      -18.992,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -0.0,
+      -19.0,
+      -2.6
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      4.138,
+      -18.992,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      8.875,
+      -18.609,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      13.022,
+      -15.205,
+      -2.6
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.045,
+      -8.643,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.1,
+      -2.732,
+      -2.0
+     ],
+     "color": "cream",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      8.869,
+      4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      3.674,
+      11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -3.674,
+      11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -8.869,
+      4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -8.869,
+      -4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -3.674,
+      -11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      3.674,
+      -11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      8.869,
+      -4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      0,
+      13.6,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.8,
+      5.2,
+      3.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      0,
+      0,
+      -13.3
+     ],
+     "color": "white",
+     "scale": [
+      8.0,
+      10.5,
+      4.7
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -1.44,
+      18.447263363012166,
+      -9.732
+     ],
+     "color": "eye",
+     "scale": [
+      0.42900000000000005,
+      0.3003,
+      0.66495
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -1.5687,
+      18.704663363012166,
+      -9.496049999999999
+     ],
+     "color": "white",
+     "scale": [
+      0.1716,
+      0.1287,
+      0.19305
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -2.4,
+      18.053540720999415,
+      -10.356
+     ],
+     "color": "blush",
+     "scale": [
+      0.42900000000000005,
+      0.15015,
+      0.2574
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      1.44,
+      18.447263363012166,
+      -9.732
+     ],
+     "color": "eye",
+     "scale": [
+      0.42900000000000005,
+      0.3003,
+      0.66495
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      1.3113,
+      18.704663363012166,
+      -9.496049999999999
+     ],
+     "color": "white",
+     "scale": [
+      0.1716,
+      0.1287,
+      0.19305
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      2.4,
+      18.053540720999415,
+      -10.356
+     ],
+     "color": "blush",
+     "scale": [
+      0.42900000000000005,
+      0.15015,
+      0.2574
+     ]
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -0.429,
+       0.2145
+      ],
+      [
+       -0.286,
+       0.0953
+      ],
+      [
+       -0.143,
+       0.0238
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.143,
+       0.0238
+      ],
+      [
+       0.286,
+       0.0953
+      ],
+      [
+       0.429,
+       0.2145
+      ]
+     ],
+     "sides": 6,
+     "rx": 0.09437999999999999,
+     "ry": 0.1287,
+     "pos": [
+      0.0,
+      18.75475947326294,
+      -10.317
+     ],
+     "color": "eye"
     }
    ]
   },
@@ -3088,19 +5325,20 @@
    "name": "FloatingIsland_Canyon",
    "kind": "cliff",
    "origin": "top_centre",
-   "tri_cap": 1500,
-   "tri_target": 1500,
+   "tri_cap": 20000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
     30,
     18,
     40
    ],
    "front": {
-    "blender": "none (top footprint 30 X by 40 Y)",
-    "roblox": "none (top footprint 30 X by 40 Z)"
+    "blender": "top 30 X by 40 Y; cloud face +Y",
+    "roblox": "top 30 X by 40 Z; cloud face +Z (camera)"
    },
-   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
-   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail.",
+   "collision": "CanCollide=false (the deck part above carries collision)",
+   "notes": "cake body (frosting top, drip blobs, layers) on a ring of cloud puffs, one smiling puff toward the camera. Stretch-safe.",
    "parts": [
     {
      "prim": "lathe",
@@ -3110,112 +5348,736 @@
        0
       ],
       [
-       1.0,
+       0.97,
        0
       ],
       [
        1.0,
-       -0.9
+       -0.35
       ],
       [
-       0.98,
-       -1.9
+       0.99,
+       -1.0
+      ],
+      [
+       0.95,
+       -1.25
       ],
       [
        0.93,
-       -2.9
+       -1.5
+      ],
+      [
+       0.93,
+       -5.5
+      ],
+      [
+       0.915,
+       -6.4
       ],
       [
        0.86,
-       -4.4
+       -7.5
       ],
       [
-       0.78,
-       -6.1
+       0.74,
+       -9.1
       ],
       [
-       0.69,
-       -7.7
+       0.55,
+       -10.5
       ],
       [
-       0.58,
-       -9.6
-      ],
-      [
-       0.47,
-       -11.4
-      ],
-      [
-       0.36,
-       -13.2
-      ],
-      [
-       0.24,
-       -15.0
-      ],
-      [
-       0.12,
-       -16.7
+       0.32,
+       -11.5
       ],
       [
        0,
-       -18.0
+       -11.9
       ]
      ],
-     "seg": 24,
+     "seg": 56,
      "superellipse": 5,
      "scale": [
       15,
       20,
       1
      ],
-     "color": "sandstone",
-     "noise": {
-      "amp": 0.13,
-      "scale": 3.1,
-      "scale_z": 0.45,
-      "seed": 2,
-      "mode": "radial",
-      "lock_above": -1.0,
-      "one_sided": "in"
-     },
+     "color": "apricot",
      "rules": [
       {
-       "type": "strata",
-       "step": 2.3,
-       "colors": [
-        "sandstone_light",
-        "sandstone",
-        "sandstone_dark",
-        "sandstone"
-       ]
-      },
-      {
        "type": "bands",
-       "zmin": -1.0,
        "stops": [
         [
-         -1.0,
-         "canyon_tan"
-        ]
-       ]
-      },
-      {
-       "type": "bands",
-       "zmax": -14.5,
-       "stops": [
+         -1.3,
+         "butter"
+        ],
+        [
+         -6.0,
+         "apricot"
+        ],
         [
          -99,
-         "sandstone_deep"
+         "apricot_dark"
         ]
        ]
       },
       {
        "type": "normal",
        "min_nz": 0.9,
-       "color": "canyon_tan"
+       "color": "butter"
       }
      ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.1,
+      2.732,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.045,
+      8.643,
+      -2.6
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      13.022,
+      15.205,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      8.875,
+      18.609,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      4.138,
+      18.992,
+      -2.6
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      0.0,
+      19.0,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -4.138,
+      18.992,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -8.875,
+      18.609,
+      -2.6
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -13.022,
+      15.205,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.045,
+      8.643,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.1,
+      2.732,
+      -2.6
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.1,
+      -2.732,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.045,
+      -8.643,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -13.022,
+      -15.205,
+      -2.6
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -8.875,
+      -18.609,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -4.138,
+      -18.992,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -0.0,
+      -19.0,
+      -2.6
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      4.138,
+      -18.992,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      8.875,
+      -18.609,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      13.022,
+      -15.205,
+      -2.6
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.045,
+      -8.643,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.1,
+      -2.732,
+      -2.0
+     ],
+     "color": "pink_light",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      8.869,
+      4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      3.674,
+      11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -3.674,
+      11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -8.869,
+      4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -8.869,
+      -4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -3.674,
+      -11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      3.674,
+      -11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      8.869,
+      -4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      0,
+      13.6,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.8,
+      5.2,
+      3.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      0,
+      0,
+      -13.3
+     ],
+     "color": "white",
+     "scale": [
+      8.0,
+      10.5,
+      4.7
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -1.44,
+      18.447263363012166,
+      -9.732
+     ],
+     "color": "eye",
+     "scale": [
+      0.42900000000000005,
+      0.3003,
+      0.66495
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -1.5687,
+      18.704663363012166,
+      -9.496049999999999
+     ],
+     "color": "white",
+     "scale": [
+      0.1716,
+      0.1287,
+      0.19305
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -2.4,
+      18.053540720999415,
+      -10.356
+     ],
+     "color": "blush",
+     "scale": [
+      0.42900000000000005,
+      0.15015,
+      0.2574
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      1.44,
+      18.447263363012166,
+      -9.732
+     ],
+     "color": "eye",
+     "scale": [
+      0.42900000000000005,
+      0.3003,
+      0.66495
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      1.3113,
+      18.704663363012166,
+      -9.496049999999999
+     ],
+     "color": "white",
+     "scale": [
+      0.1716,
+      0.1287,
+      0.19305
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      2.4,
+      18.053540720999415,
+      -10.356
+     ],
+     "color": "blush",
+     "scale": [
+      0.42900000000000005,
+      0.15015,
+      0.2574
+     ]
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -0.429,
+       0.2145
+      ],
+      [
+       -0.286,
+       0.0953
+      ],
+      [
+       -0.143,
+       0.0238
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.143,
+       0.0238
+      ],
+      [
+       0.286,
+       0.0953
+      ],
+      [
+       0.429,
+       0.2145
+      ]
+     ],
+     "sides": 6,
+     "rx": 0.09437999999999999,
+     "ry": 0.1287,
+     "pos": [
+      0.0,
+      18.75475947326294,
+      -10.317
+     ],
+     "color": "eye"
     }
    ]
   },
@@ -3223,19 +6085,20 @@
    "name": "FloatingIsland_Glacier",
    "kind": "cliff",
    "origin": "top_centre",
-   "tri_cap": 1500,
-   "tri_target": 1500,
+   "tri_cap": 20000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
     30,
     18,
     40
    ],
    "front": {
-    "blender": "none (top footprint 30 X by 40 Y)",
-    "roblox": "none (top footprint 30 X by 40 Z)"
+    "blender": "top 30 X by 40 Y; cloud face +Y",
+    "roblox": "top 30 X by 40 Z; cloud face +Z (camera)"
    },
-   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
-   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail.",
+   "collision": "CanCollide=false (the deck part above carries collision)",
+   "notes": "cake body (frosting top, drip blobs, layers) on a ring of cloud puffs, one smiling puff toward the camera. Stretch-safe.",
    "parts": [
     {
      "prim": "lathe",
@@ -3245,105 +6108,77 @@
        0
       ],
       [
-       1.0,
+       0.97,
        0
       ],
       [
        1.0,
-       -0.9
+       -0.35
       ],
       [
-       0.98,
-       -1.9
+       0.99,
+       -1.0
+      ],
+      [
+       0.95,
+       -1.25
       ],
       [
        0.93,
-       -2.9
+       -1.5
+      ],
+      [
+       0.93,
+       -5.5
+      ],
+      [
+       0.915,
+       -6.4
       ],
       [
        0.86,
-       -4.4
+       -7.5
       ],
       [
-       0.78,
-       -6.1
+       0.74,
+       -9.1
       ],
       [
-       0.69,
-       -7.7
+       0.55,
+       -10.5
       ],
       [
-       0.58,
-       -9.6
-      ],
-      [
-       0.47,
-       -11.4
-      ],
-      [
-       0.36,
-       -13.2
-      ],
-      [
-       0.24,
-       -15.0
-      ],
-      [
-       0.12,
-       -16.7
+       0.32,
+       -11.5
       ],
       [
        0,
-       -18.0
+       -11.9
       ]
      ],
-     "seg": 24,
+     "seg": 56,
      "superellipse": 5,
      "scale": [
       15,
       20,
       1
      ],
-     "color": "ice_light",
-     "noise": {
-      "amp": 0.13,
-      "scale": 3.1,
-      "scale_z": 0.45,
-      "seed": 3,
-      "mode": "radial",
-      "lock_above": -1.0,
-      "one_sided": "in"
-     },
+     "color": "ice_mid",
      "rules": [
       {
-       "type": "strata",
-       "step": 3.0,
-       "colors": [
-        "ice_light",
-        "ice_mid"
-       ]
-      },
-      {
        "type": "bands",
-       "zmax": -10.0,
        "stops": [
         [
-         -14.0,
-         "ice_deep"
+         -1.3,
+         "snow"
+        ],
+        [
+         -6.0,
+         "ice_mid"
         ],
         [
          -99,
-         "ice_dark"
-        ]
-       ]
-      },
-      {
-       "type": "bands",
-       "zmin": -2.0,
-       "stops": [
-        [
-         -2.0,
-         "snow"
+         "ice_deep"
         ]
        ]
       },
@@ -3353,6 +6188,656 @@
        "color": "snow"
       }
      ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.1,
+      2.732,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.045,
+      8.643,
+      -2.6
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      13.022,
+      15.205,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      8.875,
+      18.609,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      4.138,
+      18.992,
+      -2.6
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      0.0,
+      19.0,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -4.138,
+      18.992,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -8.875,
+      18.609,
+      -2.6
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -13.022,
+      15.205,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.045,
+      8.643,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.1,
+      2.732,
+      -2.6
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.1,
+      -2.732,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.045,
+      -8.643,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -13.022,
+      -15.205,
+      -2.6
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -8.875,
+      -18.609,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -4.138,
+      -18.992,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -0.0,
+      -19.0,
+      -2.6
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      4.138,
+      -18.992,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      8.875,
+      -18.609,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      13.022,
+      -15.205,
+      -2.6
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.045,
+      -8.643,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.1,
+      -2.732,
+      -2.0
+     ],
+     "color": "snow",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      8.869,
+      4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      3.674,
+      11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -3.674,
+      11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -8.869,
+      4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -8.869,
+      -4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -3.674,
+      -11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      3.674,
+      -11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      8.869,
+      -4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      0,
+      13.6,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.8,
+      5.2,
+      3.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      0,
+      0,
+      -13.3
+     ],
+     "color": "white",
+     "scale": [
+      8.0,
+      10.5,
+      4.7
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -1.44,
+      18.447263363012166,
+      -9.732
+     ],
+     "color": "eye",
+     "scale": [
+      0.42900000000000005,
+      0.3003,
+      0.66495
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -1.5687,
+      18.704663363012166,
+      -9.496049999999999
+     ],
+     "color": "white",
+     "scale": [
+      0.1716,
+      0.1287,
+      0.19305
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -2.4,
+      18.053540720999415,
+      -10.356
+     ],
+     "color": "blush",
+     "scale": [
+      0.42900000000000005,
+      0.15015,
+      0.2574
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      1.44,
+      18.447263363012166,
+      -9.732
+     ],
+     "color": "eye",
+     "scale": [
+      0.42900000000000005,
+      0.3003,
+      0.66495
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      1.3113,
+      18.704663363012166,
+      -9.496049999999999
+     ],
+     "color": "white",
+     "scale": [
+      0.1716,
+      0.1287,
+      0.19305
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      2.4,
+      18.053540720999415,
+      -10.356
+     ],
+     "color": "blush",
+     "scale": [
+      0.42900000000000005,
+      0.15015,
+      0.2574
+     ]
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -0.429,
+       0.2145
+      ],
+      [
+       -0.286,
+       0.0953
+      ],
+      [
+       -0.143,
+       0.0238
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.143,
+       0.0238
+      ],
+      [
+       0.286,
+       0.0953
+      ],
+      [
+       0.429,
+       0.2145
+      ]
+     ],
+     "sides": 6,
+     "rx": 0.09437999999999999,
+     "ry": 0.1287,
+     "pos": [
+      0.0,
+      18.75475947326294,
+      -10.317
+     ],
+     "color": "eye"
     }
    ]
   },
@@ -3360,19 +6845,20 @@
    "name": "FloatingIsland_Volcano",
    "kind": "cliff",
    "origin": "top_centre",
-   "tri_cap": 1500,
-   "tri_target": 1500,
+   "tri_cap": 20000,
+   "shading": "smooth",
+   "smooth_angle": 48,
    "target_studs": [
     30,
     18,
     40
    ],
    "front": {
-    "blender": "none (top footprint 30 X by 40 Y)",
-    "roblox": "none (top footprint 30 X by 40 Z)"
+    "blender": "top 30 X by 40 Y; cloud face +Y",
+    "roblox": "top 30 X by 40 Z; cloud face +Z (camera)"
    },
-   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
-   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail.",
+   "collision": "CanCollide=false (the deck part above carries collision)",
+   "notes": "cake body (frosting top, drip blobs, layers) on a ring of cloud puffs, one smiling puff toward the camera. Stretch-safe.",
    "parts": [
     {
      "prim": "lathe",
@@ -3382,497 +6868,84 @@
        0
       ],
       [
-       1.0,
+       0.97,
        0
       ],
       [
        1.0,
-       -0.9
+       -0.35
       ],
       [
-       0.98,
-       -1.9
+       0.99,
+       -1.0
+      ],
+      [
+       0.95,
+       -1.25
       ],
       [
        0.93,
-       -2.9
+       -1.5
+      ],
+      [
+       0.93,
+       -5.5
+      ],
+      [
+       0.915,
+       -6.4
       ],
       [
        0.86,
-       -4.4
+       -7.5
       ],
       [
-       0.78,
-       -6.1
+       0.74,
+       -9.1
       ],
       [
-       0.69,
-       -7.7
+       0.55,
+       -10.5
       ],
       [
-       0.58,
-       -9.6
-      ],
-      [
-       0.47,
-       -11.4
-      ],
-      [
-       0.36,
-       -13.2
-      ],
-      [
-       0.24,
-       -15.0
-      ],
-      [
-       0.12,
-       -16.7
+       0.32,
+       -11.5
       ],
       [
        0,
-       -18.0
+       -11.9
       ]
      ],
-     "seg": 36,
+     "seg": 56,
      "superellipse": 5,
      "scale": [
       15,
       20,
       1
      ],
-     "color": "basalt",
-     "noise": {
-      "amp": 0.13,
-      "scale": 3.1,
-      "scale_z": 0.45,
-      "seed": 4,
-      "mode": "radial",
-      "lock_above": -1.0,
-      "one_sided": "in"
-     },
+     "color": "plum",
      "rules": [
       {
-       "type": "strata",
-       "step": 2.6,
-       "colors": [
-        "basalt",
-        "basalt_dark"
-       ]
-      },
-      {
        "type": "bands",
-       "zmin": -1.0,
        "stops": [
         [
-         -1.0,
-         "ash"
-        ]
-       ]
-      },
-      {
-       "type": "normal",
-       "min_nz": 0.9,
-       "color": "basalt_light"
-      },
-      {
-       "type": "stripes",
-       "count": 36,
-       "colors": [
-        null,
-        null,
-        null,
-        "lava_orange",
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-       ],
-       "zmax": -1.2,
-       "zmin": -15.5
-      },
-      {
-       "type": "stripes",
-       "count": 36,
-       "colors": [
-        null,
-        null,
-        null,
-        null,
-        "lava_red",
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-       ],
-       "zmax": -1.2,
-       "zmin": -9.0
-      },
-      {
-       "type": "stripes",
-       "count": 36,
-       "colors": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        "lava_orange",
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-       ],
-       "zmax": -1.2,
-       "zmin": -13.0
-      },
-      {
-       "type": "stripes",
-       "count": 36,
-       "colors": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        "lava_orange",
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-       ],
-       "zmax": -1.2,
-       "zmin": -16.5
-      },
-      {
-       "type": "stripes",
-       "count": 36,
-       "colors": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        "lava_yellow",
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-       ],
-       "zmax": -1.2,
-       "zmin": -6.0
-      },
-      {
-       "type": "stripes",
-       "count": 36,
-       "colors": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        "lava_orange",
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-       ],
-       "zmax": -1.2,
-       "zmin": -11.0
-      }
-     ]
-    }
-   ],
-   "glow_radius": 8.0,
-   "glow_max": 4
-  },
-  {
-   "name": "FloatingIsland_Sky",
-   "kind": "cliff",
-   "origin": "top_centre",
-   "tri_cap": 1500,
-   "tri_target": 1500,
-   "target_studs": [
-    30,
-    18,
-    40
-   ],
-   "front": {
-    "blender": "none (top footprint 30 X by 40 Y)",
-    "roblox": "none (top footprint 30 X by 40 Z)"
-   },
-   "collision": "CanCollide=false if the deck part above carries collision; otherwise Hull (Box makes a 30x18x40 block)",
-   "notes": "top is a superellipse (n=5) touching 30x40 at the axis midpoints; deck corners overhang the rounded corners by ~1.6 studs per axis. Stretch-safe: one lathe body, no small detail. Four cloud puffs ring the body at y~-6; stretched 4x they become longer cloud banks, which still reads.",
-   "parts": [
-    {
-     "prim": "lathe",
-     "profile": [
-      [
-       0,
-       0
-      ],
-      [
-       1.0,
-       0
-      ],
-      [
-       1.0,
-       -0.9
-      ],
-      [
-       0.98,
-       -1.9
-      ],
-      [
-       0.93,
-       -2.9
-      ],
-      [
-       0.86,
-       -4.4
-      ],
-      [
-       0.78,
-       -6.1
-      ],
-      [
-       0.69,
-       -7.7
-      ],
-      [
-       0.58,
-       -9.6
-      ],
-      [
-       0.47,
-       -11.4
-      ],
-      [
-       0.36,
-       -13.2
-      ],
-      [
-       0.24,
-       -15.0
-      ],
-      [
-       0.12,
-       -16.7
-      ],
-      [
-       0,
-       -18.0
-      ]
-     ],
-     "seg": 24,
-     "superellipse": 5,
-     "scale": [
-      15,
-      20,
-      1
-     ],
-     "color": "marble",
-     "noise": {
-      "amp": 0.08,
-      "scale": 3.1,
-      "scale_z": 0.45,
-      "seed": 5,
-      "mode": "radial",
-      "lock_above": -1.0,
-      "one_sided": "in"
-     },
-     "rules": [
-      {
-       "type": "strata",
-       "step": 3.0,
-       "colors": [
-        "marble",
-        "marble_shade"
-       ]
-      },
-      {
-       "type": "bands",
-       "zmin": -1.0,
-       "stops": [
+         -1.3,
+         "plum_light"
+        ],
         [
-         -1.0,
-         "gold"
-        ]
-       ]
-      },
-      {
-       "type": "bands",
-       "zmax": -15.5,
-       "stops": [
+         -6.0,
+         "plum"
+        ],
         [
          -99,
-         "gold"
+         "plum_dark"
         ]
        ]
       },
       {
        "type": "normal",
        "min_nz": 0.9,
-       "color": "marble"
+       "color": "plum_light"
       }
      ]
     },
@@ -3880,61 +6953,1413 @@
      "prim": "ico",
      "r": 1.0,
      "subdiv": 2,
-     "scale": [
-      4.6,
-      4.6,
-      3.0
+     "pos": [
+      14.1,
+      2.732,
+      -2.0
      ],
-     "at": [
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.045,
+      8.643,
+      -2.6
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      13.022,
+      15.205,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      8.875,
+      18.609,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      4.138,
+      18.992,
+      -2.6
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      0.0,
+      19.0,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -4.138,
+      18.992,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -8.875,
+      18.609,
+      -2.6
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -13.022,
+      15.205,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.045,
+      8.643,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.1,
+      2.732,
+      -2.6
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.1,
+      -2.732,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.045,
+      -8.643,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -13.022,
+      -15.205,
+      -2.6
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -8.875,
+      -18.609,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -4.138,
+      -18.992,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -0.0,
+      -19.0,
+      -2.6
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      4.138,
+      -18.992,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      8.875,
+      -18.609,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      13.022,
+      -15.205,
+      -2.6
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.045,
+      -8.643,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.1,
+      -2.732,
+      -2.0
+     ],
+     "color": "tangerine",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      8.869,
+      4.822,
+      -10.2
+     ],
+     "color": "lilac_light",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      3.674,
+      11.641,
+      -10.2
+     ],
+     "color": "lilac_light",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -3.674,
+      11.641,
+      -10.2
+     ],
+     "color": "lilac_light",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -8.869,
+      4.822,
+      -10.2
+     ],
+     "color": "lilac_light",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -8.869,
+      -4.822,
+      -10.2
+     ],
+     "color": "lilac_light",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -3.674,
+      -11.641,
+      -10.2
+     ],
+     "color": "lilac_light",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      3.674,
+      -11.641,
+      -10.2
+     ],
+     "color": "lilac_light",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      8.869,
+      -4.822,
+      -10.2
+     ],
+     "color": "lilac_light",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      0,
+      13.6,
+      -10.2
+     ],
+     "color": "lilac_light",
+     "scale": [
+      4.8,
+      5.2,
+      3.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      0,
+      0,
+      -13.3
+     ],
+     "color": "lilac_light",
+     "scale": [
+      8.0,
+      10.5,
+      4.7
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -1.44,
+      18.447263363012166,
+      -9.732
+     ],
+     "color": "eye",
+     "scale": [
+      0.42900000000000005,
+      0.3003,
+      0.66495
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -1.5687,
+      18.704663363012166,
+      -9.496049999999999
+     ],
+     "color": "white",
+     "scale": [
+      0.1716,
+      0.1287,
+      0.19305
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -2.4,
+      18.053540720999415,
+      -10.356
+     ],
+     "color": "blush",
+     "scale": [
+      0.42900000000000005,
+      0.15015,
+      0.2574
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      1.44,
+      18.447263363012166,
+      -9.732
+     ],
+     "color": "eye",
+     "scale": [
+      0.42900000000000005,
+      0.3003,
+      0.66495
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      1.3113,
+      18.704663363012166,
+      -9.496049999999999
+     ],
+     "color": "white",
+     "scale": [
+      0.1716,
+      0.1287,
+      0.19305
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      2.4,
+      18.053540720999415,
+      -10.356
+     ],
+     "color": "blush",
+     "scale": [
+      0.42900000000000005,
+      0.15015,
+      0.2574
+     ]
+    },
+    {
+     "prim": "sweep",
+     "path": [
       [
-       10.0,
-       0,
-       -5.2
+       -0.429,
+       0.2145
       ],
       [
-       -10.0,
-       0,
-       -5.2
+       -0.286,
+       0.0953
       ],
       [
-       0,
-       14.4,
-       -5.6
+       -0.143,
+       0.0238
       ],
       [
-       0,
-       -14.4,
-       -5.6
+       0.0,
+       0.0
       ],
       [
-       7.4,
-       10.0,
-       -7.4
+       0.143,
+       0.0238
       ],
       [
-       -7.4,
-       -10.0,
-       -7.4
+       0.286,
+       0.0953
+      ],
+      [
+       0.429,
+       0.2145
       ]
      ],
-     "color": "cloud",
-     "noise": {
-      "amp": 0.15,
-      "scale": 1.5,
-      "seed": 6
-     },
+     "sides": 6,
+     "rx": 0.09437999999999999,
+     "ry": 0.1287,
+     "pos": [
+      0.0,
+      18.75475947326294,
+      -10.317
+     ],
+     "color": "eye"
+    }
+   ],
+   "glow_radius": 8.0,
+   "glow_max": 40
+  },
+  {
+   "name": "FloatingIsland_Sky",
+   "kind": "cliff",
+   "origin": "top_centre",
+   "tri_cap": 20000,
+   "shading": "smooth",
+   "smooth_angle": 48,
+   "target_studs": [
+    30,
+    18,
+    40
+   ],
+   "front": {
+    "blender": "top 30 X by 40 Y; cloud face +Y",
+    "roblox": "top 30 X by 40 Z; cloud face +Z (camera)"
+   },
+   "collision": "CanCollide=false (the deck part above carries collision)",
+   "notes": "cake body (frosting top, drip blobs, layers) on a ring of cloud puffs, one smiling puff toward the camera. Stretch-safe.",
+   "parts": [
+    {
+     "prim": "lathe",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       0.97,
+       0
+      ],
+      [
+       1.0,
+       -0.35
+      ],
+      [
+       0.99,
+       -1.0
+      ],
+      [
+       0.95,
+       -1.25
+      ],
+      [
+       0.93,
+       -1.5
+      ],
+      [
+       0.93,
+       -5.5
+      ],
+      [
+       0.915,
+       -6.4
+      ],
+      [
+       0.86,
+       -7.5
+      ],
+      [
+       0.74,
+       -9.1
+      ],
+      [
+       0.55,
+       -10.5
+      ],
+      [
+       0.32,
+       -11.5
+      ],
+      [
+       0,
+       -11.9
+      ]
+     ],
+     "seg": 56,
+     "superellipse": 5,
+     "scale": [
+      15,
+      20,
+      1
+     ],
+     "color": "white",
      "rules": [
       {
-       "type": "normal",
-       "max_nz": -0.4,
-       "color": "sky_blue"
+       "type": "bands",
+       "stops": [
+        [
+         -1.3,
+         "cream"
+        ],
+        [
+         -6.0,
+         "white"
+        ],
+        [
+         -99,
+         "sky_pastel"
+        ]
+       ]
       },
       {
        "type": "normal",
-       "min_nz": 0.5,
-       "color": "white"
+       "min_nz": 0.9,
+       "color": "cream"
       }
      ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.1,
+      2.732,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.045,
+      8.643,
+      -2.6
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      13.022,
+      15.205,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      8.875,
+      18.609,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      4.138,
+      18.992,
+      -2.6
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      0.0,
+      19.0,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -4.138,
+      18.992,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -8.875,
+      18.609,
+      -2.6
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -13.022,
+      15.205,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.045,
+      8.643,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.1,
+      2.732,
+      -2.6
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.1,
+      -2.732,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -14.045,
+      -8.643,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -13.022,
+      -15.205,
+      -2.6
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -8.875,
+      -18.609,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -4.138,
+      -18.992,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -0.0,
+      -19.0,
+      -2.6
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      4.138,
+      -18.992,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      8.875,
+      -18.609,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      13.022,
+      -15.205,
+      -2.6
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.045,
+      -8.643,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      14.1,
+      -2.732,
+      -2.0
+     ],
+     "color": "gold",
+     "scale": [
+      1.05,
+      1.05,
+      1.3
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      8.869,
+      4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      3.674,
+      11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -3.674,
+      11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -8.869,
+      4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -8.869,
+      -4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      -3.674,
+      -11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      3.674,
+      -11.641,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      8.869,
+      -4.822,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.4,
+      5.0,
+      3.6
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      0,
+      13.6,
+      -10.2
+     ],
+     "color": "white",
+     "scale": [
+      4.8,
+      5.2,
+      3.9
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 3,
+     "pos": [
+      0,
+      0,
+      -13.3
+     ],
+     "color": "white",
+     "scale": [
+      8.0,
+      10.5,
+      4.7
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      -1.44,
+      18.447263363012166,
+      -9.732
+     ],
+     "color": "eye",
+     "scale": [
+      0.42900000000000005,
+      0.3003,
+      0.66495
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -1.5687,
+      18.704663363012166,
+      -9.496049999999999
+     ],
+     "color": "white",
+     "scale": [
+      0.1716,
+      0.1287,
+      0.19305
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      -2.4,
+      18.053540720999415,
+      -10.356
+     ],
+     "color": "blush",
+     "scale": [
+      0.42900000000000005,
+      0.15015,
+      0.2574
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 2,
+     "pos": [
+      1.44,
+      18.447263363012166,
+      -9.732
+     ],
+     "color": "eye",
+     "scale": [
+      0.42900000000000005,
+      0.3003,
+      0.66495
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      1.3113,
+      18.704663363012166,
+      -9.496049999999999
+     ],
+     "color": "white",
+     "scale": [
+      0.1716,
+      0.1287,
+      0.19305
+     ]
+    },
+    {
+     "prim": "ico",
+     "r": 1.0,
+     "subdiv": 1,
+     "pos": [
+      2.4,
+      18.053540720999415,
+      -10.356
+     ],
+     "color": "blush",
+     "scale": [
+      0.42900000000000005,
+      0.15015,
+      0.2574
+     ]
+    },
+    {
+     "prim": "sweep",
+     "path": [
+      [
+       -0.429,
+       0.2145
+      ],
+      [
+       -0.286,
+       0.0953
+      ],
+      [
+       -0.143,
+       0.0238
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.143,
+       0.0238
+      ],
+      [
+       0.286,
+       0.0953
+      ],
+      [
+       0.429,
+       0.2145
+      ]
+     ],
+     "sides": 6,
+     "rx": 0.09437999999999999,
+     "ry": 0.1287,
+     "pos": [
+      0.0,
+      18.75475947326294,
+      -10.317
+     ],
+     "color": "eye"
     }
    ]
   }

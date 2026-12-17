@@ -9,7 +9,11 @@
 
 local GameConfig = {
 	-- Build stamp printed by both boot scripts. Bump it on every sync you test.
-	Build = "s2-loop-5",
+	Build = "stud-sky-3",
+	-- SOUND IS OFF BY THE USER'S CALL (2026-12-16, "remove sound from the game for now").
+	-- false: Sfx creates no Sound at all and the default character sounds are muted.
+	-- The bank (Config/SoundBank) and its 14 measured ids are kept; true turns it all back on.
+	SoundEnabled = false,
 
 	-- Power gain -------------------------------------------------------------
 	PowerPerSecondBase = 1,
@@ -52,7 +56,7 @@ local GameConfig = {
 	RingFirstOffset = 10, -- first ring sits this far past the platform's end, so the swing clears the edge
 	RingSpacing = 30,
 	RingHeight = 38, -- above the platform line
-	CourseZonesBuilt = 5, -- section 2 blockout; section 3 builds all 20
+	CourseZonesBuilt = 20, -- the whole course (section 3 map)
 
 	-- Lobby blockout (studs; the top surface is y = 0) ---------------------------
 	Lobby = {
@@ -84,6 +88,8 @@ local GameConfig = {
 	LoadRetries = 4,
 	HookRemoteRateLimitPerSecond = 10,
 	PositionToleranceStuds = 12,
+	TravelSlack = 1.25, -- teleport check: credit accrues at max launch speed x this
+	TravelWindowSeconds = 1, -- ...and banks at most this many seconds of travel (absorbs replication bursts)
 	PositionSampleSeconds = 0.2,
 	MaxPlayers = 12,
 	RespawnSeconds = 1,

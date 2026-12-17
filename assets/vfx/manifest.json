@@ -1,0 +1,106 @@
+{
+ "stage": "vfx",
+ "runtime": "src/shared/Vfx.luau",
+ "textures": "src/shared/Config/VfxTex.luau (uploaded ids empty: built-in fallbacks until Import 3D of work/import/fling_vfx.glb)",
+ "effects": {
+  "ReleaseBurst": {
+   "fn": "Vfx.releaseBurst",
+   "used_by": "FeedbackController swing->fly",
+   "tex": [
+    "ring_cel_4x4",
+    "impact_star4_2x2",
+    "spark_needle"
+   ]
+  },
+  "SpeedLines": {
+   "fn": "Vfx.speedLines",
+   "used_by": "FeedbackController per frame",
+   "tex": [
+    "spark_needle"
+   ]
+  },
+  "RopeTextures": {
+   "fn": "Vfx.ropeStyle",
+   "used_by": "RopeController",
+   "tex": [
+    "rope_twist",
+    "vine_leafy",
+    "chain_links",
+    "cable_neon"
+   ]
+  },
+  "TrailSet": {
+   "fn": "Vfx.trail",
+   "used_by": "ShopService.applyTrail (server, replicates)",
+   "tex": [
+    "trail_cloud",
+    "trail_flame",
+    "trail_stardust"
+   ]
+  },
+  "HookSpark": {
+   "fn": "Vfx.hookSpark",
+   "used_by": "FeedbackController -> swing",
+   "tex": [
+    "spark_star4",
+    "spark_needle"
+   ]
+  },
+  "RingGlow": {
+   "fn": "Vfx.ringGlow",
+   "used_by": "FeedbackController per frame (TargetRing)",
+   "tex": [
+    "glow_soft",
+    "ring_energy"
+   ]
+  },
+  "ZoneCrossConfetti": {
+   "fn": "Vfx.confetti",
+   "used_by": "FeedbackController Toast zone",
+   "tex": [
+    "confetti_2x2"
+   ]
+  },
+  "LavaGlow": {
+   "fn": "Vfx.biomes",
+   "used_by": "FeedbackController start",
+   "tex": [
+    "glow_falloff",
+    "spark_ember_8x8"
+   ]
+  },
+  "CloudDrift": {
+   "fn": "Vfx.biomes",
+   "used_by": "FeedbackController start",
+   "tex": [
+    "cloud_bank"
+   ]
+  },
+  "TrainingAura": {
+   "fn": "Vfx.aura",
+   "used_by": "FeedbackController per frame (Pad tier)",
+   "tex": [
+    "aura_wisp",
+    "glow_soft"
+   ]
+  },
+  "RebirthNova": {
+   "fn": "Vfx.rebirthNova",
+   "used_by": "FeedbackController Rebirths attribute",
+   "tex": [
+    "glow_soft",
+    "ring_cel_4x4",
+    "impact_burst_4x4",
+    "spark_star4",
+    "spark_needle"
+   ]
+  },
+  "LandDust": {
+   "fn": "Vfx.landDust",
+   "used_by": "FeedbackController fly->ground",
+   "tex": [
+    "smoke_cel_4x4"
+   ]
+  }
+ }
+}

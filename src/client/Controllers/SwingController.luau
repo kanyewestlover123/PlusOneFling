@@ -93,6 +93,9 @@ function SwingController:GetVelocity(): (number, number)
 	if state == "swing" then
 		return swingSpeed * math.cos(theta), swingSpeed * math.sin(theta)
 	end
+	if state == "fly" then
+		return vx, vy -- the root's own velocity is held at zero in flight (see HOLD_STILL)
+	end
 	if root then
 		local v = (root :: BasePart).AssemblyLinearVelocity
 		return v.X, v.Y
@@ -128,10 +131,26 @@ local function power(): number
 	return (player:GetAttribute("Power") or 0) :: number
 end
 
-local function place(x: number, y: number)
+-- HOLD_STILL. While swinging or flying this controller IS the integrator: step() runs on
+-- PreSimulation and writes the root's CFrame to the next position itself. Writing the
+-- velocity as well made the physics step that follows move the body a SECOND time, so a
+-- fling travelled at twice the designed speed with half the designed gravity per stud -
+-- double the range FlingMath (and every gating spec) promises. Measured 2026-12-16 in a
+-- Studio playtest: 1112 studs/s of real horizontal travel against vx = 556. The internal
+-- vx, vy stay the truth; GetVelocity() returns them.
+local HOLD_STILL = Vector3.zero
+
+local function place(x: number, y: number, up: Vector3?)
 	local r = root :: BasePart
 	local p = Vector3.new(x, y, cfg.SidePlaneZ)
-	r.CFrame = CFrame.lookAt(p, p + Vector3.new(1, 0, 0))
+	if up then
+		-- Swinging: the body hangs along the rope (its up axis points at the ring), still facing
+		-- the direction of travel, so the Hang clip's overhead arms line up with the rope.
+		local fwd = Vector3.new(up.Y, -up.X, 0)
+		r.CFrame = CFrame.lookAt(p, p + fwd, up)
+	else
+		r.CFrame = CFrame.lookAt(p, p + Vector3.new(1, 0, 0))
+	end
 end
 
 local function startSwing(index: number, rx: number, ry: number)
@@ -204,6 +223,10 @@ local function solids(): { Instance }
 	if lobby then
 		table.insert(list, lobby)
 	end
+	local world = Workspace:FindFirstChild("World")
+	if world and world:FindFirstChild("Solid") then
+		table.insert(list, (world :: any).Solid) -- the map's decks (LobbyIsland, PlatformN, FarSide)
+	end
 	return list
 end
 
@@ -266,9 +289,9 @@ local function step(dt: number)
 		end
 		theta, swingSpeed = FlingMath.swingStep(cfg, theta, swingSpeed, ropeLen, dt)
 		local ox, oy = FlingMath.swingOffset(theta, ropeLen)
-		place(ringX + ox, ringY + oy)
-		r.AssemblyLinearVelocity =
-			Vector3.new(swingSpeed * math.cos(theta), swingSpeed * math.sin(theta), 0)
+		local len = math.max(math.sqrt(ox * ox + oy * oy), 1e-3)
+		place(ringX + ox, ringY + oy, Vector3.new(-ox / len, -oy / len, 0))
+		r.AssemblyLinearVelocity = HOLD_STILL
 		if player:GetAttribute("PassAutoSwing") == true and theta >= math.rad(45) then
 			release()
 		end
@@ -290,7 +313,7 @@ local function step(dt: number)
 			end
 		end
 		place(nx, ny)
-		r.AssemblyLinearVelocity = Vector3.new(vx, vy, 0)
+		r.AssemblyLinearVelocity = HOLD_STILL
 		if ny < cfg.KillPlaneY then
 			fell()
 			return

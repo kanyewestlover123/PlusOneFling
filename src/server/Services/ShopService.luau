@@ -8,6 +8,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
 local Knit = require(ReplicatedStorage.Packages.Knit)
 local GameConfig = require(ReplicatedStorage.Shared.Config.GameConfig)
+local Vfx = require(ReplicatedStorage.Shared.Vfx)
 local Net = require(ReplicatedStorage.Shared.Net)
 
 local cfg = GameConfig :: any
@@ -28,40 +29,15 @@ local function find(kind: string, id: string): any
 end
 
 local function applyTrail(player: Player)
+	-- Built on the server so every client sees it; the look (texture, colour ramp, width) is
+	-- Shared.Vfx.trail, which fails inert. "none" or an unknown id removes the trail.
 	local char = player.Character
-	local root = char and char:FindFirstChild("HumanoidRootPart")
-	if root == nil then
+	if char == nil then
 		return
-	end
-	local old = root:FindFirstChild("FlingTrail")
-	if old then
-		old:Destroy()
 	end
 	local id = player:GetAttribute("EquippedTrail")
 	local item = find("trail", if type(id) == "string" then id else "none")
-	if item == nil or item.id == "none" then
-		return
-	end
-	local ok, err = pcall(function()
-		local a0 = Instance.new("Attachment")
-		a0.Name = "TrailA0"
-		a0.Position = Vector3.new(0, 0.8, 0)
-		local a1 = Instance.new("Attachment")
-		a1.Name = "TrailA1"
-		a1.Position = Vector3.new(0, -0.8, 0)
-		local trail = Instance.new("Trail")
-		trail.Name = "FlingTrail"
-		trail.Color = ColorSequence.new(Color3.fromRGB(item.color[1], item.color[2], item.color[3]))
-		trail.Lifetime = 0.6
-		trail.Attachment0 = a0
-		trail.Attachment1 = a1
-		a0.Parent = root
-		a1.Parent = root
-		trail.Parent = root
-	end)
-	if not ok then
-		warn(`[ShopService] trail: {err}`) -- cosmetic: fail inert
-	end
+	Vfx.trail(char, if item and item.id ~= "none" then item.id else nil)
 end
 
 function ShopService:KnitInit()

@@ -48,7 +48,10 @@ function TrainingService:PadMultiplier(player: Player): number
 			else
 				mult = FlingMath.padMultiplier(cfg, index, rebirths)
 			end
-			player:SetAttribute("Pad", if mult > 1 then index else -1) -- -1 = on a locked pad
+			-- Pad: 1..4 a training pad, 5 the VIP pad, -1 a locked pad, 0 none. The VIP pad's
+			-- PadIndex is 0, which used to land here as Pad 0 = "no pad".
+			local padId = if index == 0 then #cfg.TrainingPadMultipliers + 1 else index
+			player:SetAttribute("Pad", if mult > 1 then padId else -1)
 			return mult
 		end
 	end

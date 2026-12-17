@@ -168,7 +168,7 @@
   {
    "type": "panel",
    "name": "PowerPanel",
-   "colour": "panel",
+   "colour": "green",
    "size": [
     0,
     540,
@@ -206,7 +206,7 @@
       0,
       40
      ],
-     "textColour": "inkSoft",
+     "textColour": "onDark",
      "align": "left",
      "textScale": 0.85,
      "pos": [
@@ -215,7 +215,7 @@
       0,
       12
      ],
-     "textStroke": 0,
+     "textStroke": 4,
      "name": "PowerCaption"
     },
     {
@@ -227,7 +227,7 @@
       0,
       72
      ],
-     "textColour": "yellow",
+     "textColour": "onDark",
      "align": "left",
      "textScale": 0.95,
      "pos": [
@@ -254,7 +254,7 @@
       0,
       42
      ],
-     "textColour": "inkGood",
+     "textColour": "onDark",
      "align": "left",
      "textScale": 0.88,
      "pos": [
@@ -263,7 +263,7 @@
       0,
       142
      ],
-     "textStroke": 0,
+     "textStroke": 4,
      "name": "RateLabel",
      "samples": [
       "+12.3Qa/s  x126.00",
@@ -272,6 +272,12 @@
      "_bind": "'+{short(PowerRate)}/s  x{multiplier}' - gain per second and the current multiplier"
     }
    ],
+   "pattern": {
+    "name": "studs",
+    "colour": "#FFFFFF",
+    "opacity": 0.3,
+    "tile": 32
+   },
    "pos": [
     0,
     40,
@@ -282,7 +288,7 @@
   {
    "type": "panel",
    "name": "WinsPill",
-   "colour": "panel",
+   "colour": "yellow",
    "size": [
     0,
     316,
@@ -320,7 +326,7 @@
       0,
       64
      ],
-     "textColour": "gold",
+     "textColour": "onDark",
      "align": "left",
      "textScale": 0.9,
      "pos": [
@@ -342,6 +348,12 @@
      "_bind": "Wins: short(Wins attribute)"
     }
    ],
+   "pattern": {
+    "name": "studs",
+    "colour": "#FFFFFF",
+    "opacity": 0.3,
+    "tile": 32
+   },
    "pos": [
     0,
     40,
@@ -352,7 +364,7 @@
   {
    "type": "panel",
    "name": "RebirthsPill",
-   "colour": "panel",
+   "colour": "purple",
    "size": [
     0,
     212,
@@ -390,7 +402,7 @@
       0,
       64
      ],
-     "textColour": "purple",
+     "textColour": "onDark",
      "align": "left",
      "textScale": 0.9,
      "pos": [
@@ -411,6 +423,12 @@
      "_bind": "Rebirth count: tostring(Rebirths attribute)"
     }
    ],
+   "pattern": {
+    "name": "studs",
+    "colour": "#FFFFFF",
+    "opacity": 0.3,
+    "tile": 32
+   },
    "pos": [
     0,
     368,
@@ -498,6 +516,12 @@
        "name": "Caption"
       }
      ],
+     "pattern": {
+      "name": "studs",
+      "colour": "#FFFFFF",
+      "opacity": 0.3,
+      "tile": 32
+     },
      "opens": "ShopScreen",
      "_bind": "Toggles ShopScreen (OpensPage attribute); also fire TutorialFlag 'shop'"
     },
@@ -559,13 +583,19 @@
        "name": "Caption"
       }
      ],
+     "pattern": {
+      "name": "studs",
+      "colour": "#FFFFFF",
+      "opacity": 0.3,
+      "tile": 32
+     },
      "opens": "RebirthScreen",
      "_bind": "Toggles RebirthScreen (OpensPage attribute)"
     },
     {
      "type": "button",
      "name": "StoreButton",
-     "colour": "green",
+     "colour": "magenta",
      "size": [
       0,
       172,
@@ -620,6 +650,12 @@
        "name": "Caption"
       }
      ],
+     "pattern": {
+      "name": "studs",
+      "colour": "#FFFFFF",
+      "opacity": 0.3,
+      "tile": 32
+     },
      "opens": "StoreScreen",
      "_bind": "Toggles StoreScreen (OpensPage attribute)"
     }

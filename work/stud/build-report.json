@@ -1,0 +1,332 @@
+{
+ "palette": {
+  "file": "FlingStudPalette.png",
+  "colors": 251,
+  "px": 128
+ },
+ "assets": {
+  "HookRing": {
+   "tris": 3160,
+   "bounds_blender": [
+    6.0,
+    1.44,
+    6.0
+   ],
+   "bounds_roblox": [
+    6.0,
+    6.0,
+    1.44
+   ],
+   "pitch": 0.2,
+   "scale_fix": [
+    0.9836,
+    0.9137,
+    0.9836
+   ]
+  },
+  "ZoneGate": {
+   "tris": 5346,
+   "bounds_blender": [
+    9.2,
+    37.6,
+    34.4
+   ],
+   "bounds_roblox": [
+    9.2,
+    34.4,
+    37.6
+   ],
+   "pitch": 0.5,
+   "scale_fix": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "TrainingPad": {
+   "tris": 3706,
+   "bounds_blender": [
+    10.0,
+    10.0,
+    2.3
+   ],
+   "bounds_roblox": [
+    10.0,
+    2.3,
+    10.0
+   ],
+   "pitch": 0.25,
+   "scale_fix": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "RebirthAltar": {
+   "tris": 6648,
+   "bounds_blender": [
+    8.6,
+    8.6,
+    11.35
+   ],
+   "bounds_roblox": [
+    8.6,
+    11.35,
+    8.6
+   ],
+   "pitch": 0.25,
+   "scale_fix": [
+    1.0,
+    1.0,
+    1.0295
+   ]
+  },
+  "ShopStall": {
+   "tris": 11232,
+   "bounds_blender": [
+    10.15,
+    8.66,
+    9.93
+   ],
+   "bounds_roblox": [
+    10.15,
+    9.93,
+    8.66
+   ],
+   "pitch": 0.3,
+   "scale_fix": [
+    0.9952,
+    0.9591,
+    0.9548
+   ]
+  },
+  "MeadowTree": {
+   "tris": 7596,
+   "bounds_blender": [
+    11.23,
+    9.98,
+    14.3
+   ],
+   "bounds_roblox": [
+    11.23,
+    14.3,
+    9.98
+   ],
+   "pitch": 0.45,
+   "scale_fix": [
+    0.9938,
+    0.9703,
+    1.007
+   ]
+  },
+  "CanyonRockArch": {
+   "tris": 3746,
+   "bounds_blender": [
+    32.87,
+    9.04,
+    20.15
+   ],
+   "bounds_roblox": [
+    32.87,
+    20.15,
+    9.04
+   ],
+   "pitch": 0.6,
+   "scale_fix": [
+    1.0021,
+    0.9919,
+    0.9589
+   ]
+  },
+  "GlacierCrystal": {
+   "tris": 5112,
+   "bounds_blender": [
+    8.77,
+    6.68,
+    9.2
+   ],
+   "bounds_roblox": [
+    8.77,
+    9.2,
+    6.68
+   ],
+   "pitch": 0.3,
+   "scale_fix": [
+    1.0301,
+    0.9837,
+    0.844
+   ]
+  },
+  "VolcanoBoulder": {
+   "tris": 3062,
+   "bounds_blender": [
+    10.29,
+    8.66,
+    8.26
+   ],
+   "bounds_roblox": [
+    10.29,
+    8.26,
+    8.66
+   ],
+   "pitch": 0.4,
+   "scale_fix": [
+    1.0028,
+    0.9498,
+    0.9857
+   ]
+  },
+  "SkyBalloon": {
+   "tris": 5198,
+   "bounds_blender": [
+    10.0,
+    10.07,
+    16.5
+   ],
+   "bounds_roblox": [
+    10.0,
+    16.5,
+    10.07
+   ],
+   "pitch": 0.4,
+   "scale_fix": [
+    0.985,
+    0.9919,
+    0.9954
+   ]
+  },
+  "FloatingIsland_Meadow": {
+   "tris": 2644,
+   "bounds_blender": [
+    30.2,
+    40.1,
+    18.0
+   ],
+   "bounds_roblox": [
+    30.2,
+    18.0,
+    40.1
+   ],
+   "pitch": 1.0,
+   "scale_fix": [
+    0.9904,
+    0.9854,
+    0.9896
+   ]
+  },
+  "FloatingIsland_Canyon": {
+   "tris": 2642,
+   "bounds_blender": [
+    30.2,
+    40.1,
+    18.0
+   ],
+   "bounds_roblox": [
+    30.2,
+    18.0,
+    40.1
+   ],
+   "pitch": 1.0,
+   "scale_fix": [
+    0.9941,
+    0.9876,
+    0.9896
+   ]
+  },
+  "FloatingIsland_Glacier": {
+   "tris": 2752,
+   "bounds_blender": [
+    30.2,
+    40.1,
+    18.0
+   ],
+   "bounds_roblox": [
+    30.2,
+    18.0,
+    40.1
+   ],
+   "pitch": 1.0,
+   "scale_fix": [
+    0.9922,
+    0.9858,
+    0.9896
+   ]
+  },
+  "FloatingIsland_Volcano": {
+   "tris": 3304,
+   "bounds_blender": [
+    30.2,
+    40.1,
+    18.0
+   ],
+   "bounds_roblox": [
+    30.2,
+    18.0,
+    40.1
+   ],
+   "pitch": 1.0,
+   "scale_fix": [
+    0.9884,
+    0.9916,
+    0.9896
+   ]
+  },
+  "FloatingIsland_Sky": {
+   "tris": 2686,
+   "bounds_blender": [
+    30.2,
+    40.1,
+    18.0
+   ],
+   "bounds_roblox": [
+    30.2,
+    18.0,
+    40.1
+   ],
+   "pitch": 1.0,
+   "scale_fix": [
+    0.9863,
+    0.9817,
+    0.9896
+   ]
+  },
+  "FloatingIsland_Lobby": {
+   "tris": 11948,
+   "bounds_blender": [
+    124.0,
+    64.0,
+    24.0
+   ],
+   "bounds_roblox": [
+    124.0,
+    24.0,
+    64.0
+   ],
+   "pitch": 1.0,
+   "scale_fix": [
+    0.9911,
+    0.9753,
+    0.9717
+   ]
+  },
+  "FloatingIsland_FarSide": {
+   "tris": 5694,
+   "bounds_blender": [
+    84.0,
+    42.0,
+    18.0
+   ],
+   "bounds_roblox": [
+    84.0,
+    18.0,
+    42.0
+   ],
+   "pitch": 1.0,
+   "scale_fix": [
+    0.9868,
+    0.9806,
+    0.9896
+   ]
+  }
+ }
+}
